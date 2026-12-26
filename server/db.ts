@@ -8,7 +8,7 @@ if (!process.env.DATABASE_URL) {
   console.error("===========================================");
   console.error("FATAL ERROR: DATABASE_URL is not set.");
   console.error("You must add a PostgreSQL database and");
-  console.error("link it to this service on Render.com.");
+  console.error("put its connection string in DATABASE_URL.");
   console.error("Go to: Dashboard > Your Service > Environment");
   console.error("and add DATABASE_URL with your PostgreSQL URL.");
   console.error("===========================================");

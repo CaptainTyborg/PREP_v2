@@ -24,7 +24,7 @@ A full-featured Computer-Based Test (CBT) simulator for Nigerian students prepar
 
 ## Deployment
 
-Domain: prepcbt.com.ng. Hosted on [Render](https://render.com) — see `render.yaml` for configuration.
+Domain: prepcbt.com.ng. Hosted on [Render](https://render.com) — see `render.yaml` for configuration. The database is a free [Neon](https://neon.com) Postgres; its connection string goes in `DATABASE_URL`.
 
 ## Environment Variables
 

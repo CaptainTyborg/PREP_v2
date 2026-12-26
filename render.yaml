@@ -1,14 +1,15 @@
-# Paid plans: the site does not sleep and the database does not expire.
-# To try it for free first, set both plans to "free", remove diskSizeGB, and
-# change startCommand to: npm run db:push && npm start
+# Free setup: the site runs on Render's free plan and the database is on Neon
+# (neon.com). Render's own free database is deleted after about a month.
+# The free site sleeps after 15 quiet minutes and takes about a minute to wake.
+# To stop that later, change plan to 0.5c-512mb (paid). Nothing else changes.
 services:
   - type: web
-    name: prep-ng
+    name: prepcbt
     runtime: node
-    plan: 0.5c-512mb
+    plan: free
     region: frankfurt # closest Render region to Nigeria. Cannot be changed later.
-    buildCommand: npm install --include=dev && npm run build
-    preDeployCommand: npm run db:push
+    # db:push creates or updates the database tables on every deploy
+    buildCommand: npm install --include=dev && npm run build && npm run db:push
     startCommand: npm start
     healthCheckPath: /healthz
     # Render also adds www.prepcbt.com.ng and redirects it here.
@@ -17,23 +18,15 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
+      # Paste the Neon connection string here when Render asks for it
       - key: DATABASE_URL
-        fromDatabase:
-          name: prep-ng-db
-          property: connectionString
+        sync: false
       - key: SESSION_SECRET
         generateValue: true
       - key: ADMIN_USERNAME
         value: admin
       - key: ADMIN_PASSWORD
         generateValue: true
+      # AI tutor. The rest of the site works without a real key.
       - key: OPENAI_API_KEY
         sync: false
-
-databases:
-  - name: prep-ng-db
-    plan: 0.1c-256mb
-    diskSizeGB: 1 # the default is 15, which costs more. It can grow but not shrink.
-    region: frankfurt
-    databaseName: prep
-    user: prep_user
