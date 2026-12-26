@@ -5,18 +5,21 @@ import { api } from "@shared/routes";
 import { z } from "zod";
 import OpenAI from "openai";
 import { Question, type User, type PublicUser } from "@shared/schema";
-import { buildPaper } from "./questions";
+import { buildPaper, findQuestion } from "./questions";
 import { startSession } from "./session";
 import { hashPassword, verifyPassword, temporaryPassword } from "./password";
 import { createLimiter } from "./rate-limit";
 
 const openaiKey = process.env.OPENAI_API_KEY || process.env.AI_INTEGRATIONS_OPENAI_API_KEY;
-const openai = openaiKey
+// "none" is what render.yaml says to enter on Render when there is no key yet
+const openai = openaiKey && openaiKey.trim().toLowerCase() !== "none"
   ? new OpenAI({
-      apiKey: openaiKey,
+      apiKey: openaiKey.trim(),
       baseURL: process.env.AI_INTEGRATIONS_OPENAI_BASE_URL || undefined,
     })
   : null;
+
+const AI_MODEL = process.env.AI_MODEL || "gpt-6-luna";
 
 const MINUTE = 60 * 1000;
 const loginFailures = createLimiter(10, 15 * MINUTE);
@@ -195,9 +198,12 @@ export async function registerRoutes(
     if (tutorRequests.isBlocked(tutorKey)) {
       return res.status(429).json({ message: "AI tutor limit reached. Try again in an hour." });
     }
-    tutorRequests.hit(tutorKey);
     try {
-      const { question, selectedAnswer } = api.ai.tutor.input.parse(req.body);
+      const input = api.ai.tutor.input.parse(req.body);
+      const question = findQuestion(input.question.subject, input.question.id);
+      if (!question) return res.status(404).json({ message: "Question not found" });
+      const selectedAnswer = /^[A-D]$/.test(input.selectedAnswer) ? input.selectedAnswer : "no answer";
+      tutorRequests.hit(tutorKey);
       
       const prompt = `You are a friendly, encouraging AI tutor helping a student prepare for the JAMB UTME exam. 
 The student was asked the following question in ${question.subject}:
@@ -215,16 +221,20 @@ The student selected ${selectedAnswer}.
 Explain why the correct answer is right, and why the student's selected answer is wrong (if it is wrong). Keep it concise, clear, and encouraging.`;
 
       const aiResponse = await openai.chat.completions.create({
-        model: "gpt-4o-mini",
+        model: AI_MODEL,
+        reasoning_effort: "none", // quick and cheap; these are short explanations
+        max_completion_tokens: 600,
         messages: [
-          { role: "system", content: "You are a helpful JAMB UTME prep tutor." },
+          { role: "system", content: "You are a helpful JAMB UTME prep tutor. Your students are teenagers, so keep every answer age-appropriate and about the question. Write plain text without Markdown or LaTeX." },
           { role: "user", content: prompt }
         ]
       });
 
-      res.json({ explanation: aiResponse.choices[0].message.content });
+      const explanation = aiResponse.choices[0]?.message.content;
+      if (!explanation) throw new Error("The AI returned an empty answer");
+      res.json({ explanation });
     } catch (err) {
-      console.error("AI Error:", err);
+      console.error("AI Error:", err instanceof Error ? err.message : err);
       res.status(500).json({ message: "Failed to generate AI explanation" });
     }
   });

@@ -83,3 +83,25 @@ export function buildPaper(subject: string): Question[] {
   if (subject === ENGLISH) return buildEnglishPaper();
   return pick(loadBank(slug(subject), subject), OTHER_SUBJECT_COUNT);
 }
+
+/** Looks up one of our own questions, so the AI tutor never answers text sent by the browser. */
+export function findQuestion(subject: string, id: string): Question | undefined {
+  try {
+    const questions = loadBank(slug(subject), subject);
+    if (subject === ENGLISH) {
+      const { comprehension, cloze }: { comprehension: PassageSet[]; cloze: PassageSet[] } = JSON.parse(
+        fs.readFileSync(path.join(DATA_DIR, "passages", "use_of_english.json"), "utf-8"),
+      );
+      questions.push(
+        ...comprehension.flatMap((p) => passageQuestions(p, "Comprehension")),
+        ...cloze.flatMap((p) => passageQuestions(p, "Cloze")),
+      );
+      if (fs.existsSync(path.join(DATA_DIR, "questions", "use_of_english_novel.json"))) {
+        questions.push(...loadBank("use_of_english_novel", ENGLISH));
+      }
+    }
+    return questions.find((q) => q.id === id);
+  } catch {
+    return undefined;
+  }
+}
