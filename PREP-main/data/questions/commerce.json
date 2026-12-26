@@ -1,0 +1,2806 @@
+{
+  "subject": "Commerce",
+  "total_questions": 200,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "Which of the following BEST defines commerce?",
+      "options": {
+        "A": "The making of goods in factories for sale",
+        "B": "The movement of goods from place to place",
+        "C": "The production of raw materials for industry",
+        "D": "Trade and the services that assist it"
+      },
+      "correct_answer": "D",
+      "explanation": "Commerce covers trade (buying and selling) plus all aids to trade such as banking, insurance, transport, warehousing, advertising, and communication."
+    },
+    {
+      "id": 2,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "Home trade refers to",
+      "options": {
+        "A": "Online trading from home",
+        "B": "Trade between two neighbouring countries",
+        "C": "Trade restricted to households only",
+        "D": "Trade carried on within a country"
+      },
+      "correct_answer": "D",
+      "explanation": "Home trade (domestic/internal trade) is buying and selling of goods and services within the borders of a country."
+    },
+    {
+      "id": 3,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "Entrepôt trade is best described as",
+      "options": {
+        "A": "Importing goods in order to re-export them",
+        "B": "The export of raw materials by developing countries",
+        "C": "Trade conducted only between developed nations",
+        "D": "Trade in which goods are imported for immediate consumption"
+      },
+      "correct_answer": "A",
+      "explanation": "Entrepôt trade involves importing goods into a country and re-exporting them, often after processing or re-packaging. Singapore and Dubai are classic entrepôt centres."
+    },
+    {
+      "id": 4,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "A favourable balance of trade occurs when",
+      "options": {
+        "A": "The government eliminates all import tariffs",
+        "B": "Exports exceed imports",
+        "C": "Exports and imports are equal",
+        "D": "Imports exceed exports"
+      },
+      "correct_answer": "B",
+      "explanation": "A favourable (positive) balance of trade means the value of exports exceeds the value of imports, resulting in a trade surplus."
+    },
+    {
+      "id": 5,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "An import quota is",
+      "options": {
+        "A": "A ban on all imports from a specific country",
+        "B": "A tax placed on imported goods",
+        "C": "A subsidy given to domestic producers",
+        "D": "A limit on the quantity of goods imported"
+      },
+      "correct_answer": "D",
+      "explanation": "An import quota is a quantitative restriction setting a maximum limit on the amount of a specific good that can be imported during a given period."
+    },
+    {
+      "id": 6,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "A tariff is BEST described as",
+      "options": {
+        "A": "A tax imposed on imported goods",
+        "B": "A licence granted to importers",
+        "C": "A government subsidy on exported goods",
+        "D": "A ban on trade with a specific country"
+      },
+      "correct_answer": "A",
+      "explanation": "A tariff is a tax levied on imported goods. It raises the price of imports, making domestic goods more competitive and generating government revenue."
+    },
+    {
+      "id": 7,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "Dumping in international trade occurs when",
+      "options": {
+        "A": "A country floods its domestic market with foreign goods",
+        "B": "A country imposes very high tariffs on imported goods",
+        "C": "A country sells goods abroad below cost price",
+        "D": "A country bans the export of its goods to another country"
+      },
+      "correct_answer": "C",
+      "explanation": "Dumping is selling exported goods below cost or below domestic prices, potentially harming the industries of the importing country."
+    },
+    {
+      "id": 8,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "An embargo is a trade policy that",
+      "options": {
+        "A": "Limits the quantity of goods that can be imported",
+        "B": "Bans trade in certain goods or with a country",
+        "C": "Reduces import duties on specified goods",
+        "D": "Provides subsidies to domestic exporters"
+      },
+      "correct_answer": "B",
+      "explanation": "An embargo is an official ban on trade with a specific country or on specific goods, often used for political or security reasons."
+    },
+    {
+      "id": 9,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT an aid to trade?",
+      "options": {
+        "A": "Manufacturing",
+        "B": "Warehousing",
+        "C": "Insurance",
+        "D": "Banking"
+      },
+      "correct_answer": "A",
+      "explanation": "Aids to trade include banking, insurance, transportation, warehousing, advertising, and communication. Manufacturing is an industrial activity, not an aid to trade."
+    },
+    {
+      "id": 10,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "Foreign trade involves",
+      "options": {
+        "A": "Buying goods from foreign companies only",
+        "B": "Selling goods to other states within the same country",
+        "C": "Exchange of goods between countries",
+        "D": "Trade between two firms in the same city"
+      },
+      "correct_answer": "C",
+      "explanation": "Foreign trade (international trade) is the exchange of goods and services across national borders, involving import, export, and entrepôt trade."
+    },
+    {
+      "id": 11,
+      "topic": "Wholesale Trade",
+      "difficulty": "medium",
+      "question": "A wholesaler is a trader who",
+      "options": {
+        "A": "Buys in bulk from producers and sells to retailers",
+        "B": "A government agency that controls the supply of goods",
+        "C": "A trader who produces and sells goods to retailers",
+        "D": "A trader who sells goods directly to the final consumer"
+      },
+      "correct_answer": "A",
+      "explanation": "A wholesaler is a middleman who buys large quantities from manufacturers and sells smaller lots to retailers, bridging the gap between producers and retailers."
+    },
+    {
+      "id": 12,
+      "topic": "Wholesale Trade",
+      "difficulty": "medium",
+      "question": "Which of the following is a function of the wholesaler?",
+      "options": {
+        "A": "Selling goods directly to consumers at retail prices",
+        "B": "Manufacturing goods for the home market",
+        "C": "Setting prices for all goods in the economy",
+        "D": "Breaking bulk"
+      },
+      "correct_answer": "D",
+      "explanation": "Breaking bulk is a key wholesaler function — buying in large quantities from manufacturers and re-selling in smaller, manageable quantities to retailers."
+    },
+    {
+      "id": 13,
+      "topic": "Wholesale Trade",
+      "difficulty": "medium",
+      "question": "A cash-and-carry wholesaler differs from a traditional wholesaler in that",
+      "options": {
+        "A": "It offers credit facilities to all customers",
+        "B": "It only sells perishable goods",
+        "C": "Retailers pay cash and carry their goods away",
+        "D": "It sells goods below cost price"
+      },
+      "correct_answer": "C",
+      "explanation": "In cash-and-carry wholesale, retailers visit the warehouse, select goods, pay cash on the spot, and transport the goods themselves. No credit or delivery is provided."
+    },
+    {
+      "id": 14,
+      "topic": "Wholesale Trade",
+      "difficulty": "medium",
+      "question": "When a wholesaler is eliminated from the chain of distribution, this is known as",
+      "options": {
+        "A": "Franchising",
+        "B": "Disintermediation",
+        "C": "Vertical integration",
+        "D": "Horizontal integration"
+      },
+      "correct_answer": "B",
+      "explanation": "Disintermediation occurs when manufacturers sell directly to retailers or consumers, bypassing the wholesaler."
+    },
+    {
+      "id": 15,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "A retailer is a trader who",
+      "options": {
+        "A": "Only sells goods on credit",
+        "B": "Imports goods from foreign countries for sale",
+        "C": "Sells goods directly to the final consumer",
+        "D": "Buys and sells goods in large quantities"
+      },
+      "correct_answer": "C",
+      "explanation": "A retailer is the last link in the chain of distribution, selling goods in small quantities directly to the final consumer."
+    },
+    {
+      "id": 16,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of a large-scale retailer?",
+      "options": {
+        "A": "A roadside food vendor",
+        "B": "A supermarket",
+        "C": "A door-to-door salesman",
+        "D": "A market trader"
+      },
+      "correct_answer": "B",
+      "explanation": "Large-scale retailers include supermarkets, department stores, chain stores, and hypermarkets, operating with significant capital and wide product variety."
+    },
+    {
+      "id": 17,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "A department store is divided into sections selling different categories of goods under one roof. This makes it different from a supermarket which",
+      "options": {
+        "A": "Only operates as a chain store",
+        "B": "Mainly sells food and household goods",
+        "C": "Is always government owned",
+        "D": "Sells goods at wholesale prices"
+      },
+      "correct_answer": "B",
+      "explanation": "A department store has sections for different goods (clothing, furniture, electronics, etc.). Supermarkets mainly stock food and household goods."
+    },
+    {
+      "id": 18,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "Chain stores are retail outlets that",
+      "options": {
+        "A": "Only sell goods on instalment plans",
+        "B": "Are branches of one organisation",
+        "C": "Are owned by different individual traders using the same name",
+        "D": "Operate without fixed premises"
+      },
+      "correct_answer": "B",
+      "explanation": "Chain stores (multiple shops) are a group of retail outlets owned and controlled by the same company sharing the same name, layout, and policies."
+    },
+    {
+      "id": 19,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "Mail order retailing means",
+      "options": {
+        "A": "Selling by advertisement and delivering by post",
+        "B": "Selling goods through retail stores located in post offices",
+        "C": "Selling goods at market stalls with home delivery",
+        "D": "Ordering goods from a wholesaler using the postal service"
+      },
+      "correct_answer": "A",
+      "explanation": "Mail order is a retail method where goods are advertised in catalogues or media, customers order remotely, and goods are delivered directly to the buyer."
+    },
+    {
+      "id": 20,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "Vending machines represent which type of retailing?",
+      "options": {
+        "A": "Mail order retailing",
+        "B": "Automatic retailing",
+        "C": "Market trading",
+        "D": "Itinerant trading"
+      },
+      "correct_answer": "B",
+      "explanation": "Vending machines are examples of automatic retailing — operating 24/7 without human assistance, dispensing goods in exchange for payment."
+    },
+    {
+      "id": 21,
+      "topic": "Consumer Cooperative",
+      "difficulty": "medium",
+      "question": "A consumer cooperative society is formed mainly to",
+      "options": {
+        "A": "Finance agricultural production",
+        "B": "Maximise profits for shareholders",
+        "C": "Provide employment for government workers",
+        "D": "Enable members to buy goods at lower prices"
+      },
+      "correct_answer": "D",
+      "explanation": "Consumer cooperatives pool resources to buy goods in bulk, eliminate middlemen, and sell to members at reduced prices. Surpluses are shared as dividends based on patronage."
+    },
+    {
+      "id": 22,
+      "topic": "Consumer Cooperative",
+      "difficulty": "medium",
+      "question": "The dividend paid to members of a cooperative society is based on",
+      "options": {
+        "A": "Each member's purchases (patronage)",
+        "B": "The amount of shares each member holds",
+        "C": "Members' contributions to the management committee",
+        "D": "The length of membership"
+      },
+      "correct_answer": "A",
+      "explanation": "In a cooperative, the surplus (dividend) is distributed based on members' purchases or patronage, not shareholding. This distinguishes cooperatives from ordinary companies."
+    },
+    {
+      "id": 23,
+      "topic": "Channels of Distribution",
+      "difficulty": "medium",
+      "question": "The shortest channel of distribution is",
+      "options": {
+        "A": "Producer → Agent → Retailer → Consumer",
+        "B": "Producer → Consumer",
+        "C": "Producer → Retailer → Consumer",
+        "D": "Producer → Wholesaler → Retailer → Consumer"
+      },
+      "correct_answer": "B",
+      "explanation": "Producer → Consumer (direct selling) is the shortest channel with no middlemen, e.g., farm gate sales, factory shops, direct online sales."
+    },
+    {
+      "id": 24,
+      "topic": "Channels of Distribution",
+      "difficulty": "medium",
+      "question": "An agent in the channel of distribution is best described as",
+      "options": {
+        "A": "A retailer who sells only on credit",
+        "B": "A trader who buys and owns goods before selling them",
+        "C": "A person who buys or sells on behalf of another",
+        "D": "A government-appointed trader who controls prices"
+      },
+      "correct_answer": "C",
+      "explanation": "An agent facilitates the sale of goods on behalf of a principal without taking ownership. The agent earns a commission."
+    },
+    {
+      "id": 25,
+      "topic": "Channels of Distribution",
+      "difficulty": "medium",
+      "question": "A del credere agent differs from other agents in that",
+      "options": {
+        "A": "He charges no commission",
+        "B": "He must buy the goods before selling them",
+        "C": "He guarantees that buyers will pay",
+        "D": "He can only sell in the domestic market"
+      },
+      "correct_answer": "C",
+      "explanation": "A del credere agent assumes the risk of non-payment by buyers, providing a guarantee to the principal in exchange for a higher commission."
+    },
+    {
+      "id": 26,
+      "topic": "Channels of Distribution",
+      "difficulty": "medium",
+      "question": "A broker in trade differs from a factor in that a broker",
+      "options": {
+        "A": "Provides insurance for goods in transit",
+        "B": "Takes possession of goods and sells in their own name",
+        "C": "Does not take possession of the goods",
+        "D": "Sets market prices on behalf of the principal"
+      },
+      "correct_answer": "C",
+      "explanation": "A broker acts as intermediary between buyers and sellers without taking title to or physical possession of goods, earning a commission or brokerage fee."
+    },
+    {
+      "id": 27,
+      "topic": "Channels of Distribution",
+      "difficulty": "medium",
+      "question": "A franchise arrangement is best described as",
+      "options": {
+        "A": "The right to use another firm's name and methods",
+        "B": "A government licence to operate a business",
+        "C": "A partnership between a foreign and local company",
+        "D": "A government subsidy given to small businesses"
+      },
+      "correct_answer": "A",
+      "explanation": "In a franchise, the franchisor grants the franchisee the right to operate using its established brand, products, and business systems in exchange for fees and royalties (e.g., KFC, McDonald's)."
+    },
+    {
+      "id": 28,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "Which document does a buyer send to a seller to request specific goods?",
+      "options": {
+        "A": "Credit note",
+        "B": "Invoice",
+        "C": "Receipt",
+        "D": "Purchase order (order form)"
+      },
+      "correct_answer": "D",
+      "explanation": "A purchase order is sent by the buyer to the seller specifying the goods required, quantity, price, and delivery terms."
+    },
+    {
+      "id": 29,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A proforma invoice is used to",
+      "options": {
+        "A": "Acknowledge receipt of payment",
+        "B": "Show the price of goods before an order is placed",
+        "C": "Demand immediate payment from a debtor",
+        "D": "Record goods returned by the buyer"
+      },
+      "correct_answer": "B",
+      "explanation": "A proforma invoice is a preliminary document showing the seller's prices and terms before the actual transaction. It is used for quotation or advance payment requests."
+    },
+    {
+      "id": 30,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "An invoice is a document that",
+      "options": {
+        "A": "Shows the amount owed for goods supplied",
+        "B": "Is used to return faulty goods to the supplier",
+        "C": "Confirms goods have been insured during transit",
+        "D": "Is sent by the buyer to acknowledge receipt of goods"
+      },
+      "correct_answer": "A",
+      "explanation": "An invoice is a commercial document issued by the seller to the buyer detailing goods supplied, quantity, price, and total amount owed."
+    },
+    {
+      "id": 31,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A credit note is issued by the seller to the buyer when",
+      "options": {
+        "A": "Goods are returned or overcharged",
+        "B": "New goods are dispatched to the buyer",
+        "C": "The buyer requests additional goods",
+        "D": "The buyer defaults on payment"
+      },
+      "correct_answer": "A",
+      "explanation": "A credit note reduces the amount owed by the buyer — issued when goods are returned, incorrect goods were sent, or the buyer was overcharged."
+    },
+    {
+      "id": 32,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A debit note is sent by the seller to the buyer when",
+      "options": {
+        "A": "The buyer was undercharged",
+        "B": "The seller acknowledges safe receipt of payment",
+        "C": "The seller wants to reduce the buyer's debt",
+        "D": "The buyer cancels an order"
+      },
+      "correct_answer": "A",
+      "explanation": "A debit note informs the buyer that their account has been debited — used when the seller undercharged or additional charges apply."
+    },
+    {
+      "id": 33,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A statement of account is prepared by the seller to show",
+      "options": {
+        "A": "The buyer's credit rating",
+        "B": "Transactions with a buyer and the balance owed",
+        "C": "The company's annual tax obligations",
+        "D": "The bank balance of the seller"
+      },
+      "correct_answer": "B",
+      "explanation": "A statement of account is sent by the seller showing all invoices, credit notes, payments received, and the balance outstanding over a period (usually monthly)."
+    },
+    {
+      "id": 34,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "Which document accompanies goods when they are dispatched to the buyer?",
+      "options": {
+        "A": "Delivery note",
+        "B": "Credit note",
+        "C": "Letter of credit",
+        "D": "Statement of account"
+      },
+      "correct_answer": "A",
+      "explanation": "A delivery note accompanies goods and describes the items being delivered. The buyer signs and returns a copy to confirm receipt."
+    },
+    {
+      "id": 35,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "An enquiry in a business transaction is sent by",
+      "options": {
+        "A": "The bank to a customer about an overdrawn account",
+        "B": "The customs authority to an importer",
+        "C": "The buyer to ask about goods and prices",
+        "D": "The seller to offer goods for sale"
+      },
+      "correct_answer": "C",
+      "explanation": "An enquiry is sent by the potential buyer to sellers requesting details about goods — availability, prices, terms, and delivery conditions."
+    },
+    {
+      "id": 36,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A quotation is sent by the seller to",
+      "options": {
+        "A": "Acknowledge receipt of payment",
+        "B": "Confirm that goods have been dispatched",
+        "C": "Demand payment for goods already supplied",
+        "D": "State the price and terms of supply"
+      },
+      "correct_answer": "D",
+      "explanation": "A quotation is sent in response to a buyer's enquiry, providing detailed information about prices, terms of sale, discounts, and delivery conditions."
+    },
+    {
+      "id": 37,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A receipt is issued by",
+      "options": {
+        "A": "The transport company to confirm safe delivery of goods",
+        "B": "The buyer to confirm that goods have been ordered",
+        "C": "The bank to confirm a cheque has been cleared",
+        "D": "The seller to acknowledge payment"
+      },
+      "correct_answer": "D",
+      "explanation": "A receipt is a written acknowledgement issued by the seller confirming that payment has been received from the buyer."
+    },
+    {
+      "id": 38,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A commercial bank primarily makes its profit by",
+      "options": {
+        "A": "Lending at a higher rate than it pays on deposits",
+        "B": "Selling shares to the public",
+        "C": "Printing money on behalf of the government",
+        "D": "Charging fees for government services"
+      },
+      "correct_answer": "A",
+      "explanation": "Commercial banks earn profit mainly from the interest spread — accepting deposits at lower rates and lending money at higher rates."
+    },
+    {
+      "id": 39,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A current account differs from a savings account in that",
+      "options": {
+        "A": "It allows withdrawal by cheque",
+        "B": "A savings account does not require a minimum balance",
+        "C": "A current account earns higher interest",
+        "D": "Only businesses can open a current account"
+      },
+      "correct_answer": "A",
+      "explanation": "A current (checking) account is designed for frequent transactions with unlimited withdrawals via cheques or debit cards. It generally pays no or minimal interest."
+    },
+    {
+      "id": 40,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A cheque is BEST described as",
+      "options": {
+        "A": "A promissory note issued by a trader",
+        "B": "A written order to a bank to pay a stated sum",
+        "C": "A document issued by the central bank to regulate money supply",
+        "D": "A receipt issued by a bank when a deposit is made"
+      },
+      "correct_answer": "B",
+      "explanation": "A cheque is a written instruction from an account holder directing their bank to pay a specified amount to a named person or bearer."
+    },
+    {
+      "id": 41,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A crossed cheque means",
+      "options": {
+        "A": "The cheque has been returned unpaid",
+        "B": "The cheque must be paid into a bank account",
+        "C": "The cheque has expired",
+        "D": "The cheque has been signed by two signatories"
+      },
+      "correct_answer": "B",
+      "explanation": "A crossed cheque has two parallel lines across its face. It cannot be cashed directly — it must be deposited into a bank account, improving security."
+    },
+    {
+      "id": 42,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "An overdraft facility allows a current account holder to",
+      "options": {
+        "A": "Withdraw more money than is in the account",
+        "B": "Earn extra interest on their deposits",
+        "C": "Transfer funds to another bank without charges",
+        "D": "Receive government social welfare payments"
+      },
+      "correct_answer": "A",
+      "explanation": "An overdraft allows a bank customer to withdraw funds in excess of their account balance up to an agreed limit. Interest is charged on the amount overdrawn."
+    },
+    {
+      "id": 43,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "The central bank of a country performs which of the following functions?",
+      "options": {
+        "A": "Insuring deposits of commercial bank customers",
+        "B": "Accepting deposits from the general public",
+        "C": "Selling goods to government ministries",
+        "D": "Acting as banker to the government"
+      },
+      "correct_answer": "D",
+      "explanation": "The central bank acts as the government's banker, controls money supply and credit, issues currency, regulates commercial banks, and acts as lender of last resort."
+    },
+    {
+      "id": 44,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A fixed deposit account earns a higher rate of interest because",
+      "options": {
+        "A": "The bank invests the deposits in the stock market",
+        "B": "It is the safest type of bank account",
+        "C": "The money cannot be withdrawn before a fixed date",
+        "D": "It is only available to high net-worth individuals"
+      },
+      "correct_answer": "C",
+      "explanation": "A fixed deposit (term deposit) earns higher interest because the depositor commits money for a fixed period, giving the bank certainty for lending. Early withdrawal may incur penalties."
+    },
+    {
+      "id": 45,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A letter of credit in international trade is issued by",
+      "options": {
+        "A": "The chamber of commerce of the importing country",
+        "B": "The central bank of the exporting country",
+        "C": "The importer's bank",
+        "D": "The exporter's shipping company"
+      },
+      "correct_answer": "C",
+      "explanation": "A letter of credit is issued by the importer's bank, guaranteeing the exporter payment once specified conditions (e.g., presentation of shipping documents) are fulfilled."
+    },
+    {
+      "id": 46,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A promissory note is a written promise by",
+      "options": {
+        "A": "A government agency promising to deliver goods",
+        "B": "A bank promising to pay the bearer on demand",
+        "C": "A seller promising to replace defective goods",
+        "D": "A debtor to pay a creditor on a fixed date"
+      },
+      "correct_answer": "D",
+      "explanation": "A promissory note is an unconditional written promise made by the debtor to pay a specified sum to the creditor on demand or at a specific future date."
+    },
+    {
+      "id": 47,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A bill of exchange is drawn by",
+      "options": {
+        "A": "The creditor and addressed to the debtor",
+        "B": "The importer and addressed to the exporter",
+        "C": "The central bank to regulate money supply",
+        "D": "The debtor (buyer) and addressed to the creditor"
+      },
+      "correct_answer": "A",
+      "explanation": "A bill of exchange is drawn by the creditor/seller and addressed to the debtor/buyer, ordering them to pay a specified sum on demand or at a future date."
+    },
+    {
+      "id": 48,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "Bank reconciliation statement is prepared to",
+      "options": {
+        "A": "Show profits earned by the bank in a year",
+        "B": "Show the number of customers served by a bank",
+        "C": "Explain why the bank and cash book balances differ",
+        "D": "Record all loans granted by the bank in a year"
+      },
+      "correct_answer": "C",
+      "explanation": "A bank reconciliation statement explains the differences between the company's cash book balance and the bank statement balance, due to items like unpresented cheques."
+    },
+    {
+      "id": 49,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A post-dated cheque is one that",
+      "options": {
+        "A": "Has been signed by two signatories",
+        "B": "Has been returned by the bank due to insufficient funds",
+        "C": "Was issued in the past and has since expired",
+        "D": "Bears a future date"
+      },
+      "correct_answer": "D",
+      "explanation": "A post-dated cheque carries a future date. The bank will not honour it until that date arrives."
+    },
+    {
+      "id": 50,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A stale cheque is one that",
+      "options": {
+        "A": "Is signed by an unauthorised person",
+        "B": "Is presented too long after its date",
+        "C": "Contains errors and has been altered",
+        "D": "Was issued on old paper"
+      },
+      "correct_answer": "B",
+      "explanation": "A stale cheque has not been presented for payment within the stipulated period (typically six months). Banks refuse to honour stale cheques."
+    },
+    {
+      "id": 51,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "The principle of indemnity in insurance states that",
+      "options": {
+        "A": "The insurer can recover losses from a third party who caused the damage",
+        "B": "The insured is restored to the position before the loss",
+        "C": "The insured must have a financial interest in the subject matter",
+        "D": "The insured must disclose all material facts"
+      },
+      "correct_answer": "B",
+      "explanation": "The principle of indemnity means insurance is not a means of profit — the insured is only compensated to the extent of actual financial loss, restoring them to their pre-loss position."
+    },
+    {
+      "id": 52,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "The principle of insurable interest means that",
+      "options": {
+        "A": "The insured must stand to lose if the item is damaged",
+        "B": "The insurer must pay all claims regardless of cause",
+        "C": "Any person can insure any property regardless of ownership",
+        "D": "All properties must be insured for their full market value"
+      },
+      "correct_answer": "A",
+      "explanation": "Insurable interest means the insured must have a financial stake — benefiting from the item's safety and suffering a financial loss if it is damaged or destroyed."
+    },
+    {
+      "id": 53,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "The principle of utmost good faith (uberrima fides) requires that",
+      "options": {
+        "A": "The insured need not reveal pre-existing conditions",
+        "B": "The contract must be witnessed by a government official",
+        "C": "Only the insurer must disclose information",
+        "D": "Both parties must disclose all material facts"
+      },
+      "correct_answer": "D",
+      "explanation": "Utmost good faith requires both parties to voluntarily disclose all material facts relevant to the insurance contract. Non-disclosure can void the policy."
+    },
+    {
+      "id": 54,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "Subrogation in insurance means",
+      "options": {
+        "A": "The insured can claim from multiple insurers for the same loss",
+        "B": "The insured transfers the policy to another person",
+        "C": "The insurer takes over the insured's right to recover the loss",
+        "D": "The insurer divides the risk with other insurers"
+      },
+      "correct_answer": "C",
+      "explanation": "Subrogation allows the insurer, after paying the insured's claim, to sue the third party responsible for the loss — preventing the insured from profiting twice."
+    },
+    {
+      "id": 55,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "Contribution as a principle of insurance applies when",
+      "options": {
+        "A": "The insurer deducts a contribution from the insured before paying",
+        "B": "A group of firms jointly insure a very large risk",
+        "C": "The same property is insured with several insurers",
+        "D": "Several people contribute to one insurance fund"
+      },
+      "correct_answer": "C",
+      "explanation": "The principle of contribution applies when the same risk is covered by two or more insurers. Each insurer pays only their proportionate share of the loss."
+    },
+    {
+      "id": 56,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "A premium in insurance refers to",
+      "options": {
+        "A": "The sum paid by the insurer to the insured in a claim",
+        "B": "The additional commission earned by the insurance broker",
+        "C": "The regular payment made by the insured",
+        "D": "The excess amount the insured must pay before a claim is settled"
+      },
+      "correct_answer": "C",
+      "explanation": "A premium is the sum paid by the policyholder to the insurance company at regular intervals in exchange for insurance coverage."
+    },
+    {
+      "id": 57,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "Life assurance differs from general insurance mainly in that",
+      "options": {
+        "A": "Life assurance does not require payment of premiums",
+        "B": "The event insured against is certain to happen",
+        "C": "Life assurance is only available to business owners",
+        "D": "Life assurance is compulsory by law"
+      },
+      "correct_answer": "B",
+      "explanation": "Life assurance covers death, which is certain to occur — only the timing is unknown. General insurance covers uncertain events (fire, theft) that may or may not happen."
+    },
+    {
+      "id": 58,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "Which of the following risks is NOT normally insurable?",
+      "options": {
+        "A": "Fire damage to a building",
+        "B": "Loss due to a fall in market prices",
+        "C": "Death of a breadwinner",
+        "D": "Theft of a motor vehicle"
+      },
+      "correct_answer": "B",
+      "explanation": "Speculative risks (where there is a possibility of gain, like market price fluctuations) are not insurable. Only pure risks (where only loss can occur) are insurable."
+    },
+    {
+      "id": 59,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "A third-party motor insurance policy covers",
+      "options": {
+        "A": "Damage to the insured's own vehicle",
+        "B": "Both the insured's vehicle and third party liabilities",
+        "C": "Medical expenses of the insured driver",
+        "D": "Injury or damage caused to other people"
+      },
+      "correct_answer": "D",
+      "explanation": "Third-party insurance (the minimum required by law) covers only liabilities to other people — injuries or property damage caused to third parties by the insured driver."
+    },
+    {
+      "id": 60,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "Reinsurance means",
+      "options": {
+        "A": "An insured taking out a second insurance policy on the same risk",
+        "B": "An insurance contract that covers more than one person",
+        "C": "An insurer passing part of a risk to another insurer",
+        "D": "A policy that is renewed after it expires"
+      },
+      "correct_answer": "C",
+      "explanation": "Reinsurance is the practice of an insurer transferring part of its risk to another insurance company (reinsurer) to reduce exposure to large claims."
+    },
+    {
+      "id": 61,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "Which mode of transport is most suitable for heavy and bulky goods over long distances at low cost within a country?",
+      "options": {
+        "A": "Air transport",
+        "B": "Road transport",
+        "C": "Rail transport",
+        "D": "Pipeline transport"
+      },
+      "correct_answer": "C",
+      "explanation": "Rail transport is best suited for carrying heavy, bulky goods (coal, minerals, machinery) over long distances cheaply and efficiently."
+    },
+    {
+      "id": 62,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "A bill of lading is a document used in",
+      "options": {
+        "A": "Road transport",
+        "B": "Sea transport",
+        "C": "Rail transport",
+        "D": "Air transport"
+      },
+      "correct_answer": "B",
+      "explanation": "A bill of lading is issued by the shipping company to the shipper. It serves as a receipt for goods, evidence of the contract of carriage, and a document of title."
+    },
+    {
+      "id": 63,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "An airway bill is to air transport as a bill of lading is to",
+      "options": {
+        "A": "Sea transport",
+        "B": "Pipeline transport",
+        "C": "Rail transport",
+        "D": "Road transport"
+      },
+      "correct_answer": "A",
+      "explanation": "An airway bill (air waybill) is the document for air cargo, just as a bill of lading is used for sea transport. Both serve as receipt, contract, and document of title."
+    },
+    {
+      "id": 64,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "Which of the following is an advantage of air transport?",
+      "options": {
+        "A": "It is the cheapest form of transport",
+        "B": "It is the fastest means of transport",
+        "C": "It is available in remote areas without infrastructure",
+        "D": "It can carry the heaviest and most bulky goods"
+      },
+      "correct_answer": "B",
+      "explanation": "Air transport is the fastest mode, ideal for high-value, perishable, or urgently needed goods. Its main disadvantages are high cost and limited capacity."
+    },
+    {
+      "id": 65,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "Pipeline transport is most commonly used to move",
+      "options": {
+        "A": "Heavy machinery and equipment",
+        "B": "Livestock and agricultural produce",
+        "C": "Liquids and gases",
+        "D": "Packaged consumer goods"
+      },
+      "correct_answer": "C",
+      "explanation": "Pipelines are designed for continuous movement of liquids (crude oil, petroleum products) and gases (natural gas) over long distances."
+    },
+    {
+      "id": 66,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "Containerisation in sea transport refers to",
+      "options": {
+        "A": "Packing goods into standard-sized metal boxes",
+        "B": "Placing goods in sealed tanks for liquid transport",
+        "C": "Covering goods with protective wrapping before shipping",
+        "D": "Storing goods in bonded warehouses at the seaport"
+      },
+      "correct_answer": "A",
+      "explanation": "Containerisation involves packing goods into standardised intermodal containers transferable between ships, trucks, and trains, reducing handling costs and transit times."
+    },
+    {
+      "id": 67,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "A freight note is a document that shows",
+      "options": {
+        "A": "The customs duty payable on imported goods",
+        "B": "The insurance premium for goods in transit",
+        "C": "The weight and dimensions of goods to be exported",
+        "D": "The charge for transporting goods"
+      },
+      "correct_answer": "D",
+      "explanation": "A freight note is issued by the carrier and details the charges for transporting the goods from one point to another."
+    },
+    {
+      "id": 68,
+      "topic": "Warehousing",
+      "difficulty": "medium",
+      "question": "The primary function of a warehouse is to",
+      "options": {
+        "A": "Transport goods from producers to retailers",
+        "B": "Store goods until they are needed",
+        "C": "Provide retail services to the final consumer",
+        "D": "Process and manufacture goods for sale"
+      },
+      "correct_answer": "B",
+      "explanation": "A warehouse provides safe storage of goods between the time of production and the time of consumption, bridging the time gap between supply and demand."
+    },
+    {
+      "id": 69,
+      "topic": "Warehousing",
+      "difficulty": "medium",
+      "question": "A bonded warehouse is used to store",
+      "options": {
+        "A": "Frozen and perishable goods only",
+        "B": "Goods awaiting transportation to retailers",
+        "C": "Imported goods on which duty has not been paid",
+        "D": "Goods belonging to government ministries"
+      },
+      "correct_answer": "C",
+      "explanation": "A bonded warehouse stores imported goods on which import duty has not yet been paid. Goods are released only when duty is paid, operating under customs control."
+    },
+    {
+      "id": 70,
+      "topic": "Warehousing",
+      "difficulty": "medium",
+      "question": "A warehouse warrant is a document that",
+      "options": {
+        "A": "Proves ownership of goods in a warehouse",
+        "B": "Gives permission to build a warehouse",
+        "C": "Shows the customs duty paid on imported goods",
+        "D": "Certifies the quality of goods stored"
+      },
+      "correct_answer": "A",
+      "explanation": "A warehouse warrant is a receipt issued by the warehouse owner proving ownership of stored goods. It can be used as collateral to obtain a bank loan."
+    },
+    {
+      "id": 71,
+      "topic": "Warehousing",
+      "difficulty": "medium",
+      "question": "Cold storage warehouses are specifically designed for",
+      "options": {
+        "A": "Storing perishable goods",
+        "B": "Storing goods in transit at seaports",
+        "C": "Storing flammable materials at low temperatures",
+        "D": "Storing imported electronics and machinery"
+      },
+      "correct_answer": "A",
+      "explanation": "Cold storage warehouses are equipped with refrigeration to preserve perishable goods (food items, pharmaceuticals, flowers) and extend their shelf life."
+    },
+    {
+      "id": 72,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "The main aim of advertising is to",
+      "options": {
+        "A": "Persuade consumers to buy",
+        "B": "Generate revenue for the media industry",
+        "C": "Reduce the prices of goods in the market",
+        "D": "Regulate business activities in the country"
+      },
+      "correct_answer": "A",
+      "explanation": "Advertising serves three key purposes: informing potential customers about products, persuading them to buy, and reminding existing customers to continue buying."
+    },
+    {
+      "id": 73,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Informative advertising is mainly used when",
+      "options": {
+        "A": "A product is about to be withdrawn",
+        "B": "A company wants to increase brand loyalty",
+        "C": "A new product is introduced",
+        "D": "A product faces heavy competition"
+      },
+      "correct_answer": "C",
+      "explanation": "Informative advertising is used primarily at the introduction stage of a product's life cycle to create awareness about a new product."
+    },
+    {
+      "id": 74,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Generic (collective) advertising is directed at",
+      "options": {
+        "A": "Advertising products that are generic and have no brand name",
+        "B": "Advertising to a specific demographic group",
+        "C": "Promoting one specific company's brand",
+        "D": "Promoting a whole industry"
+      },
+      "correct_answer": "D",
+      "explanation": "Generic advertising promotes an entire industry or category (e.g., 'Drink more milk'), often funded jointly by industry associations."
+    },
+    {
+      "id": 75,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "An advertising medium refers to",
+      "options": {
+        "A": "The content of the advertisement",
+        "B": "The cost of producing an advertisement",
+        "C": "The means by which an advertisement is passed on",
+        "D": "The agency that creates advertisements"
+      },
+      "correct_answer": "C",
+      "explanation": "An advertising medium is the channel used to deliver the advertising message — examples include television, radio, newspapers, billboards, and social media."
+    },
+    {
+      "id": 76,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Point-of-sale advertising includes",
+      "options": {
+        "A": "Window displays",
+        "B": "Newspaper advertisements",
+        "C": "Television commercials",
+        "D": "Radio jingles"
+      },
+      "correct_answer": "A",
+      "explanation": "Point-of-sale (POS) advertising is carried out at the place where goods are sold, including window displays, shelf displays, posters, and handbills."
+    },
+    {
+      "id": 77,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Below-the-line advertising refers to",
+      "options": {
+        "A": "Promotion that does not use the mass media",
+        "B": "Advertising on television and radio broadcasts",
+        "C": "Advertising on billboards and outdoor hoardings",
+        "D": "Advertising in print media such as newspapers"
+      },
+      "correct_answer": "A",
+      "explanation": "Below-the-line (BTL) advertising refers to promotional activities that do not use paid mass media — including sales promotions, direct marketing, and trade fairs."
+    },
+    {
+      "id": 78,
+      "topic": "Business Units — Sole Trader",
+      "difficulty": "medium",
+      "question": "A sole trader business is one that is",
+      "options": {
+        "A": "A company with only one product line",
+        "B": "Owned by one person but managed by a board of directors",
+        "C": "Owned and controlled by one person",
+        "D": "A government-owned business with one outlet"
+      },
+      "correct_answer": "C",
+      "explanation": "A sole trader (sole proprietorship) is owned and operated by one individual who provides all capital, makes all decisions, and has unlimited liability for all debts."
+    },
+    {
+      "id": 79,
+      "topic": "Business Units — Sole Trader",
+      "difficulty": "medium",
+      "question": "The main DISADVANTAGE of a sole trader business is",
+      "options": {
+        "A": "Ease of formation",
+        "B": "Unlimited liability",
+        "C": "Maximum confidentiality of business information",
+        "D": "Complete control over business decisions"
+      },
+      "correct_answer": "B",
+      "explanation": "The main disadvantage of a sole trader is unlimited liability — the owner is personally responsible for all business debts including with personal assets."
+    },
+    {
+      "id": 80,
+      "topic": "Business Units — Partnership",
+      "difficulty": "medium",
+      "question": "A sleeping (dormant) partner is one who",
+      "options": {
+        "A": "Handles all financial matters of the partnership",
+        "B": "Provides capital but does not take part in management",
+        "C": "Joins the partnership temporarily for a specific project",
+        "D": "Manages the business but does not invest capital"
+      },
+      "correct_answer": "B",
+      "explanation": "A dormant partner contributes capital and shares profits/losses but does not participate in day-to-day management."
+    },
+    {
+      "id": 81,
+      "topic": "Business Units — Partnership",
+      "difficulty": "medium",
+      "question": "A limited partner in a partnership has",
+      "options": {
+        "A": "Unlimited liability for all business debts",
+        "B": "Priority over other partners in profit sharing",
+        "C": "The right to manage and represent the partnership",
+        "D": "Liability limited to the capital invested"
+      },
+      "correct_answer": "D",
+      "explanation": "A limited partner's liability is restricted to the amount invested. They cannot participate in management. There must always be at least one general partner with unlimited liability."
+    },
+    {
+      "id": 82,
+      "topic": "Business Units — Partnership",
+      "difficulty": "medium",
+      "question": "The maximum number of partners allowed in a general business partnership in Nigeria is",
+      "options": {
+        "A": "20",
+        "B": "50",
+        "C": "5",
+        "D": "10"
+      },
+      "correct_answer": "A",
+      "explanation": "In most countries, the maximum number of partners in an ordinary partnership is 20. The minimum is 2."
+    },
+    {
+      "id": 83,
+      "topic": "Business Units — Partnership",
+      "difficulty": "medium",
+      "question": "In the absence of a partnership agreement, profits are shared among partners",
+      "options": {
+        "A": "Equally among all partners",
+        "B": "Based on seniority and experience",
+        "C": "As decided by the most senior partner",
+        "D": "In proportion to capital contributed"
+      },
+      "correct_answer": "A",
+      "explanation": "Under the Partnership Act, in the absence of an agreement, profits and losses are shared equally among all partners."
+    },
+    {
+      "id": 84,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "The memorandum of association of a company sets out",
+      "options": {
+        "A": "The salaries of all company directors",
+        "B": "The profit-sharing formula for shareholders",
+        "C": "The company's name, objects and capital",
+        "D": "The internal rules governing management of the company"
+      },
+      "correct_answer": "C",
+      "explanation": "The memorandum of association is an external document defining the company's relationship with the outside world — covering name, registered office, objectives, and authorised capital."
+    },
+    {
+      "id": 85,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "The articles of association of a company govern",
+      "options": {
+        "A": "The tax obligations of the company",
+        "B": "The company's external dealings with the public",
+        "C": "The internal management of the company",
+        "D": "The company's relationship with its suppliers"
+      },
+      "correct_answer": "C",
+      "explanation": "The articles of association are internal rules regulating how the company is managed — directors' powers, voting rights, dividend policy, share transfers, and meeting procedures."
+    },
+    {
+      "id": 86,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "A public limited company (PLC) differs from a private limited company in that",
+      "options": {
+        "A": "It can offer its shares to the public",
+        "B": "A PLC has unlimited liability",
+        "C": "A private company must have a minimum of 50 shareholders",
+        "D": "A PLC does not require a memorandum of association"
+      },
+      "correct_answer": "A",
+      "explanation": "A public limited company can offer shares to the general public and have shares listed on a stock exchange. A private company cannot offer shares to the public."
+    },
+    {
+      "id": 87,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "A debenture is",
+      "options": {
+        "A": "A long-term loan raised by a company",
+        "B": "A dividend paid to preference shareholders",
+        "C": "A share issued to founders of a company",
+        "D": "A government bond issued to fund infrastructure"
+      },
+      "correct_answer": "A",
+      "explanation": "A debenture is a fixed-interest debt instrument (loan certificate) issued by a company to raise long-term finance. Debenture holders are creditors, not shareholders."
+    },
+    {
+      "id": 88,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "Preference shareholders have priority over ordinary shareholders regarding",
+      "options": {
+        "A": "Electing the board of directors",
+        "B": "Access to company financial reports",
+        "C": "Voting rights at company general meetings",
+        "D": "Payment of dividends"
+      },
+      "correct_answer": "D",
+      "explanation": "Preference shareholders receive their fixed dividend before ordinary shareholders and are repaid their capital before ordinary shareholders in liquidation."
+    },
+    {
+      "id": 89,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "A prospectus is a document issued by a public limited company to",
+      "options": {
+        "A": "Register the company with the Corporate Affairs Commission",
+        "B": "Inform shareholders of proposed dividend payments",
+        "C": "Notify creditors of the company's financial position",
+        "D": "Invite the public to buy its shares"
+      },
+      "correct_answer": "D",
+      "explanation": "A prospectus is issued when a public company offers shares or debentures to the public for the first time. It contains details about the company, its finances, and the terms of the offer."
+    },
+    {
+      "id": 90,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "A certificate of incorporation is significant because",
+      "options": {
+        "A": "It brings the company into existence",
+        "B": "It authorises a company to issue shares to the public",
+        "C": "It gives a company permission to open a bank account",
+        "D": "It grants tax exemption to a newly formed company"
+      },
+      "correct_answer": "A",
+      "explanation": "A certificate of incorporation marks the legal birth of the company as a separate legal entity, distinct from its owners."
+    },
+    {
+      "id": 91,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "Authorised share capital refers to",
+      "options": {
+        "A": "The shares retained by the founders of a company",
+        "B": "The capital contributed by preference shareholders only",
+        "C": "The maximum share capital a company may issue",
+        "D": "The total shares actually issued and sold to shareholders"
+      },
+      "correct_answer": "C",
+      "explanation": "Authorised (nominal) share capital is the maximum amount of share capital permitted to be issued, as stated in the memorandum of association. It may differ from issued capital."
+    },
+    {
+      "id": 92,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "Ordinary shares are also known as",
+      "options": {
+        "A": "Bearer shares",
+        "B": "Debentures",
+        "C": "Preference shares",
+        "D": "Equity shares"
+      },
+      "correct_answer": "D",
+      "explanation": "Ordinary shares are also called equity shares. Ordinary shareholders are the residual owners, sharing in profits after all other claims but bearing the highest risk."
+    },
+    {
+      "id": 93,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "Dividends paid to shareholders come from",
+      "options": {
+        "A": "The company's share capital",
+        "B": "The company's profits after tax",
+        "C": "Government subsidies to the company",
+        "D": "The company's bank loans"
+      },
+      "correct_answer": "B",
+      "explanation": "Dividends are distributions of a company's after-tax profits to shareholders, recommended by the board and approved at the Annual General Meeting (AGM)."
+    },
+    {
+      "id": 94,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "A holding (parent) company is one that",
+      "options": {
+        "A": "Manages the day-to-day operations of a group of companies",
+        "B": "Holds all shares in trust for the shareholders",
+        "C": "Provides warehousing facilities for other companies",
+        "D": "Controls other companies through its shares"
+      },
+      "correct_answer": "D",
+      "explanation": "A holding company acquires a controlling interest (usually more than 50% of shares) in other companies (subsidiaries), allowing it to control their management."
+    },
+    {
+      "id": 95,
+      "topic": "Business Units",
+      "difficulty": "medium",
+      "question": "Horizontal integration occurs when",
+      "options": {
+        "A": "A small company sells shares to the public for the first time",
+        "B": "Firms at the same stage of production combine",
+        "C": "A company takes over a supplier of its raw materials",
+        "D": "A company diversifies into an entirely different industry"
+      },
+      "correct_answer": "B",
+      "explanation": "Horizontal integration is the merger or takeover of firms at the same stage of production in the same industry — it reduces competition and achieves economies of scale."
+    },
+    {
+      "id": 96,
+      "topic": "Business Units",
+      "difficulty": "medium",
+      "question": "Vertical integration occurs when",
+      "options": {
+        "A": "Firms at different stages of production combine",
+        "B": "A company diversifies into unrelated industries",
+        "C": "A company merges with another at the same stage of production",
+        "D": "Two competing companies agree to set the same prices"
+      },
+      "correct_answer": "A",
+      "explanation": "Vertical integration involves acquiring firms at different stages of the production/distribution process, helping reduce costs and secure supply or distribution channels."
+    },
+    {
+      "id": 97,
+      "topic": "Cooperative Societies",
+      "difficulty": "medium",
+      "question": "The Rochdale Principles are associated with the cooperative movement because",
+      "options": {
+        "A": "They were the first laws governing cooperatives enacted in Rochdale",
+        "B": "They describe how cooperative banks should operate",
+        "C": "They set the taxation rules for cooperatives worldwide",
+        "D": "They were set out by the Rochdale Pioneers in 1844"
+      },
+      "correct_answer": "D",
+      "explanation": "The Rochdale Pioneers (1844) established the first successful consumer cooperative. Their principles — open membership, democratic control (one member, one vote), surplus distribution — became the foundation of the global cooperative movement."
+    },
+    {
+      "id": 98,
+      "topic": "Cooperative Societies",
+      "difficulty": "medium",
+      "question": "Which of the following is a feature of a cooperative society?",
+      "options": {
+        "A": "Profit is the primary motive",
+        "B": "Each member has one vote",
+        "C": "Shares can be freely transferred to non-members",
+        "D": "Only wealthy individuals can become members"
+      },
+      "correct_answer": "B",
+      "explanation": "Democratic control — one member, one vote — is a key cooperative principle, regardless of the number of shares held. This distinguishes cooperatives from companies."
+    },
+    {
+      "id": 99,
+      "topic": "Public Enterprises",
+      "difficulty": "medium",
+      "question": "A public corporation is an enterprise that is",
+      "options": {
+        "A": "A cooperative society sponsored by the government",
+        "B": "Owned by the government to provide services",
+        "C": "A partnership between the government and private investors",
+        "D": "Owned by private shareholders and listed on the stock exchange"
+      },
+      "correct_answer": "B",
+      "explanation": "A public corporation (statutory corporation) is wholly owned and controlled by the government, set up by an Act of Parliament to provide essential services such as electricity and water."
+    },
+    {
+      "id": 100,
+      "topic": "Public Enterprises",
+      "difficulty": "medium",
+      "question": "Privatisation refers to the process of",
+      "options": {
+        "A": "Government taking over private businesses to provide essential services",
+        "B": "Selling government enterprises to private owners",
+        "C": "Restricting foreign companies from operating in a country",
+        "D": "Converting a private company into a cooperative society"
+      },
+      "correct_answer": "B",
+      "explanation": "Privatisation transfers ownership and/or control of state-owned enterprises to the private sector, aiming to improve efficiency, reduce government expenditure, and attract private investment."
+    },
+    {
+      "id": 101,
+      "topic": "Money",
+      "difficulty": "medium",
+      "question": "Which of the following is a primary function of money?",
+      "options": {
+        "A": "Standard of deferred payment",
+        "B": "Store of value",
+        "C": "Transfer of value",
+        "D": "Medium of exchange"
+      },
+      "correct_answer": "D",
+      "explanation": "Medium of exchange is a primary function of money, together with measure of value (unit of account). Store of value, standard of deferred payment and transfer of value are secondary functions."
+    },
+    {
+      "id": 102,
+      "topic": "Money",
+      "difficulty": "medium",
+      "question": "The problem of double coincidence of wants is associated with a",
+      "options": {
+        "A": "Barter economy",
+        "B": "Credit economy",
+        "C": "Monetary economy",
+        "D": "Cashless economy"
+      },
+      "correct_answer": "A",
+      "explanation": "In a barter economy, trade requires each party to want exactly what the other has. Money eliminates this problem by acting as a universally accepted medium of exchange."
+    },
+    {
+      "id": 103,
+      "topic": "Money",
+      "difficulty": "medium",
+      "question": "Token money refers to",
+      "options": {
+        "A": "Money whose face value is above its metal value",
+        "B": "Foreign currency used in international trade",
+        "C": "Money whose face value equals its intrinsic value",
+        "D": "Electronic money used only for online transactions"
+      },
+      "correct_answer": "A",
+      "explanation": "Token money (e.g., coins) has a face value exceeding its intrinsic (material) worth. A coin is worth more as currency than the metal it is made of."
+    },
+    {
+      "id": 104,
+      "topic": "Money",
+      "difficulty": "medium",
+      "question": "Inflation is defined as",
+      "options": {
+        "A": "An increase in a country's money supply by the central bank",
+        "B": "A continuous rise in the general price level",
+        "C": "A decrease in the purchasing power of foreign currency",
+        "D": "A decrease in the general price level over time"
+      },
+      "correct_answer": "B",
+      "explanation": "Inflation is a sustained and general rise in the price level over time, reducing the purchasing power of money. It is measured by price indices such as the Consumer Price Index (CPI)."
+    },
+    {
+      "id": 105,
+      "topic": "Trade Terms and Credit",
+      "difficulty": "medium",
+      "question": "Trade discount is",
+      "options": {
+        "A": "Interest charged on goods sold on credit",
+        "B": "A reduction in the list price given to a trader",
+        "C": "A bonus given to loyal customers at year end",
+        "D": "A reduction given to a buyer who pays cash immediately"
+      },
+      "correct_answer": "B",
+      "explanation": "Trade discount is a reduction from the published (list) price given to buyers in the same trade or for bulk purchases, deducted before the invoice is prepared."
+    },
+    {
+      "id": 106,
+      "topic": "Trade Terms and Credit",
+      "difficulty": "medium",
+      "question": "Cash discount is offered to encourage",
+      "options": {
+        "A": "Retailers to stock more of a product",
+        "B": "Buyers to purchase in large quantities",
+        "C": "Customers to visit the store during off-peak periods",
+        "D": "Buyers to pay their debts promptly"
+      },
+      "correct_answer": "D",
+      "explanation": "Cash discount is a reduction given as an incentive for prompt payment — e.g., '2/10 net 30' means a 2% discount if paid within 10 days."
+    },
+    {
+      "id": 107,
+      "topic": "Trade Terms and Credit",
+      "difficulty": "medium",
+      "question": "The term 'COD' in a business transaction means",
+      "options": {
+        "A": "Cheque on Demand",
+        "B": "Credit on Delivery",
+        "C": "Cash on Delivery",
+        "D": "Collect on Despatch"
+      },
+      "correct_answer": "C",
+      "explanation": "COD stands for Cash on Delivery — payment is made by the buyer when goods are delivered, eliminating credit risk for the seller."
+    },
+    {
+      "id": 108,
+      "topic": "Trade Terms and Credit",
+      "difficulty": "medium",
+      "question": "Under hire purchase, ownership of goods",
+      "options": {
+        "A": "Passes to the buyer immediately on taking possession",
+        "B": "Is shared equally between buyer and seller",
+        "C": "Passes to the buyer after the first payment",
+        "D": "Remains with the seller until the last instalment"
+      },
+      "correct_answer": "D",
+      "explanation": "Under hire purchase, the buyer takes possession immediately but ownership only transfers when the final payment is made."
+    },
+    {
+      "id": 109,
+      "topic": "Trade Terms and Credit",
+      "difficulty": "medium",
+      "question": "A mortgage is a loan that is",
+      "options": {
+        "A": "Given by the central bank to commercial banks",
+        "B": "A short-term overdraft facility for businesses",
+        "C": "A loan given to the government by international donors",
+        "D": "Secured on property"
+      },
+      "correct_answer": "D",
+      "explanation": "A mortgage is a long-term loan secured by property. If the borrower defaults, the lender has the right to sell the property to recover the loan."
+    },
+    {
+      "id": 110,
+      "topic": "Foreign Trade Documents",
+      "difficulty": "medium",
+      "question": "An import licence is a document that",
+      "options": {
+        "A": "Gives permission to import certain goods",
+        "B": "Shows the customs duty paid on imported goods",
+        "C": "Insures goods during transit",
+        "D": "Certifies the quality of imported goods"
+      },
+      "correct_answer": "A",
+      "explanation": "An import licence is an official government document authorising the import of specified goods. It is a trade restriction tool used to control the volume, type, or source of imports."
+    },
+    {
+      "id": 111,
+      "topic": "Foreign Trade Documents",
+      "difficulty": "medium",
+      "question": "A certificate of origin is issued to",
+      "options": {
+        "A": "Confirm that customs duties have been paid",
+        "B": "Show the country where the goods were made",
+        "C": "Show the insurance value of exported goods",
+        "D": "Show the route goods will take to reach the destination"
+      },
+      "correct_answer": "B",
+      "explanation": "A certificate of origin certifies the country where goods were manufactured, used by customs authorities to determine applicable tariff rates."
+    },
+    {
+      "id": 112,
+      "topic": "Foreign Trade Documents",
+      "difficulty": "medium",
+      "question": "FOB (Free On Board) in international trade means",
+      "options": {
+        "A": "The buyer pays for freight from the seller's warehouse to the port",
+        "B": "The seller pays all costs until the goods are on the ship",
+        "C": "All costs are shared equally between buyer and seller",
+        "D": "The seller bears all costs and risks until goods are delivered to the buyer's door"
+      },
+      "correct_answer": "B",
+      "explanation": "Under FOB terms, the seller delivers goods to the named port and loads them. Once loaded, risk and costs transfer to the buyer who arranges freight and insurance."
+    },
+    {
+      "id": 113,
+      "topic": "Foreign Trade Documents",
+      "difficulty": "medium",
+      "question": "CIF (Cost, Insurance, and Freight) means the seller",
+      "options": {
+        "A": "Pays for goods, insurance and freight to the port",
+        "B": "Pays only for freight to the port of shipment",
+        "C": "Bears all costs until goods are delivered to the buyer's premises",
+        "D": "Only pays the cost of production"
+      },
+      "correct_answer": "A",
+      "explanation": "Under CIF terms, the seller pays for the cost of goods, marine insurance, and freight to the buyer's named destination port."
+    },
+    {
+      "id": 114,
+      "topic": "Foreign Trade Documents",
+      "difficulty": "medium",
+      "question": "A consular invoice is used in international trade to",
+      "options": {
+        "A": "Record goods stored in a warehouse",
+        "B": "Request payment from the buyer's bank",
+        "C": "Confirm the value of goods to the importing country",
+        "D": "Insure goods during shipment"
+      },
+      "correct_answer": "C",
+      "explanation": "A consular invoice is certified by the consul of the importing country and used by customs authorities to verify origin, quantity, and value of goods for customs assessment."
+    },
+    {
+      "id": 115,
+      "topic": "Market",
+      "difficulty": "medium",
+      "question": "In commerce, a market refers to",
+      "options": {
+        "A": "Only a physical place where buyers and sellers meet",
+        "B": "A place where only agricultural produce is sold",
+        "C": "A government-controlled distribution centre",
+        "D": "Any arrangement that brings buyers and sellers together"
+      },
+      "correct_answer": "D",
+      "explanation": "A market in commerce is not necessarily a physical place — it is any arrangement (including telephone or internet) where buyers and sellers interact to exchange goods or services."
+    },
+    {
+      "id": 116,
+      "topic": "Market",
+      "difficulty": "medium",
+      "question": "A commodity exchange is a market where",
+      "options": {
+        "A": "Raw materials are bought and sold in large quantities",
+        "B": "Shares of companies are listed and traded",
+        "C": "Foreign currencies are exchanged",
+        "D": "Finished consumer goods are sold directly to consumers"
+      },
+      "correct_answer": "A",
+      "explanation": "A commodity exchange is an organised market for trading standardised raw materials or primary commodities (oil, cocoa, coffee, gold) often through futures contracts."
+    },
+    {
+      "id": 117,
+      "topic": "Market",
+      "difficulty": "medium",
+      "question": "The stock exchange performs which of the following functions?",
+      "options": {
+        "A": "It controls the prices of goods in the economy",
+        "B": "It provides loans to businesses and individuals",
+        "C": "It provides a market for shares and bonds",
+        "D": "It manufactures and distributes national currency"
+      },
+      "correct_answer": "C",
+      "explanation": "The stock exchange is an organised market for the buying and selling of previously issued securities — company shares, government bonds, and debentures."
+    },
+    {
+      "id": 118,
+      "topic": "Market",
+      "difficulty": "medium",
+      "question": "The money market deals primarily in",
+      "options": {
+        "A": "Physical commodities such as gold and crude oil",
+        "B": "Foreign currency exchanges between countries",
+        "C": "Long-term financial instruments such as shares and debentures",
+        "D": "Short-term loans such as Treasury bills"
+      },
+      "correct_answer": "D",
+      "explanation": "The money market is a market for short-term financial instruments with maturities of one year or less."
+    },
+    {
+      "id": 119,
+      "topic": "Market",
+      "difficulty": "medium",
+      "question": "The capital market deals in",
+      "options": {
+        "A": "Physical commodities at the commodity exchange",
+        "B": "Short-term credit instruments maturing in less than one year",
+        "C": "Long-term finance such as shares and bonds",
+        "D": "Foreign exchange transactions"
+      },
+      "correct_answer": "C",
+      "explanation": "The capital market is a market for long-term financial instruments — shares (equities) and bonds/debentures — used to raise long-term capital."
+    },
+    {
+      "id": 120,
+      "topic": "Stock Exchange",
+      "difficulty": "medium",
+      "question": "A stockbroker's primary role in the stock exchange is to",
+      "options": {
+        "A": "Set the prices at which shares are bought and sold",
+        "B": "Buy and sell shares on behalf of clients",
+        "C": "Issue new shares on behalf of companies",
+        "D": "Regulate the activities of the stock exchange"
+      },
+      "correct_answer": "B",
+      "explanation": "A stockbroker is a licensed professional who executes buy and sell orders for securities on behalf of investors, earning a commission on each transaction."
+    },
+    {
+      "id": 121,
+      "topic": "Stock Exchange",
+      "difficulty": "medium",
+      "question": "A bull in the stock market is an investor who",
+      "options": {
+        "A": "Holds shares indefinitely without selling",
+        "B": "Buys shares in all companies regardless of performance",
+        "C": "Sells shares expecting prices to fall so they can buy back cheaper",
+        "D": "Buys shares expecting their prices to rise"
+      },
+      "correct_answer": "D",
+      "explanation": "A bull is an optimistic investor who buys securities expecting their prices to rise. A bear does the opposite — selling in expectation of falling prices."
+    },
+    {
+      "id": 122,
+      "topic": "Balance of Payments",
+      "difficulty": "medium",
+      "question": "The balance of payments of a country records",
+      "options": {
+        "A": "The assets and liabilities of the central bank",
+        "B": "All dealings between a country and the rest of the world",
+        "C": "All revenues and expenditures of the government during a year",
+        "D": "The total value of goods produced in the country in a year"
+      },
+      "correct_answer": "B",
+      "explanation": "The balance of payments (BOP) is a systematic record of all economic transactions between a country's residents and the rest of the world over a given period."
+    },
+    {
+      "id": 123,
+      "topic": "Balance of Payments",
+      "difficulty": "medium",
+      "question": "Which of the following would be recorded in the current account of a country's balance of payments?",
+      "options": {
+        "A": "Purchases of government bonds by foreign investors",
+        "B": "Foreign direct investment flows",
+        "C": "Loans from the International Monetary Fund",
+        "D": "Exports and imports of goods"
+      },
+      "correct_answer": "D",
+      "explanation": "The current account records trade in goods (visible trade), trade in services (invisible trade), income (wages, dividends), and current transfers (remittances)."
+    },
+    {
+      "id": 124,
+      "topic": "Consumer Protection",
+      "difficulty": "medium",
+      "question": "The Federal Competition and Consumer Protection Commission (FCCPC), which replaced the Consumer Protection Council, was established in Nigeria to",
+      "options": {
+        "A": "Protect consumers from unfair practices",
+        "B": "Regulate imports and exports",
+        "C": "Collect taxes on behalf of the government",
+        "D": "Set prices for essential goods in the market"
+      },
+      "correct_answer": "A",
+      "explanation": "The FCCPC was created by the Federal Competition and Consumer Protection Act of 2018, which replaced the Consumer Protection Council. It protects consumers and promotes fair competition."
+    },
+    {
+      "id": 125,
+      "topic": "Consumer Protection",
+      "difficulty": "medium",
+      "question": "The phrase 'caveat emptor' means",
+      "options": {
+        "A": "The buyer is always right",
+        "B": "Let the seller beware",
+        "C": "Both buyer and seller share responsibility",
+        "D": "Let the buyer beware"
+      },
+      "correct_answer": "D",
+      "explanation": "'Caveat emptor' (Latin) means 'let the buyer beware.' It placed responsibility on buyers to check quality before purchase. Consumer protection laws have largely replaced this doctrine."
+    },
+    {
+      "id": 126,
+      "topic": "Consumer Protection",
+      "difficulty": "medium",
+      "question": "NAFDAC in Nigeria is primarily responsible for",
+      "options": {
+        "A": "Setting standards for industrial goods and electronics",
+        "B": "Controlling the prices of pharmaceuticals",
+        "C": "Controlling the quality of food and drugs",
+        "D": "Protecting companies from patent infringement"
+      },
+      "correct_answer": "C",
+      "explanation": "NAFDAC (National Agency for Food and Drug Administration and Control) regulates the manufacture, importation, distribution, and sale of food, drugs, cosmetics, and medical devices."
+    },
+    {
+      "id": 127,
+      "topic": "Production",
+      "difficulty": "medium",
+      "question": "Tertiary production refers to",
+      "options": {
+        "A": "The provision of services",
+        "B": "The extraction of natural resources from the earth",
+        "C": "The cultivation of agricultural products",
+        "D": "The transformation of raw materials into finished products"
+      },
+      "correct_answer": "A",
+      "explanation": "Tertiary production (the service sector) includes commerce (trade, banking, insurance, transport, communication) and direct services (education, healthcare, entertainment)."
+    },
+    {
+      "id": 128,
+      "topic": "Production",
+      "difficulty": "medium",
+      "question": "Division of labour refers to",
+      "options": {
+        "A": "Sharing production into tasks done by different workers",
+        "B": "Allocating land resources between agricultural and industrial uses",
+        "C": "Dividing a country's workforce between public and private sectors",
+        "D": "Classifying workers into skilled and unskilled categories"
+      },
+      "correct_answer": "A",
+      "explanation": "Division of labour involves splitting the production process into specialised tasks, with each worker concentrating on one task, increasing productivity, skill, and efficiency."
+    },
+    {
+      "id": 129,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Working capital is defined as",
+      "options": {
+        "A": "Fixed assets minus long-term liabilities",
+        "B": "Total revenue minus total costs",
+        "C": "Current assets minus current liabilities",
+        "D": "The total assets of a business"
+      },
+      "correct_answer": "C",
+      "explanation": "Working capital = Current Assets – Current Liabilities. It measures a business's short-term liquidity and ability to meet day-to-day obligations."
+    },
+    {
+      "id": 130,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "A fixed asset is best described as",
+      "options": {
+        "A": "Cash and bank balances held by a business",
+        "B": "Stock of goods available for sale",
+        "C": "An asset bought for long-term use",
+        "D": "Money owed to the business by debtors"
+      },
+      "correct_answer": "C",
+      "explanation": "Fixed assets (non-current assets) are long-term assets used in operating the business — not intended for sale — such as land, buildings, machinery, and vehicles."
+    },
+    {
+      "id": 131,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Depreciation of a fixed asset refers to",
+      "options": {
+        "A": "The physical deterioration of the asset only",
+        "B": "The fall in the value of an asset over time",
+        "C": "The cost of repairing and maintaining a fixed asset",
+        "D": "The increase in the value of an asset due to inflation"
+      },
+      "correct_answer": "B",
+      "explanation": "Depreciation is the systematic allocation of the cost of a fixed asset over its useful life, reflecting reduction in value due to wear, usage, and obsolescence."
+    },
+    {
+      "id": 132,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "The break-even point in business is the level of output at which",
+      "options": {
+        "A": "Variable costs equal fixed costs",
+        "B": "The business starts to make a loss",
+        "C": "Total revenue equals total cost",
+        "D": "Profit is at its maximum"
+      },
+      "correct_answer": "C",
+      "explanation": "The break-even point is where total revenue equals total costs. Below this point the business makes a loss; above it, a profit."
+    },
+    {
+      "id": 133,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Fixed costs in a business are",
+      "options": {
+        "A": "Costs that do not change with output",
+        "B": "Costs that vary directly with the level of output",
+        "C": "Costs incurred only when a new product is launched",
+        "D": "Costs that can be easily changed in the short run"
+      },
+      "correct_answer": "A",
+      "explanation": "Fixed costs remain constant regardless of output level — examples include rent, insurance, salaries of permanent staff, and depreciation."
+    },
+    {
+      "id": 134,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Variable costs in a business are",
+      "options": {
+        "A": "One-off costs incurred at the start of a business",
+        "B": "Costs that remain the same regardless of production level",
+        "C": "Costs that are only incurred when the business makes a profit",
+        "D": "Costs that change with the level of output"
+      },
+      "correct_answer": "D",
+      "explanation": "Variable costs change in direct proportion to production — examples include raw materials, direct labour, and packaging."
+    },
+    {
+      "id": 135,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "If a trader buys goods for ₦8,000 and sells them for ₦10,000, the percentage profit on cost is",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "125%",
+        "D": "80%"
+      },
+      "correct_answer": "B",
+      "explanation": "Profit = ₦10,000 – ₦8,000 = ₦2,000. % profit on cost = (2,000 ÷ 8,000) × 100 = 25%."
+    },
+    {
+      "id": 136,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "A trader bought goods for ₦5,000 and sold them for ₦4,500. The percentage loss on cost is",
+      "options": {
+        "A": "11.1%",
+        "B": "90%",
+        "C": "10%",
+        "D": "5%"
+      },
+      "correct_answer": "C",
+      "explanation": "Loss = ₦5,000 – ₦4,500 = ₦500. % loss on cost = (500 ÷ 5,000) × 100 = 10%."
+    },
+    {
+      "id": 137,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "Simple interest on ₦20,000 at 5% per annum for 3 years is",
+      "options": {
+        "A": "₦2,000",
+        "B": "₦1,000",
+        "C": "₦3,000",
+        "D": "₦5,000"
+      },
+      "correct_answer": "C",
+      "explanation": "SI = (Principal × Rate × Time) ÷ 100 = (20,000 × 5 × 3) ÷ 100 = ₦3,000."
+    },
+    {
+      "id": 138,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "A 20% trade discount on goods listed at ₦15,000 gives a discount of",
+      "options": {
+        "A": "₦4,000",
+        "B": "₦3,000",
+        "C": "₦2,000",
+        "D": "₦1,500"
+      },
+      "correct_answer": "B",
+      "explanation": "Trade discount = 20% × ₦15,000 = ₦3,000. The buyer pays ₦15,000 – ₦3,000 = ₦12,000."
+    },
+    {
+      "id": 139,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "If goods are bought for ₦12,000 and sold at a mark-up of 25%, the selling price is",
+      "options": {
+        "A": "₦16,000",
+        "B": "₦14,000",
+        "C": "₦9,000",
+        "D": "₦15,000"
+      },
+      "correct_answer": "D",
+      "explanation": "Mark-up = 25% × ₦12,000 = ₦3,000. Selling Price = ₦12,000 + ₦3,000 = ₦15,000."
+    },
+    {
+      "id": 140,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "A trader sells goods for ₦18,000, making a profit of 20% on the selling price. The cost price is",
+      "options": {
+        "A": "₦14,400",
+        "B": "₦15,000",
+        "C": "₦22,500",
+        "D": "₦21,600"
+      },
+      "correct_answer": "A",
+      "explanation": "Profit = 20% of ₦18,000 = ₦3,600. Cost Price = ₦18,000 – ₦3,600 = ₦14,400."
+    },
+    {
+      "id": 141,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "A company's total assets are ₦500,000 and total liabilities are ₦300,000. The owner's equity is",
+      "options": {
+        "A": "₦800,000",
+        "B": "₦300,000",
+        "C": "₦500,000",
+        "D": "₦200,000"
+      },
+      "correct_answer": "D",
+      "explanation": "Owner's Equity = Total Assets – Total Liabilities = ₦500,000 – ₦300,000 = ₦200,000 (accounting equation)."
+    },
+    {
+      "id": 142,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "Which of the following organisations was established to promote free trade among nations?",
+      "options": {
+        "A": "International Monetary Fund (IMF)",
+        "B": "World Bank",
+        "C": "UNCTAD",
+        "D": "World Trade Organisation (WTO)"
+      },
+      "correct_answer": "D",
+      "explanation": "The WTO (established 1995) promotes and regulates international trade by negotiating agreements, resolving disputes, and reducing trade barriers."
+    },
+    {
+      "id": 143,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "ECOWAS stands for",
+      "options": {
+        "A": "European Community of West African States",
+        "B": "East and Central Organisation of West African Suppliers",
+        "C": "Economic and Commercial Organisation for West African States",
+        "D": "Economic Community of West African States"
+      },
+      "correct_answer": "D",
+      "explanation": "ECOWAS (Economic Community of West African States) is a regional organisation of 15 West African countries established in 1975 to promote economic integration and free trade."
+    },
+    {
+      "id": 144,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "The African Continental Free Trade Area (AfCFTA) was established to",
+      "options": {
+        "A": "Provide financial aid to African countries",
+        "B": "Regulate foreign direct investment in Africa",
+        "C": "Create a single currency for all African countries",
+        "D": "Create a single African market for goods and services"
+      },
+      "correct_answer": "D",
+      "explanation": "The AfCFTA (operational 2021) aims to create a continent-wide free trade area by reducing tariffs and barriers among African countries."
+    },
+    {
+      "id": 145,
+      "topic": "Communication",
+      "difficulty": "medium",
+      "question": "Which of the following BEST describes e-commerce?",
+      "options": {
+        "A": "Electronic control of factory production",
+        "B": "Buying and selling over the internet",
+        "C": "Commerce conducted only by government-owned enterprises",
+        "D": "The use of computers for accounting purposes only"
+      },
+      "correct_answer": "B",
+      "explanation": "E-commerce refers to commercial transactions — buying, selling, and transferring goods, services, or information — conducted electronically over the internet."
+    },
+    {
+      "id": 146,
+      "topic": "Communication",
+      "difficulty": "medium",
+      "question": "Which of the following is a formal channel of communication in an organisation?",
+      "options": {
+        "A": "Gossip through colleagues",
+        "B": "Text messages between co-workers",
+        "C": "A memo from management to staff",
+        "D": "A conversation at the staff canteen"
+      },
+      "correct_answer": "C",
+      "explanation": "Formal communication follows the official organisational hierarchy — examples include memos, official letters, reports, and board minutes."
+    },
+    {
+      "id": 147,
+      "topic": "Employment and Labour",
+      "difficulty": "medium",
+      "question": "A trade union is an organisation formed by",
+      "options": {
+        "A": "Employers to agree on minimum wage rates",
+        "B": "Workers to protect their interests",
+        "C": "Business owners to protect their trading interests",
+        "D": "The government to regulate wages in the economy"
+      },
+      "correct_answer": "B",
+      "explanation": "A trade union is a collective organisation of workers formed to negotiate better wages, working conditions, job security, and other employment benefits."
+    },
+    {
+      "id": 148,
+      "topic": "Employment and Labour",
+      "difficulty": "medium",
+      "question": "The minimum wage is the",
+      "options": {
+        "A": "Highest wage that employers are permitted to pay workers",
+        "B": "Average wage paid in an industry as set by the trade union",
+        "C": "Lowest wage that employers may legally pay",
+        "D": "Wage paid to government workers by the treasury"
+      },
+      "correct_answer": "C",
+      "explanation": "The minimum wage is the lowest legal wage rate employers are permitted to pay, set by law to ensure workers can meet basic living standards."
+    },
+    {
+      "id": 149,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "In a monopoly market, there is",
+      "options": {
+        "A": "Many sellers producing identical goods",
+        "B": "A few large sellers controlling the market",
+        "C": "Many sellers producing slightly differentiated products",
+        "D": "One seller of a product"
+      },
+      "correct_answer": "D",
+      "explanation": "A monopoly exists when there is only one seller in the market, giving significant control over price and supply."
+    },
+    {
+      "id": 150,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "An oligopoly is a market structure characterised by",
+      "options": {
+        "A": "One dominant seller",
+        "B": "Many firms selling differentiated products",
+        "C": "A few large firms",
+        "D": "Many sellers selling identical products"
+      },
+      "correct_answer": "C",
+      "explanation": "An oligopoly has a small number of large firms dominating the market (e.g., telecommunications or airline industry). Firms are interdependent."
+    },
+    {
+      "id": 151,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "Perfect competition is characterised by",
+      "options": {
+        "A": "Many buyers and sellers of identical products",
+        "B": "Differentiated products and heavy advertising",
+        "C": "A few firms with significant market power",
+        "D": "One seller and many buyers"
+      },
+      "correct_answer": "A",
+      "explanation": "Under perfect competition: many buyers and sellers, homogeneous products, free entry and exit, perfect information, and no single firm can influence price."
+    },
+    {
+      "id": 152,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Ploughing back profits (retained earnings) as a source of finance means",
+      "options": {
+        "A": "Transferring profits into a government savings account",
+        "B": "Putting undistributed profits back into the business",
+        "C": "Distributing extra profits to shareholders as dividends",
+        "D": "Borrowing profits from the central bank"
+      },
+      "correct_answer": "B",
+      "explanation": "Retained earnings involve using undistributed profits to finance business growth. It is a cheap, internal source of finance with no issue costs."
+    },
+    {
+      "id": 153,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Trade credit is a form of finance that arises when",
+      "options": {
+        "A": "An entrepreneur uses personal savings to fund a business",
+        "B": "A company issues bonds to the public to raise money",
+        "C": "A business borrows money from a commercial bank",
+        "D": "A supplier allows a buyer to pay later"
+      },
+      "correct_answer": "D",
+      "explanation": "Trade credit arises when a supplier delivers goods but allows payment at a later date (e.g., 30 or 60 days). It is a short-term finance form not involving bank borrowing."
+    },
+    {
+      "id": 154,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "An invoice discounting is a method of finance where",
+      "options": {
+        "A": "A bank lends money against fixed assets",
+        "B": "A supplier gives a discount on invoices paid promptly",
+        "C": "A company sells its unpaid invoices for cash",
+        "D": "A company delays payment of invoices to manage cash flow"
+      },
+      "correct_answer": "C",
+      "explanation": "Invoice discounting (factoring) is a short-term finance method where a business sells its accounts receivable (invoices) to a financial institution at a discount, receiving immediate cash."
+    },
+    {
+      "id": 155,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "A superstore differs from a supermarket mainly in that",
+      "options": {
+        "A": "It is larger and stocks a wider range of goods",
+        "B": "A supermarket charges higher prices than a superstore",
+        "C": "A superstore only sells food items",
+        "D": "A superstore is always located in rural areas"
+      },
+      "correct_answer": "A",
+      "explanation": "A superstore (hypermarket) is larger than a supermarket, offering a very wide range of products including food, clothing, electronics, and household goods."
+    },
+    {
+      "id": 156,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "Scrambled merchandising in retailing means",
+      "options": {
+        "A": "Rapidly changing the arrangement of goods on shelves",
+        "B": "Mixing counterfeit goods with genuine products",
+        "C": "Selling unrelated goods in one shop",
+        "D": "Selling goods at randomly changing prices"
+      },
+      "correct_answer": "C",
+      "explanation": "Scrambled merchandising occurs when a retailer stocks goods from various unrelated categories, helping increase customer traffic and revenue."
+    },
+    {
+      "id": 157,
+      "topic": "Cooperative Societies",
+      "difficulty": "medium",
+      "question": "A credit cooperative (thrift and credit society) is formed to",
+      "options": {
+        "A": "Build houses for members at subsidised rates",
+        "B": "Market agricultural products on behalf of farmers",
+        "C": "Purchase goods in bulk for resale to members",
+        "D": "Provide savings and loan facilities to members"
+      },
+      "correct_answer": "D",
+      "explanation": "A credit cooperative (SACCO) collects savings from members and provides affordable loans, often at lower rates than commercial banks."
+    },
+    {
+      "id": 158,
+      "topic": "Warehousing",
+      "difficulty": "medium",
+      "question": "A free warehouse (free zone) in international trade is one where",
+      "options": {
+        "A": "Goods are stored free of charge for the owner",
+        "B": "Goods are kept without payment of import duty",
+        "C": "Perishable goods are stored in refrigerated conditions for free",
+        "D": "The government provides warehouse services at no cost"
+      },
+      "correct_answer": "B",
+      "explanation": "A free zone warehouse allows goods to be stored, processed, or re-exported without payment of customs duties. Duty is only paid when goods enter the country for domestic consumption."
+    },
+    {
+      "id": 159,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "A charter party agreement is used for",
+      "options": {
+        "A": "Hiring a train",
+        "B": "Hiring a ship",
+        "C": "Hiring an aircraft",
+        "D": "Hiring a lorry"
+      },
+      "correct_answer": "B",
+      "explanation": "A charter party is a contract between the shipowner and the charterer for the hire of a whole vessel or part of it for a voyage or time period."
+    },
+    {
+      "id": 160,
+      "topic": "Transportation",
+      "difficulty": "medium",
+      "question": "Cabotage law in shipping refers to",
+      "options": {
+        "A": "Trade between home ports reserved for a country's own ships",
+        "B": "A treaty that regulates fishing in international waters",
+        "C": "The right of a country to control air traffic over its territory",
+        "D": "International rules governing the safety of passenger ships"
+      },
+      "correct_answer": "A",
+      "explanation": "Cabotage laws restrict transport of goods between domestic ports to ships that are registered in and owned by nationals of the same country, protecting domestic shipping industries."
+    },
+    {
+      "id": 161,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "A rights issue refers to",
+      "options": {
+        "A": "New shares offered first to existing shareholders",
+        "B": "New shares offered to the general public at a discount",
+        "C": "Shares repurchased by the company from shareholders",
+        "D": "Shares given free to employees as a bonus"
+      },
+      "correct_answer": "A",
+      "explanation": "A rights issue gives existing shareholders the right to buy new shares at a discounted price in proportion to their existing shareholding."
+    },
+    {
+      "id": 162,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "The winding up of a company means",
+      "options": {
+        "A": "Transferring the company to new shareholders",
+        "B": "Expanding the company's operations to new territories",
+        "C": "Converting a public company to a private company",
+        "D": "Closing down a company and settling its debts"
+      },
+      "correct_answer": "D",
+      "explanation": "Winding up (liquidation) is the legal process of closing a company — selling assets, paying debts, and distributing remaining funds to shareholders."
+    },
+    {
+      "id": 163,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "An Annual General Meeting (AGM) is a meeting where",
+      "options": {
+        "A": "Creditors meet to decide on debt repayment plans",
+        "B": "Employees meet to discuss working conditions",
+        "C": "Shareholders receive reports and elect directors",
+        "D": "The board of directors meets to decide on company strategy"
+      },
+      "correct_answer": "C",
+      "explanation": "At an AGM, directors present annual accounts, dividends are declared, directors may be elected or re-elected, and shareholders vote on major resolutions."
+    },
+    {
+      "id": 164,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Sponsorship as a form of promotion involves",
+      "options": {
+        "A": "Paying retailers to prominently display a product",
+        "B": "Paying for commercial airtime on television",
+        "C": "Giving free samples of goods to potential customers",
+        "D": "Paying for an event in return for publicity"
+      },
+      "correct_answer": "D",
+      "explanation": "Sponsorship involves a company providing financial support for events, sports, arts, or charities in return for brand exposure and positive association."
+    },
+    {
+      "id": 165,
+      "topic": "Commerce — Overview",
+      "difficulty": "medium",
+      "question": "Which of the following BEST represents the scope of commerce?",
+      "options": {
+        "A": "Production, trade, and consumption",
+        "B": "Trade and all aids to trade",
+        "C": "Trade only",
+        "D": "Distribution of goods only"
+      },
+      "correct_answer": "B",
+      "explanation": "Commerce comprises trade (buying and selling) and aids to trade (banking, insurance, transportation, warehousing, advertising, communication). Production is industry, not commerce."
+    },
+    {
+      "id": 166,
+      "topic": "Production",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of secondary production?",
+      "options": {
+        "A": "Transporting goods by truck",
+        "B": "Fishing",
+        "C": "Teaching",
+        "D": "Manufacturing cars from steel"
+      },
+      "correct_answer": "D",
+      "explanation": "Secondary production involves transforming raw materials into finished goods through manufacturing. Fishing is primary; teaching and transport are tertiary."
+    },
+    {
+      "id": 167,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Venture capital is best described as",
+      "options": {
+        "A": "Capital saved by individuals in fixed deposit accounts",
+        "B": "Loans provided by commercial banks at very low interest rates",
+        "C": "Money invested in risky new businesses",
+        "D": "Government grants given to agricultural cooperatives"
+      },
+      "correct_answer": "C",
+      "explanation": "Venture capital is risk investment provided to fund start-up or early-stage businesses with high growth potential. The investor typically takes an equity stake."
+    },
+    {
+      "id": 168,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Near money (quasi-money) refers to",
+      "options": {
+        "A": "Foreign currency held by a central bank",
+        "B": "Assets that can easily be turned into cash",
+        "C": "Counterfeit currency produced illegally",
+        "D": "Money borrowed from the IMF"
+      },
+      "correct_answer": "B",
+      "explanation": "Near money includes highly liquid financial assets that can be quickly converted to cash without significant loss of value — e.g., Treasury bills, savings deposits."
+    },
+    {
+      "id": 169,
+      "topic": "Wholesale Trade",
+      "difficulty": "medium",
+      "question": "A voluntary chain (voluntary group) in the distribution system is",
+      "options": {
+        "A": "A group of wholesalers who merge to form one large company",
+        "B": "A government-sponsored supply chain for essential goods",
+        "C": "A group of manufacturers who combine to sell through one agent",
+        "D": "Independent retailers who buy together"
+      },
+      "correct_answer": "D",
+      "explanation": "A voluntary chain is an arrangement where independent retailers group together to purchase from a single wholesaler, gaining economies of scale while remaining independent."
+    },
+    {
+      "id": 170,
+      "topic": "Market",
+      "difficulty": "medium",
+      "question": "A futures market is one in which",
+      "options": {
+        "A": "Companies list their shares for the first time",
+        "B": "Prices are fixed by government for future years",
+        "C": "Goods are bought at an agreed price for delivery later",
+        "D": "Goods are sold to final consumers only"
+      },
+      "correct_answer": "C",
+      "explanation": "In a futures market, buyers and sellers agree on a price today for goods that will be delivered and paid for at a stated date in the future."
+    },
+    {
+      "id": 171,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A consignment note is a document used in",
+      "options": {
+        "A": "Road or rail transport",
+        "B": "Air transport only",
+        "C": "Sea transport only",
+        "D": "Pipeline transport"
+      },
+      "correct_answer": "A",
+      "explanation": "A consignment note is a document used in road and rail transport, listing the goods handed to the carrier for delivery and serving as a contract of carriage."
+    },
+    {
+      "id": 172,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "The excess (deductible) in an insurance policy is",
+      "options": {
+        "A": "The part of a loss that the insured must bear",
+        "B": "The additional commission earned by the insurance agent",
+        "C": "The total premium paid over the life of the policy",
+        "D": "An extra premium for high-risk activities"
+      },
+      "correct_answer": "A",
+      "explanation": "The excess (deductible) is the amount the insured agrees to pay towards any claim before the insurer pays. It reduces premiums and discourages small claims."
+    },
+    {
+      "id": 173,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "Electronic funds transfer (EFT) refers to",
+      "options": {
+        "A": "The printing of bank statements via electronic printers",
+        "B": "Moving money between accounts electronically",
+        "C": "The electronic scanning of cheques for verification",
+        "D": "The transfer of physical cash between bank branches"
+      },
+      "correct_answer": "B",
+      "explanation": "EFT is the electronic movement of money between bank accounts — including internet banking, ATM withdrawals, POS payments, and wire transfers."
+    },
+    {
+      "id": 174,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "Issued share capital refers to",
+      "options": {
+        "A": "Shares that have been paid for in full by shareholders",
+        "B": "The part of authorised capital sold to shareholders",
+        "C": "The maximum share capital allowed by the memorandum",
+        "D": "Shares reserved for future issue to employees"
+      },
+      "correct_answer": "B",
+      "explanation": "Issued share capital is the portion of authorised share capital that has been issued (sold) to shareholders. It may be less than or equal to the authorised capital."
+    },
+    {
+      "id": 175,
+      "topic": "Channels of Distribution",
+      "difficulty": "medium",
+      "question": "A factor (mercantile agent) in trade is a middleman who",
+      "options": {
+        "A": "Takes possession of the goods he sells for others",
+        "B": "Only arranges deals without handling the goods",
+        "C": "Buys goods in bulk and stores them in a warehouse",
+        "D": "Transports goods from the manufacturer to the retailer"
+      },
+      "correct_answer": "A",
+      "explanation": "A factor (mercantile agent) takes physical possession of goods and sells them on behalf of the principal. Unlike a broker, the factor holds and handles the goods."
+    },
+    {
+      "id": 176,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "Marine insurance covers",
+      "options": {
+        "A": "Goods transported by any mode of transport",
+        "B": "Only the cargo, not the ship itself",
+        "C": "Only ships and vessels on the sea",
+        "D": "Ships and goods carried by sea"
+      },
+      "correct_answer": "D",
+      "explanation": "Marine insurance covers losses related to sea voyages including the hull (ship), cargo (goods in transit), and freight (carrier's revenue), as well as liabilities."
+    },
+    {
+      "id": 177,
+      "topic": "Trade Terms and Credit",
+      "difficulty": "medium",
+      "question": "A pro-rata (quantity) discount is given when",
+      "options": {
+        "A": "A customer returns defective goods to the seller",
+        "B": "Payment is made before the due date",
+        "C": "A buyer purchases a large quantity",
+        "D": "Goods purchased are proportionally below the full order quantity"
+      },
+      "correct_answer": "C",
+      "explanation": "A quantity discount is given to buyers who purchase goods in larger quantities, incentivising bulk buying."
+    },
+    {
+      "id": 178,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "Value Added Tax (VAT) in Nigeria is currently levied at",
+      "options": {
+        "A": "5%",
+        "B": "15%",
+        "C": "7.5%",
+        "D": "10%"
+      },
+      "correct_answer": "C",
+      "explanation": "Nigeria's VAT rate was increased from 5% to 7.5% in February 2020 by the Finance Act 2019. VAT is charged on the supply of most goods and services."
+    },
+    {
+      "id": 179,
+      "topic": "Production",
+      "difficulty": "medium",
+      "question": "Specialisation in production leads to",
+      "options": {
+        "A": "Reduced need for machinery and technology",
+        "B": "Increased boredom and absenteeism only",
+        "C": "Greater flexibility in production",
+        "D": "Increased output and skill"
+      },
+      "correct_answer": "D",
+      "explanation": "Specialisation allows workers and businesses to focus on what they do best, leading to increased efficiency, skill development, time savings, and economies of scale."
+    },
+    {
+      "id": 180,
+      "topic": "Public Enterprises",
+      "difficulty": "medium",
+      "question": "A parastatal organisation in Nigeria is",
+      "options": {
+        "A": "A cooperative society sponsored by the government",
+        "B": "A body set up by government to provide a service",
+        "C": "An international organisation operating in Nigeria",
+        "D": "A privately owned company operating under government regulation"
+      },
+      "correct_answer": "B",
+      "explanation": "A parastatal (statutory corporation) is a government-owned enterprise established by an Act of Parliament to carry out specific public or commercial functions."
+    },
+    {
+      "id": 181,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A shipping or freight agent is employed to",
+      "options": {
+        "A": "Manufacture goods for export on behalf of the exporter",
+        "B": "Arrange the shipment of goods for an exporter",
+        "C": "Set customs duties on imported goods",
+        "D": "Provide insurance for goods during transit"
+      },
+      "correct_answer": "B",
+      "explanation": "A freight (shipping) agent (freight forwarder) arranges transportation, prepares shipping documents, books cargo space, and handles customs clearance on behalf of exporters or importers."
+    },
+    {
+      "id": 182,
+      "topic": "Retail Trade",
+      "difficulty": "medium",
+      "question": "A market overt is",
+      "options": {
+        "A": "A wholesale market restricted to registered traders",
+        "B": "An open market recognised by law",
+        "C": "An online marketplace open to all buyers and sellers",
+        "D": "A black market where goods are sold illegally"
+      },
+      "correct_answer": "B",
+      "explanation": "A market overt is an open and public market. Under common law, a buyer who purchases goods in good faith in a market overt acquires good title even if the goods were stolen."
+    },
+    {
+      "id": 183,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "The advertising copy refers to",
+      "options": {
+        "A": "A duplicate of the advertisement sent to the advertiser",
+        "B": "The words of an advertisement",
+        "C": "The cost of reproducing an advertisement",
+        "D": "The audience reached by an advertisement"
+      },
+      "correct_answer": "B",
+      "explanation": "Advertising copy is the text or written content of an advertisement, including headlines, slogans, body text, and calls to action."
+    },
+    {
+      "id": 184,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT an advantage of international trade?",
+      "options": {
+        "A": "Transfer of technology and skills",
+        "B": "Earning of foreign exchange",
+        "C": "Dumping of substandard goods",
+        "D": "Access to goods not available domestically"
+      },
+      "correct_answer": "C",
+      "explanation": "Dumping — selling goods below cost in foreign markets — is a disadvantage and an unfair trade practice. The others listed are genuine advantages of international trade."
+    },
+    {
+      "id": 185,
+      "topic": "Business Units — Partnership",
+      "difficulty": "medium",
+      "question": "A deed of partnership is important because it",
+      "options": {
+        "A": "Provides government approval for the partnership",
+        "B": "Allows partners to sell shares to the public",
+        "C": "Registers the partnership as a limited liability company",
+        "D": "Sets out the rights and duties of the partners"
+      },
+      "correct_answer": "D",
+      "explanation": "A deed of partnership outlines capital contributions, profit/loss sharing ratios, roles, decision-making processes, and dissolution procedures."
+    },
+    {
+      "id": 186,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "A trader marks up his goods by 40% on cost. If the cost price is ₦5,000, what is the selling price?",
+      "options": {
+        "A": "₦7,000",
+        "B": "₦7,500",
+        "C": "₦6,000",
+        "D": "₦5,400"
+      },
+      "correct_answer": "A",
+      "explanation": "Mark-up = 40% × ₦5,000 = ₦2,000. Selling Price = ₦5,000 + ₦2,000 = ₦7,000."
+    },
+    {
+      "id": 187,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "The SWIFT network in banking is used for",
+      "options": {
+        "A": "Sending payment messages between banks",
+        "B": "Printing bank notes on behalf of central banks",
+        "C": "Calculating interest rates for commercial banks",
+        "D": "Detecting and preventing bank fraud"
+      },
+      "correct_answer": "A",
+      "explanation": "SWIFT (Society for Worldwide Interbank Financial Telecommunication) is a global network used by banks to send and receive payment instructions securely and reliably."
+    },
+    {
+      "id": 188,
+      "topic": "Wholesale Trade",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT a function of a wholesaler?",
+      "options": {
+        "A": "Providing storage facilities",
+        "B": "Giving credit to retailers",
+        "C": "Breaking bulk for retailers",
+        "D": "Selling directly to the final consumer"
+      },
+      "correct_answer": "D",
+      "explanation": "Wholesalers sell to retailers, not to final consumers. Selling directly to the final consumer is the function of a retailer."
+    },
+    {
+      "id": 189,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "A trade bloc is best described as",
+      "options": {
+        "A": "An agreement between two companies to stop competing",
+        "B": "Countries that remove trade barriers among themselves",
+        "C": "A government policy that bans foreign companies from investing",
+        "D": "A physical barrier erected by a country to stop imports"
+      },
+      "correct_answer": "B",
+      "explanation": "A trade bloc is a group of countries that have agreed to reduce or remove trade barriers among themselves, e.g., ECOWAS, the European Union (EU), AfCFTA."
+    },
+    {
+      "id": 190,
+      "topic": "Insurance",
+      "difficulty": "medium",
+      "question": "A fire insurance policy covers",
+      "options": {
+        "A": "Loss of life caused by fire accidents only",
+        "B": "Only goods in transit that are destroyed by fire",
+        "C": "Loss caused by fire",
+        "D": "Only fires caused by electrical faults"
+      },
+      "correct_answer": "C",
+      "explanation": "Fire insurance covers financial losses resulting from damage to property (buildings, stock, machinery) caused by fire and related perils such as explosion or lightning."
+    },
+    {
+      "id": 191,
+      "topic": "Market",
+      "difficulty": "medium",
+      "question": "A spot market is one in which",
+      "options": {
+        "A": "Goods are delivered but payment is made later",
+        "B": "Goods are sold only at specific physical locations",
+        "C": "Prices are set by government decree",
+        "D": "Goods are paid for and delivered at once"
+      },
+      "correct_answer": "D",
+      "explanation": "In a spot market, transactions are settled 'on the spot' — goods and payment are exchanged immediately at the current (spot) price."
+    },
+    {
+      "id": 192,
+      "topic": "Commercial Documents",
+      "difficulty": "medium",
+      "question": "A tender is a document submitted by a supplier to",
+      "options": {
+        "A": "Notify a buyer of a price change",
+        "B": "Offer to supply goods at a stated price",
+        "C": "Request goods from a wholesaler",
+        "D": "Confirm delivery of goods to a buyer"
+      },
+      "correct_answer": "B",
+      "explanation": "A tender is a formal offer to supply goods or services at a specified price, submitted in response to an invitation to tender (ITT). The buyer evaluates tenders and selects the best offer."
+    },
+    {
+      "id": 193,
+      "topic": "Business Units — Companies",
+      "difficulty": "medium",
+      "question": "A company is said to have separate legal personality, meaning",
+      "options": {
+        "A": "It must have a different name from its owners",
+        "B": "Its owners can never be held responsible for company debts",
+        "C": "It must have a physical office separate from the owners' homes",
+        "D": "It can own property and sue in its own name"
+      },
+      "correct_answer": "D",
+      "explanation": "Separate legal personality (established in Salomon v Salomon & Co. Ltd, 1897) means the company is a distinct legal entity from its shareholders — it can own property, sue, be sued, and enter contracts in its own name."
+    },
+    {
+      "id": 194,
+      "topic": "Cooperative Societies",
+      "difficulty": "medium",
+      "question": "A housing cooperative is formed to",
+      "options": {
+        "A": "Invest in the stock market on behalf of members",
+        "B": "Provide loans to members at commercial interest rates",
+        "C": "Help members to build or buy houses",
+        "D": "Produce and market agricultural goods"
+      },
+      "correct_answer": "C",
+      "explanation": "A housing cooperative enables members to pool resources collectively to build, acquire, or manage affordable housing, reducing individual costs."
+    },
+    {
+      "id": 195,
+      "topic": "Trade Terms and Credit",
+      "difficulty": "medium",
+      "question": "'Net 30' on an invoice means",
+      "options": {
+        "A": "The full amount is due within 30 days",
+        "B": "Goods will be delivered within 30 days",
+        "C": "Payment can be made in 30 equal instalments",
+        "D": "A 30% discount is available for cash payment"
+      },
+      "correct_answer": "A",
+      "explanation": "'Net 30' is a credit term meaning the buyer must pay the full invoice amount within 30 days of the invoice date, with no discount for early payment."
+    },
+    {
+      "id": 196,
+      "topic": "Production",
+      "difficulty": "medium",
+      "question": "Economies of scale refer to",
+      "options": {
+        "A": "Cost savings achieved by reducing the quality of products",
+        "B": "Profits made from selling goods in international markets",
+        "C": "Lower average cost as output increases",
+        "D": "Benefits gained from reducing the size of a business"
+      },
+      "correct_answer": "C",
+      "explanation": "Economies of scale are cost advantages that arise when increasing the scale of production leads to lower average costs — through bulk buying, specialisation, and more efficient use of machinery."
+    },
+    {
+      "id": 197,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "The lender of last resort function of a central bank means",
+      "options": {
+        "A": "The central bank lends only to the poorest members of society",
+        "B": "Commercial banks lend to borrowers who have been rejected by all other banks",
+        "C": "The central bank lends to banks in difficulty",
+        "D": "The central bank is the last bank to give loans to the government"
+      },
+      "correct_answer": "C",
+      "explanation": "As lender of last resort, the central bank provides emergency liquidity (loans) to commercial banks that face temporary shortfalls of funds, preventing banking system collapse."
+    },
+    {
+      "id": 198,
+      "topic": "Commercial Arithmetic",
+      "difficulty": "medium",
+      "question": "A shopkeeper buys an article for ₦2,500 and wants to make a profit of 20% on the selling price. What should the selling price be?",
+      "options": {
+        "A": "₦3,125",
+        "B": "₦2,800",
+        "C": "₦3,000",
+        "D": "₦3,250"
+      },
+      "correct_answer": "A",
+      "explanation": "If profit = 20% of SP, then cost = 80% of SP. So SP = ₦2,500 ÷ 0.80 = ₦3,125."
+    },
+    {
+      "id": 199,
+      "topic": "Trade",
+      "difficulty": "medium",
+      "question": "The principal aim of the International Monetary Fund (IMF) is to",
+      "options": {
+        "A": "Fund large infrastructure projects in developing countries",
+        "B": "Provide grants to the poorest nations of the world",
+        "C": "Regulate international trade between WTO member countries",
+        "D": "Help countries with balance of payments problems"
+      },
+      "correct_answer": "D",
+      "explanation": "The IMF promotes international monetary cooperation, exchange rate stability, and balanced growth of trade, and provides financial assistance to countries with balance of payments problems."
+    },
+    {
+      "id": 200,
+      "topic": "Commerce — Overview",
+      "difficulty": "medium",
+      "question": "Which of the following sequences CORRECTLY represents the flow of goods from producer to consumer?",
+      "options": {
+        "A": "Consumer → Retailer → Wholesaler → Producer",
+        "B": "Producer → Consumer → Retailer → Wholesaler",
+        "C": "Producer → Wholesaler → Retailer → Consumer",
+        "D": "Retailer → Wholesaler → Producer → Consumer"
+      },
+      "correct_answer": "C",
+      "explanation": "The typical chain of distribution is: Producer → Wholesaler → Retailer → Consumer. Aids to trade (transport, insurance, banking, warehousing) support this flow at every stage."
+    }
+  ]
+}

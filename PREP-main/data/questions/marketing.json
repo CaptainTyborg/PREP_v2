@@ -1,0 +1,2806 @@
+{
+  "subject": "Marketing",
+  "total_questions": 200,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "Which of the following BEST defines marketing?",
+      "options": {
+        "A": "The distribution of goods from producer to consumer",
+        "B": "The advertising of products through various media",
+        "C": "Finding out and satisfying customers' needs profitably",
+        "D": "The process of selling goods to customers"
+      },
+      "correct_answer": "C",
+      "explanation": "Marketing encompasses all activities from identifying customer needs, developing products, pricing, promoting, and distributing them to satisfy those needs profitably."
+    },
+    {
+      "id": 2,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "The marketing concept holds that",
+      "options": {
+        "A": "Aggressive selling is the key to business success",
+        "B": "Firms should produce high-quality products regardless of customer needs",
+        "C": "A firm should satisfy customers better than its competitors do",
+        "D": "Producing in large quantities reduces cost and increases profit"
+      },
+      "correct_answer": "C",
+      "explanation": "The marketing concept is a customer-centred philosophy that prioritises identifying and satisfying customer needs profitably."
+    },
+    {
+      "id": 3,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "The selling concept differs from the marketing concept in that the selling concept",
+      "options": {
+        "A": "Focuses on customer satisfaction above everything else",
+        "B": "Concentrates on selling whatever is produced",
+        "C": "Emphasises long-term customer relationships",
+        "D": "Starts with customer needs and works backward to the product"
+      },
+      "correct_answer": "B",
+      "explanation": "The selling concept assumes consumers must be persuaded to buy what firms produce. The marketing concept starts with customer needs."
+    },
+    {
+      "id": 4,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT one of the traditional 4Ps of the marketing mix?",
+      "options": {
+        "A": "Promotion",
+        "B": "Price",
+        "C": "People",
+        "D": "Product"
+      },
+      "correct_answer": "C",
+      "explanation": "The traditional 4Ps are Product, Price, Place, and Promotion. 'People' is part of the extended 7Ps used for services marketing."
+    },
+    {
+      "id": 5,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "The extended marketing mix for services (7Ps) adds which three additional elements to the traditional 4Ps?",
+      "options": {
+        "A": "Profit, Public Relations, Penetration",
+        "B": "Publicity, Partnerships, Packaging",
+        "C": "Planning, Positioning, Packaging",
+        "D": "People, Process, Physical Evidence"
+      },
+      "correct_answer": "D",
+      "explanation": "The 7Ps extend the 4Ps with People (staff and customers), Process (service delivery systems), and Physical Evidence (tangible cues of service quality)."
+    },
+    {
+      "id": 6,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "A market is BEST described in marketing as",
+      "options": {
+        "A": "A government-regulated trading zone",
+        "B": "Only consumers who have already purchased a product",
+        "C": "All the actual and possible buyers of a product",
+        "D": "A physical location where goods are bought and sold"
+      },
+      "correct_answer": "C",
+      "explanation": "In marketing, a market comprises all actual and potential buyers who share a need that can be met through exchange."
+    },
+    {
+      "id": 7,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "Societal marketing extends the marketing concept by also considering",
+      "options": {
+        "A": "Government regulations on advertising",
+        "B": "The long-term well-being of society",
+        "C": "Only the needs of business customers",
+        "D": "The profits of shareholders"
+      },
+      "correct_answer": "B",
+      "explanation": "The societal marketing concept balances three considerations: company profits, consumer wants, and society's long-run interests."
+    },
+    {
+      "id": 8,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "A need in marketing is",
+      "options": {
+        "A": "A state of lacking something necessary",
+        "B": "A specific product wanted by a consumer",
+        "C": "A desire for something not currently possessed",
+        "D": "A demand backed by purchasing power"
+      },
+      "correct_answer": "A",
+      "explanation": "A need is a basic state of felt deprivation. A want is a need shaped by culture. A demand is a want backed by purchasing power."
+    },
+    {
+      "id": 9,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "Exchange in marketing refers to",
+      "options": {
+        "A": "Giving something in return for what one wants",
+        "B": "Returning goods to a seller for a refund",
+        "C": "The transfer of ownership of goods between businesses",
+        "D": "Currency exchange between buyers and sellers in different countries"
+      },
+      "correct_answer": "A",
+      "explanation": "Exchange is the core concept of marketing — obtaining a desired product by offering something of value in return."
+    },
+    {
+      "id": 10,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "The production concept assumes that consumers prefer products that are",
+      "options": {
+        "A": "Cheap and widely available",
+        "B": "Ecologically sustainable",
+        "C": "Heavily advertised and promoted",
+        "D": "Unique and customised to individual needs"
+      },
+      "correct_answer": "A",
+      "explanation": "The production concept holds that consumers favour products that are available and affordable, so management focuses on improving production and distribution efficiency."
+    },
+    {
+      "id": 11,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "The product concept assumes that consumers favour products that",
+      "options": {
+        "A": "Are aggressively advertised",
+        "B": "Have the best quality and features",
+        "C": "Are most widely distributed",
+        "D": "Are the cheapest available"
+      },
+      "correct_answer": "B",
+      "explanation": "The product concept assumes buyers want the highest quality, so firms focus on making superior products (marketing myopia risk: ignoring the broader customer need)."
+    },
+    {
+      "id": 12,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "A market-oriented firm consistently focuses on",
+      "options": {
+        "A": "Satisfying the needs of customers",
+        "B": "Placing products in as many locations as possible",
+        "C": "Producing goods as efficiently as possible",
+        "D": "Setting prices based on what the market will bear"
+      },
+      "correct_answer": "A",
+      "explanation": "A market-oriented firm puts the customer at the centre of all business decisions, conducting research, designing products, and setting prices based on customer needs."
+    },
+    {
+      "id": 13,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "Demarketing refers to marketing aimed at",
+      "options": {
+        "A": "Eliminating marketing expenses to save costs",
+        "B": "Reducing the demand for a product",
+        "C": "Marketing products below cost to reduce stock levels",
+        "D": "Marketing products that have been withdrawn from the market"
+      },
+      "correct_answer": "B",
+      "explanation": "Demarketing deliberately tries to reduce demand — e.g., governments discouraging smoking or utilities discouraging peak-time energy use."
+    },
+    {
+      "id": 14,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "The ultimate goal of marketing is to",
+      "options": {
+        "A": "Give value to customers and meet the firm's aims",
+        "B": "Maximise advertising expenditure",
+        "C": "Produce goods at the lowest possible cost",
+        "D": "Eliminate competition from the market"
+      },
+      "correct_answer": "A",
+      "explanation": "The ultimate goal of marketing is to create superior customer value — satisfying customers better than competitors — while achieving the organisation's financial and strategic objectives."
+    },
+    {
+      "id": 15,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Marketing research is BEST defined as",
+      "options": {
+        "A": "The study of competitor pricing and promotional strategies",
+        "B": "The process of interviewing customers about their preferences",
+        "C": "The collection and analysis of data on marketing problems",
+        "D": "The development of new products based on existing technology"
+      },
+      "correct_answer": "C",
+      "explanation": "Marketing research is the systematic design, collection, analysis, and reporting of data relevant to a specific marketing situation."
+    },
+    {
+      "id": 16,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Primary data in marketing research refers to",
+      "options": {
+        "A": "Data collected directly for the study in hand",
+        "B": "Data obtained from competitors' reports",
+        "C": "Information from industry trade associations",
+        "D": "Data collected from published government statistics"
+      },
+      "correct_answer": "A",
+      "explanation": "Primary data is original, first-hand information collected specifically for the current research problem through surveys, interviews, focus groups, or observation."
+    },
+    {
+      "id": 17,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Secondary data in marketing research is",
+      "options": {
+        "A": "Data that was collected earlier for another purpose",
+        "B": "Data collected through personal interviews with customers",
+        "C": "Data collected through experimental methods",
+        "D": "The second set of data collected to confirm primary findings"
+      },
+      "correct_answer": "A",
+      "explanation": "Secondary data is existing information — internal (company records) or external (government statistics, trade publications). It is cheaper and faster to obtain than primary data."
+    },
+    {
+      "id": 18,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "A focus group in marketing research is",
+      "options": {
+        "A": "A panel of marketing experts who evaluate new products",
+        "B": "A small group that discusses a product in depth",
+        "C": "A group of sales representatives reporting on customer reactions",
+        "D": "A large-scale quantitative survey of thousands of respondents"
+      },
+      "correct_answer": "B",
+      "explanation": "A focus group is a qualitative method where 6-12 selected participants discuss a topic in depth, guided by a moderator, providing rich insights into attitudes and motivations."
+    },
+    {
+      "id": 19,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Test marketing involves",
+      "options": {
+        "A": "Selling a product in a small area before the full launch",
+        "B": "Testing a product concept with a small focus group",
+        "C": "Testing the durability of a product in a laboratory",
+        "D": "Comparing a product's features with competitor products"
+      },
+      "correct_answer": "A",
+      "explanation": "Test marketing launches a new product in selected markets to assess consumer response and identify problems before a full national rollout."
+    },
+    {
+      "id": 20,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Random sampling means",
+      "options": {
+        "A": "The researcher selects respondents based on specific characteristics",
+        "B": "The researcher selects whoever is convenient to interview",
+        "C": "A sample is chosen from each segment proportionally",
+        "D": "Every member of the population has an equal chance of being selected"
+      },
+      "correct_answer": "D",
+      "explanation": "In random (probability) sampling, every member of the target population has an equal and known chance of being included, reducing bias."
+    },
+    {
+      "id": 21,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Quota sampling is a type of non-probability sampling where",
+      "options": {
+        "A": "All members of a specific group are interviewed",
+        "B": "Respondents are selected randomly from a list",
+        "C": "Every nth person on a list is selected",
+        "D": "Interviewers question a fixed number from each group"
+      },
+      "correct_answer": "D",
+      "explanation": "In quota sampling, interviewers fill predetermined quotas from defined subgroups. It is non-random and cheaper than probability sampling."
+    },
+    {
+      "id": 22,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Quantitative research in marketing collects",
+      "options": {
+        "A": "In-depth opinions and feelings through small samples",
+        "B": "Information from company financial records",
+        "C": "Data in figures that can be analysed statistically",
+        "D": "Data through informal conversations with a few customers"
+      },
+      "correct_answer": "C",
+      "explanation": "Quantitative research gathers numerical data through surveys with large samples, enabling statistical analysis and generalisation."
+    },
+    {
+      "id": 23,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Qualitative research in marketing collects",
+      "options": {
+        "A": "Detailed opinions and feelings",
+        "B": "Data from government census records",
+        "C": "Large volumes of numerical data for statistical analysis",
+        "D": "Sales figures and market share statistics"
+      },
+      "correct_answer": "A",
+      "explanation": "Qualitative research gathers non-numerical insights — understanding why people think and behave as they do — through focus groups, depth interviews, and observation."
+    },
+    {
+      "id": 24,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Observation as a method of marketing research involves",
+      "options": {
+        "A": "Watching how consumers behave",
+        "B": "Discussing products with a small group of consumers",
+        "C": "Testing a new product concept with potential buyers",
+        "D": "Asking customers to complete a written questionnaire"
+      },
+      "correct_answer": "A",
+      "explanation": "Observation research watches and records consumer behaviour without asking questions — e.g., tracking eye movements on websites or watching shoppers in a store."
+    },
+    {
+      "id": 25,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "A consumer panel in marketing research is",
+      "options": {
+        "A": "A fixed group that gives information regularly over time",
+        "B": "A committee of government officials who regulate consumer complaints",
+        "C": "A group of marketing experts who evaluate advertising campaigns",
+        "D": "A group of consumers recruited to discuss a product in a single session"
+      },
+      "correct_answer": "A",
+      "explanation": "A consumer panel is a standing group that regularly provides data on purchases or attitudes, enabling tracking of trends over time."
+    },
+    {
+      "id": 26,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Market segmentation is defined as",
+      "options": {
+        "A": "Setting different prices for different customers",
+        "B": "Dividing a market into groups with different needs",
+        "C": "Reducing the size of a market through advertising",
+        "D": "The process of identifying the best market for a product"
+      },
+      "correct_answer": "B",
+      "explanation": "Market segmentation divides a heterogeneous market into smaller, homogeneous segments of buyers with similar needs, allowing targeted marketing."
+    },
+    {
+      "id": 27,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Which of the following is a basis for demographic segmentation?",
+      "options": {
+        "A": "Geographical region",
+        "B": "Purchase behaviour and brand loyalty",
+        "C": "Lifestyle and personality",
+        "D": "Age, gender, income, and family size"
+      },
+      "correct_answer": "D",
+      "explanation": "Demographic segmentation divides the market based on measurable population characteristics — age, gender, income, education, occupation, and family size."
+    },
+    {
+      "id": 28,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Psychographic segmentation divides the market based on",
+      "options": {
+        "A": "Lifestyle, values, personality, and social class",
+        "B": "Age and gender",
+        "C": "Geographic location",
+        "D": "Purchase frequency and brand loyalty"
+      },
+      "correct_answer": "A",
+      "explanation": "Psychographic segmentation uses psychological characteristics — lifestyle, values, attitudes, and personality — to create meaningful consumer segments."
+    },
+    {
+      "id": 29,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Behavioural segmentation divides buyers based on",
+      "options": {
+        "A": "Their age, income, and education level",
+        "B": "Their geographic location and climate",
+        "C": "Their cultural values and lifestyle",
+        "D": "How they use or respond to a product"
+      },
+      "correct_answer": "D",
+      "explanation": "Behavioural segmentation groups buyers by their behaviour toward products — occasions, benefits sought, usage rate, loyalty status, and buyer readiness stage."
+    },
+    {
+      "id": 30,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "A niche market is",
+      "options": {
+        "A": "A small group of buyers with special needs",
+        "B": "A very large mass market with millions of consumers",
+        "C": "A new market not yet discovered by competitors",
+        "D": "A market for luxury goods sold at premium prices"
+      },
+      "correct_answer": "A",
+      "explanation": "A niche market is a narrowly defined segment with specific needs. Niche marketers focus on serving a small segment extremely well, often achieving high margins."
+    },
+    {
+      "id": 31,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Targeting in marketing refers to",
+      "options": {
+        "A": "Evaluating market segments and selecting one or more to enter",
+        "B": "Setting a price that targets a specific profit margin",
+        "C": "Setting sales targets for the sales force",
+        "D": "Promoting products to all consumers"
+      },
+      "correct_answer": "A",
+      "explanation": "Targeting involves evaluating each segment's attractiveness and selecting which segment(s) the firm will serve."
+    },
+    {
+      "id": 32,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Undifferentiated (mass) marketing strategy involves",
+      "options": {
+        "A": "Focusing on a single narrow market segment",
+        "B": "Offering one product to the whole market",
+        "C": "Creating different products for different market segments",
+        "D": "Targeting several segments with different marketing mixes"
+      },
+      "correct_answer": "B",
+      "explanation": "Mass marketing ignores segment differences and targets the whole market with one offering — e.g., petrol, salt, basic commodities."
+    },
+    {
+      "id": 33,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Differentiated marketing strategy involves",
+      "options": {
+        "A": "Focusing on one narrow market segment only",
+        "B": "Selling the same product at different prices to different customers",
+        "C": "Using a different marketing mix for each group",
+        "D": "Targeting the whole market with a single product"
+      },
+      "correct_answer": "C",
+      "explanation": "Differentiated marketing targets multiple segments with separate offers for each, increasing total sales but also costs."
+    },
+    {
+      "id": 34,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Concentrated marketing (niche marketing) means",
+      "options": {
+        "A": "Concentrating on price competition in the market",
+        "B": "Using only one distribution channel to reach consumers",
+        "C": "Serving one small group of buyers",
+        "D": "Using heavy advertising to reach the entire market"
+      },
+      "correct_answer": "C",
+      "explanation": "Concentrated marketing commits all resources to serving one segment extremely well, often achieving higher margins but concentrating risk."
+    },
+    {
+      "id": 35,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Geographic segmentation divides the market by",
+      "options": {
+        "A": "Lifestyle and personality",
+        "B": "Income level and social class",
+        "C": "Region, city size, climate, and urban/rural location",
+        "D": "Age, gender, and family size"
+      },
+      "correct_answer": "C",
+      "explanation": "Geographic segmentation divides the market based on location — country, region, city size, density, or climate."
+    },
+    {
+      "id": 36,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "The requirements for effective market segmentation include all EXCEPT",
+      "options": {
+        "A": "The segment must be accessible",
+        "B": "The segment must be measurable",
+        "C": "The segment must be profitable enough to serve",
+        "D": "The segment must contain only one type of consumer product"
+      },
+      "correct_answer": "D",
+      "explanation": "For effective segmentation, segments must be measurable, accessible, substantial, differentiable, and actionable. The type of products within the segment is not a requirement."
+    },
+    {
+      "id": 37,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Micromarketing (one-to-one marketing) involves",
+      "options": {
+        "A": "Focusing on the smallest viable market segment",
+        "B": "Targeting all consumers with one standard message",
+        "C": "Marketing products designed for microorganisms",
+        "D": "Adapting products to individual customers"
+      },
+      "correct_answer": "D",
+      "explanation": "Micromarketing treats each customer as a unique segment, using CRM technology and data to personalise offerings and communications."
+    },
+    {
+      "id": 38,
+      "topic": "Positioning",
+      "difficulty": "medium",
+      "question": "Market positioning refers to",
+      "options": {
+        "A": "The geographic distribution of a product",
+        "B": "The physical location of a product on a retail shelf",
+        "C": "The place a product has in consumers' minds",
+        "D": "The pricing strategy used to position a product"
+      },
+      "correct_answer": "C",
+      "explanation": "Positioning is about creating a distinct, desired image in consumers' minds relative to competing products."
+    },
+    {
+      "id": 39,
+      "topic": "Positioning",
+      "difficulty": "medium",
+      "question": "A perceptual map in marketing is used to",
+      "options": {
+        "A": "Map out the geographic distribution of customers",
+        "B": "Plan the layout of a retail store",
+        "C": "Show how consumers see competing brands",
+        "D": "Show the stages in the product life cycle"
+      },
+      "correct_answer": "C",
+      "explanation": "A perceptual (positioning) map shows how consumers perceive competing products on key attributes — helping identify positioning gaps and competitive positions."
+    },
+    {
+      "id": 40,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "The core product refers to",
+      "options": {
+        "A": "The after-sales service and warranty provided",
+        "B": "The physical good itself — its features and design",
+        "C": "The basic benefit that the buyer wants",
+        "D": "The brand name and reputation associated with the product"
+      },
+      "correct_answer": "C",
+      "explanation": "The core product is the central benefit sought — e.g., when buying a drill, the core product is the hole (the solution), not the drill itself."
+    },
+    {
+      "id": 41,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "The augmented product includes",
+      "options": {
+        "A": "The packaging and labelling only",
+        "B": "Only the physical features and design of the product",
+        "C": "The brand name and logo only",
+        "D": "Extra services such as warranty and delivery"
+      },
+      "correct_answer": "D",
+      "explanation": "The augmented product adds value through installation, after-sales service, warranty, and delivery, creating differentiation and competitive advantage."
+    },
+    {
+      "id": 42,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "A product line is",
+      "options": {
+        "A": "A group of closely related products",
+        "B": "A single product offered in one version",
+        "C": "All the products offered by a company",
+        "D": "A product being phased out of the market"
+      },
+      "correct_answer": "A",
+      "explanation": "A product line is a group of related products — e.g., a range of shampoos by the same brand. Product mix refers to all product lines a company offers."
+    },
+    {
+      "id": 43,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of a consumer convenience good?",
+      "options": {
+        "A": "A house",
+        "B": "An industrial machine",
+        "C": "A luxury car",
+        "D": "A loaf of bread"
+      },
+      "correct_answer": "D",
+      "explanation": "Convenience goods (bread, soap, newspapers) are frequently purchased, low-cost items bought with minimum effort and comparison."
+    },
+    {
+      "id": 44,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Shopping goods are products that",
+      "options": {
+        "A": "Consumers do not know about or do not think to buy",
+        "B": "Consumers compare carefully before buying",
+        "C": "Are bought frequently with little thought",
+        "D": "Have unique characteristics for which buyers make a special purchase effort"
+      },
+      "correct_answer": "B",
+      "explanation": "Shopping goods (clothing, furniture, electronics) require more time and comparison before purchase."
+    },
+    {
+      "id": 45,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Specialty goods are",
+      "options": {
+        "A": "Products bought frequently at low cost",
+        "B": "Goods consumers are unaware of",
+        "C": "Industrial goods used in manufacturing",
+        "D": "Products that buyers will not replace with others"
+      },
+      "correct_answer": "D",
+      "explanation": "Specialty goods (luxury cars, designer items) have unique features for which buyers will make special purchase effort with little comparison shopping."
+    },
+    {
+      "id": 46,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Branding gives a product",
+      "options": {
+        "A": "A higher manufacturing cost",
+        "B": "Automatic price leadership in the market",
+        "C": "An identity different from competitors",
+        "D": "A government trademark that prevents copying"
+      },
+      "correct_answer": "C",
+      "explanation": "A brand is a name, term, sign, symbol, or design that identifies the products of one seller and differentiates them from competitors."
+    },
+    {
+      "id": 47,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Brand equity refers to",
+      "options": {
+        "A": "The advertising budget allocated to a brand",
+        "B": "The extra value a well-known name gives to a product",
+        "C": "The cost of registering a brand name",
+        "D": "The number of products sold under a brand name"
+      },
+      "correct_answer": "B",
+      "explanation": "Brand equity is the positive differential effect that knowing the brand name has on customer response — allowing premium pricing and building loyalty."
+    },
+    {
+      "id": 48,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Packaging serves which of the following functions?",
+      "options": {
+        "A": "Only to protect the product during transit",
+        "B": "To protect and promote the product",
+        "C": "To increase the cost of the product",
+        "D": "Only to attract children to the product"
+      },
+      "correct_answer": "B",
+      "explanation": "Packaging protects the product, provides convenience, communicates information, and promotes the brand through design and colour at the point of sale."
+    },
+    {
+      "id": 49,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Product mix width refers to",
+      "options": {
+        "A": "The total number of individual products in all lines",
+        "B": "The quality range within each product line",
+        "C": "The total number of product lines offered by the company",
+        "D": "The number of variants within each product line"
+      },
+      "correct_answer": "C",
+      "explanation": "Product mix width is the number of different product lines a company offers. Depth refers to variants per line; length to total items."
+    },
+    {
+      "id": 50,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Product differentiation means",
+      "options": {
+        "A": "Making a product stand out from competing products",
+        "B": "Developing several versions of a product for different income groups",
+        "C": "Offering the same product at different prices in different markets",
+        "D": "Reducing product quality to lower costs"
+      },
+      "correct_answer": "A",
+      "explanation": "Product differentiation creates perceived differences through features, quality, design, brand, or service — justifying a price premium and building loyalty."
+    },
+    {
+      "id": 51,
+      "topic": "Product Life Cycle",
+      "difficulty": "medium",
+      "question": "The product life cycle (PLC) describes",
+      "options": {
+        "A": "The stages of a product's sales from launch to decline",
+        "B": "The warranty period offered with a product",
+        "C": "The time taken to manufacture a product from raw materials",
+        "D": "The physical lifespan of a product until it breaks down"
+      },
+      "correct_answer": "A",
+      "explanation": "The PLC shows how a product's sales and profits evolve through Introduction, Growth, Maturity, and Decline stages, each requiring different marketing strategies."
+    },
+    {
+      "id": 52,
+      "topic": "Product Life Cycle",
+      "difficulty": "medium",
+      "question": "During the introduction stage of the product life cycle",
+      "options": {
+        "A": "Competition is intense and firms focus on price cuts",
+        "B": "Sales grow slowly and profits are low",
+        "C": "Sales are at their peak and profits are high",
+        "D": "The firm begins to discontinue the product"
+      },
+      "correct_answer": "B",
+      "explanation": "In the introduction stage, sales grow slowly, heavy promotion investment is needed, costs are high, and the product usually runs at a loss initially."
+    },
+    {
+      "id": 53,
+      "topic": "Product Life Cycle",
+      "difficulty": "medium",
+      "question": "In the growth stage of the product life cycle",
+      "options": {
+        "A": "The product is introduced to the market for the first time",
+        "B": "Sales are stable and focus is on maintaining market share",
+        "C": "Sales and profits rise quickly",
+        "D": "Sales fall rapidly and the product is withdrawn"
+      },
+      "correct_answer": "C",
+      "explanation": "During growth, sales and profits rise rapidly as more customers adopt the product and new competitors are attracted."
+    },
+    {
+      "id": 54,
+      "topic": "Product Life Cycle",
+      "difficulty": "medium",
+      "question": "The maturity stage of the product life cycle is characterised by",
+      "options": {
+        "A": "Declining sales and heavy losses",
+        "B": "Rapid sales growth and high profits",
+        "C": "Slower growth in sales and strong competition",
+        "D": "The product being newly introduced to the market"
+      },
+      "correct_answer": "C",
+      "explanation": "In maturity, sales level off, competition intensifies, prices and profits decline, and firms focus on market defence and differentiation."
+    },
+    {
+      "id": 55,
+      "topic": "Product Life Cycle",
+      "difficulty": "medium",
+      "question": "During the decline stage of the product life cycle, a firm may choose to",
+      "options": {
+        "A": "Cut costs or withdraw the product",
+        "B": "Lower prices aggressively to maintain market share",
+        "C": "Expand distribution to new markets",
+        "D": "Invest heavily in advertising to revive sales"
+      },
+      "correct_answer": "A",
+      "explanation": "In decline, firms typically harvest (reduce costs, maintain price) or divest (discontinue). Some may attempt revitalisation through innovation."
+    },
+    {
+      "id": 56,
+      "topic": "Product Life Cycle",
+      "difficulty": "medium",
+      "question": "Extension strategies for a product in the decline stage include",
+      "options": {
+        "A": "Increasing the price to maximise profit before withdrawal",
+        "B": "Withdrawing the product from the market immediately",
+        "C": "Reducing quality to cut costs",
+        "D": "Finding new uses or new markets for the product"
+      },
+      "correct_answer": "D",
+      "explanation": "Extension strategies delay decline by finding new markets, new uses, or by modifying/repositioning the product."
+    },
+    {
+      "id": 57,
+      "topic": "New Product Development",
+      "difficulty": "medium",
+      "question": "The first stage in the new product development (NPD) process is",
+      "options": {
+        "A": "Concept testing",
+        "B": "Test marketing",
+        "C": "Idea generation",
+        "D": "Business analysis"
+      },
+      "correct_answer": "C",
+      "explanation": "NPD begins with idea generation, followed by screening, concept testing, business analysis, product development, test marketing, and commercialisation."
+    },
+    {
+      "id": 58,
+      "topic": "New Product Development",
+      "difficulty": "medium",
+      "question": "Concept testing in NPD involves",
+      "options": {
+        "A": "Asking target consumers what they think of an idea",
+        "B": "Testing the product in a limited geographic market",
+        "C": "Testing the manufacturing process for quality",
+        "D": "Testing the physical prototype of the product"
+      },
+      "correct_answer": "A",
+      "explanation": "Concept testing presents a product concept to target consumers to assess interest and purchase intent before expensive product development begins."
+    },
+    {
+      "id": 59,
+      "topic": "New Product Development",
+      "difficulty": "medium",
+      "question": "The innovation adoption curve classifies consumers. 'Early adopters' are",
+      "options": {
+        "A": "Consumers who try a product only after the majority has adopted it",
+        "B": "People who buy early and influence others",
+        "C": "The very first consumers to try a new product",
+        "D": "The last group to adopt a new product"
+      },
+      "correct_answer": "B",
+      "explanation": "Early adopters (13.5%) are opinion leaders who adopt early and influence the early majority. The sequence is: Innovators → Early Adopters → Early Majority → Late Majority → Laggards."
+    },
+    {
+      "id": 60,
+      "topic": "New Product Development",
+      "difficulty": "medium",
+      "question": "Which of the following is a common reason for new product failure?",
+      "options": {
+        "A": "Poor quality or poor marketing",
+        "B": "Entering the market too early before competitors",
+        "C": "Setting the price too low",
+        "D": "Too much investment in market research"
+      },
+      "correct_answer": "A",
+      "explanation": "Common causes of new product failure include overestimated market size, poor positioning, design problems, aggressive competitive response, or insufficient marketing support."
+    },
+    {
+      "id": 61,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Which of the following is a cost-based pricing method?",
+      "options": {
+        "A": "Psychological pricing",
+        "B": "Perceived value pricing",
+        "C": "Competitive pricing",
+        "D": "Cost-plus (mark-up) pricing"
+      },
+      "correct_answer": "D",
+      "explanation": "Cost-plus pricing adds a standard mark-up to the cost of producing or buying the product, ensuring all costs are covered."
+    },
+    {
+      "id": 62,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "A price skimming strategy involves",
+      "options": {
+        "A": "Setting prices at the same level as major competitors",
+        "B": "Setting price based on consumer psychology",
+        "C": "Setting a very low initial price to attract many buyers quickly",
+        "D": "Setting a high price when a product is new"
+      },
+      "correct_answer": "D",
+      "explanation": "Price skimming sets a high launch price and skims maximum revenue from each segment willing to pay. Common for innovative or luxury products."
+    },
+    {
+      "id": 63,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "A penetration pricing strategy involves",
+      "options": {
+        "A": "Setting prices equal to competitors",
+        "B": "Setting a very high initial price to signal premium quality",
+        "C": "Setting prices above competitors to signal superior quality",
+        "D": "Setting a low price to win a large share quickly"
+      },
+      "correct_answer": "D",
+      "explanation": "Penetration pricing sets a low launch price to rapidly gain market share, effective in price-sensitive markets with economies of scale."
+    },
+    {
+      "id": 64,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Psychological pricing uses prices like ₦999 instead of ₦1,000 because",
+      "options": {
+        "A": "Buyers see ₦999 as much cheaper",
+        "B": "It is cheaper to print prices ending in 9",
+        "C": "Government regulations require prices ending in odd numbers",
+        "D": "It reduces tax paid by the seller"
+      },
+      "correct_answer": "A",
+      "explanation": "Psychological (odd-even) pricing exploits the perception that ₦999 is much less than ₦1,000. Consumers process the left digit first, making the price seem meaningfully cheaper."
+    },
+    {
+      "id": 65,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Price discrimination refers to",
+      "options": {
+        "A": "Charging higher prices for superior quality goods",
+        "B": "Reducing prices during sale periods",
+        "C": "Setting prices based on the cost of serving different segments",
+        "D": "Charging buyers different prices for the same product"
+      },
+      "correct_answer": "D",
+      "explanation": "Price discrimination involves charging different prices to different buyers for the same product — e.g., different cinema prices for adults and students — to maximise revenue."
+    },
+    {
+      "id": 66,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Break-even pricing sets a price at which",
+      "options": {
+        "A": "The firm recovers only variable costs",
+        "B": "Total revenue equals total cost",
+        "C": "The firm makes maximum profit",
+        "D": "The price is equal to the competitor's price"
+      },
+      "correct_answer": "B",
+      "explanation": "Break-even pricing finds the price at which total revenue equals total costs and is used as a starting point for pricing decisions."
+    },
+    {
+      "id": 67,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Value-based pricing sets price based on",
+      "options": {
+        "A": "The price that achieves break-even fastest",
+        "B": "The cost of producing the product",
+        "C": "What buyers think the product is worth",
+        "D": "The prices set by the leading competitor"
+      },
+      "correct_answer": "C",
+      "explanation": "Value-based pricing sets prices based on what customers believe the product is worth, requiring deep understanding of customer value perceptions."
+    },
+    {
+      "id": 68,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Captive product pricing (razor-and-blades pricing) involves",
+      "options": {
+        "A": "Setting different prices in different countries",
+        "B": "Bundling several products together at a combined price",
+        "C": "Pricing a product below cost to attract customers",
+        "D": "Selling the main product cheaply but its supplies dearly"
+      },
+      "correct_answer": "D",
+      "explanation": "Captive product pricing charges a low price for the main product but high prices for the captive consumable accessories — e.g., cheap printers but expensive ink cartridges."
+    },
+    {
+      "id": 69,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Bundle pricing involves",
+      "options": {
+        "A": "Offering a product at a temporarily reduced price",
+        "B": "Setting a very low initial price and raising it later",
+        "C": "Charging different prices to different customer groups",
+        "D": "Selling several products together at one lower price"
+      },
+      "correct_answer": "D",
+      "explanation": "Bundle pricing combines products into one package at a lower combined price — e.g., a meal deal. It encourages purchase of multiple items and increases total revenue."
+    },
+    {
+      "id": 70,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Loss-leader pricing involves",
+      "options": {
+        "A": "Pricing new products at a loss until break-even",
+        "B": "Setting the lowest possible price to eliminate all competitors",
+        "C": "Setting prices at a loss to remain competitive",
+        "D": "Selling a few items below cost to attract buyers"
+      },
+      "correct_answer": "D",
+      "explanation": "Loss-leader pricing sets prices below cost on key items to attract customers to the store, where they buy other full-priced items that generate profit."
+    },
+    {
+      "id": 71,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Promotional pricing includes which of the following?",
+      "options": {
+        "A": "Setting a permanent low price for the product",
+        "B": "Special offers and discounts for a short time",
+        "C": "Setting prices based on government subsidy rates",
+        "D": "Using cost-plus pricing for all promotional products"
+      },
+      "correct_answer": "B",
+      "explanation": "Promotional pricing involves temporary price reductions — seasonal sales, BOGOF, loss-leader pricing — to stimulate short-term purchases."
+    },
+    {
+      "id": 72,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Price elasticity of demand measures",
+      "options": {
+        "A": "How much demand responds to a change in price",
+        "B": "The difference between wholesale and retail prices",
+        "C": "The flexibility of a firm's pricing policy",
+        "D": "The speed at which prices change in response to cost increases"
+      },
+      "correct_answer": "A",
+      "explanation": "PED = % change in quantity demanded ÷ % change in price. If PED > 1, demand is elastic; if PED < 1, demand is inelastic. Pricing strategy depends heavily on PED."
+    },
+    {
+      "id": 73,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "If a product has inelastic demand, a price increase will",
+      "options": {
+        "A": "Reduce sales only slightly and raise revenue",
+        "B": "Cause a large fall in quantity demanded",
+        "C": "Not change total revenue at all",
+        "D": "Cause buyers to switch to alternatives immediately"
+      },
+      "correct_answer": "A",
+      "explanation": "With inelastic demand (PED < 1), a price increase leads to a proportionally smaller decrease in quantity, so total revenue increases."
+    },
+    {
+      "id": 74,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Contribution pricing means",
+      "options": {
+        "A": "Setting a price above variable cost",
+        "B": "Pricing below cost to generate customer loyalty",
+        "C": "Setting a price that covers all costs and contributes to charity",
+        "D": "Setting prices based on contributions from shareholders"
+      },
+      "correct_answer": "A",
+      "explanation": "Contribution pricing ensures the selling price exceeds variable cost, so each unit sold contributes to covering fixed costs. Useful for marginal decisions."
+    },
+    {
+      "id": 75,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Competitive pricing means",
+      "options": {
+        "A": "Setting different prices for different customers",
+        "B": "Setting prices below all competitors",
+        "C": "Setting prices close to those of competitors",
+        "D": "Setting prices based on production cost"
+      },
+      "correct_answer": "C",
+      "explanation": "Competitive (going-rate) pricing sets prices based on competitors' prices. Common in oligopolies where price leadership exists."
+    },
+    {
+      "id": 76,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Skimming pricing is most appropriate for products that are",
+      "options": {
+        "A": "Widely available commodities with many substitutes",
+        "B": "New and have few substitutes",
+        "C": "Basic necessities that all consumers need",
+        "D": "Products in the decline stage with falling demand"
+      },
+      "correct_answer": "B",
+      "explanation": "Price skimming works when the product is innovative with few substitutes, a segment of buyers is willing to pay a premium, and the firm wants to recoup R&D investment quickly."
+    },
+    {
+      "id": 77,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "A distribution channel (marketing channel) is",
+      "options": {
+        "A": "A television or radio channel used for advertising",
+        "B": "The pipeline through which goods are physically transported",
+        "C": "A government-approved route for distributing essential goods",
+        "D": "The organisations that bring a product to the consumer"
+      },
+      "correct_answer": "D",
+      "explanation": "A distribution (marketing) channel is the network of intermediaries that move a product from the producer to the final consumer."
+    },
+    {
+      "id": 78,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "Intensive distribution means",
+      "options": {
+        "A": "Selling through as many shops as possible",
+        "B": "Selling through a carefully selected number of outlets",
+        "C": "Selling through only one exclusive retailer in each area",
+        "D": "Distributing goods directly from manufacturer to consumer"
+      },
+      "correct_answer": "A",
+      "explanation": "Intensive distribution places the product in as many retail outlets as possible — e.g., soft drinks, cigarettes — to ensure maximum availability."
+    },
+    {
+      "id": 79,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "Exclusive distribution means",
+      "options": {
+        "A": "The product is restricted to government-approved retailers",
+        "B": "Only high-income customers can buy the product",
+        "C": "Only one dealer in an area may sell the product",
+        "D": "The product is only available online"
+      },
+      "correct_answer": "C",
+      "explanation": "Exclusive distribution grants a single dealer exclusive rights in a territory, building a prestigious image and giving better control over marketing — e.g., luxury cars, designer goods."
+    },
+    {
+      "id": 80,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "Selective distribution involves",
+      "options": {
+        "A": "Distributing through all available retail outlets",
+        "B": "Selling through a limited number of chosen shops",
+        "C": "Distributing only to qualifying customers based on income",
+        "D": "Selling exclusively through one distributor per region"
+      },
+      "correct_answer": "B",
+      "explanation": "Selective distribution uses more than one but fewer than all willing outlets, balancing coverage and prestige — e.g., branded electrical appliances in selected stores."
+    },
+    {
+      "id": 81,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "A direct marketing channel (zero-level channel) is one where",
+      "options": {
+        "A": "All goods are sold through agents",
+        "B": "Goods pass through wholesaler and retailer to reach the consumer",
+        "C": "The manufacturer uses an agent to reach retailers",
+        "D": "The producer sells directly to the consumer"
+      },
+      "correct_answer": "D",
+      "explanation": "A zero-level (direct) channel means the manufacturer sells directly to end consumers through its own stores, websites, or sales force."
+    },
+    {
+      "id": 82,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "Which of the following is an advantage of using intermediaries in the distribution channel?",
+      "options": {
+        "A": "Intermediaries guarantee a fixed level of sales",
+        "B": "The manufacturer builds closer relationships with end consumers",
+        "C": "They help products to reach more buyers at a lower cost",
+        "D": "The manufacturer has more control over final prices"
+      },
+      "correct_answer": "C",
+      "explanation": "Intermediaries reduce the total number of transactions, provide specialised services, and give manufacturers wider geographic reach than they could achieve alone."
+    },
+    {
+      "id": 83,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "Physical distribution management is concerned with",
+      "options": {
+        "A": "The hiring and training of distribution staff",
+        "B": "The transport and storage of goods",
+        "C": "The management of the sales force",
+        "D": "The design and placement of advertising billboards"
+      },
+      "correct_answer": "B",
+      "explanation": "Physical distribution (logistics) management involves planning the efficient movement of goods from origin to consumer — transport, warehousing, order processing, and inventory control."
+    },
+    {
+      "id": 84,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "Supply chain management involves",
+      "options": {
+        "A": "Coordinating the flow of goods from suppliers to customers",
+        "B": "Managing relationships with individual consumers",
+        "C": "Selecting the most suitable advertising media",
+        "D": "Managing the company's financial resources efficiently"
+      },
+      "correct_answer": "A",
+      "explanation": "SCM optimises the entire chain from raw material sourcing to end-consumer delivery — improving efficiency, reducing costs, and enhancing customer satisfaction."
+    },
+    {
+      "id": 85,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "E-commerce as a distribution channel has which of the following advantages?",
+      "options": {
+        "A": "It eliminates the need for any marketing effort",
+        "B": "It limits the geographic reach of the seller",
+        "C": "It reaches buyers in many places at any time",
+        "D": "It guarantees higher profit margins than physical stores"
+      },
+      "correct_answer": "C",
+      "explanation": "E-commerce reduces overhead costs, allows global reach, operates around the clock, and can personalise the shopping experience."
+    },
+    {
+      "id": 86,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "A Vertical Marketing System (VMS) is",
+      "options": {
+        "A": "A distribution system that only sells through vending machines",
+        "B": "A distribution system where all channel members act independently",
+        "C": "A channel in which all members act as one system",
+        "D": "A system that sells products both vertically and horizontally"
+      },
+      "correct_answer": "C",
+      "explanation": "A VMS is a professionally managed, unified distribution system where one channel member leads and coordinates the entire channel for efficiency and marketing impact."
+    },
+    {
+      "id": 87,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "Channel conflict occurs when",
+      "options": {
+        "A": "A product fails to reach consumers on time due to transport disruption",
+        "B": "A company uses too many distribution channels simultaneously",
+        "C": "Two competitors use the same distribution channels",
+        "D": "Members of a channel disagree over goals or rewards"
+      },
+      "correct_answer": "D",
+      "explanation": "Channel conflict arises when one member's actions adversely affect another — e.g., a manufacturer selling directly online at lower prices than its retailers."
+    },
+    {
+      "id": 88,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "The promotional mix (communications mix) consists of",
+      "options": {
+        "A": "Television, radio, newspapers, and social media",
+        "B": "Advertising, personal selling and sales promotion",
+        "C": "Product, price, place, and promotion",
+        "D": "Discounts, coupons, samples, and competitions"
+      },
+      "correct_answer": "B",
+      "explanation": "The promotional mix includes: advertising, personal selling, sales promotion, public relations, and direct marketing — each with different strengths."
+    },
+    {
+      "id": 89,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Advertising is defined as",
+      "options": {
+        "A": "A face-to-face interaction between a salesperson and a prospect",
+        "B": "Publicity generated by press releases and media coverage",
+        "C": "Paid, non-personal promotion by a known sponsor",
+        "D": "A temporary price reduction to boost sales"
+      },
+      "correct_answer": "C",
+      "explanation": "Advertising is paid, non-personal communication through mass media by an identified sponsor. It builds awareness and reaches large audiences simultaneously."
+    },
+    {
+      "id": 90,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Personal selling is",
+      "options": {
+        "A": "Selling products through vending machines",
+        "B": "A face-to-face effort to sell to a customer",
+        "C": "Using a website to sell products to individual customers",
+        "D": "Placing advertisements in national newspapers"
+      },
+      "correct_answer": "B",
+      "explanation": "Personal selling involves direct, person-to-person interaction where the salesperson presents the product, overcomes objections, and closes the sale."
+    },
+    {
+      "id": 91,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Sales promotion includes",
+      "options": {
+        "A": "Short-term offers such as coupons and free samples",
+        "B": "Direct mail campaigns sent to existing customers",
+        "C": "Press releases and editorial coverage",
+        "D": "Long-term brand-building advertising"
+      },
+      "correct_answer": "A",
+      "explanation": "Sales promotion comprises short-term incentives that stimulate quick purchases — BOGOF, coupons, competitions, loyalty points, and in-store demonstrations."
+    },
+    {
+      "id": 92,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Public relations (PR) in marketing involves",
+      "options": {
+        "A": "Building a good image with the public",
+        "B": "Paying for advertising space in newspapers",
+        "C": "Setting prices that maintain the company's public image",
+        "D": "Recruiting and training the salesforce"
+      },
+      "correct_answer": "A",
+      "explanation": "PR builds and maintains a favourable image through press releases, events, sponsorships, and community relations. Unlike advertising, good PR coverage is unpaid (earned media)."
+    },
+    {
+      "id": 93,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Direct marketing involves",
+      "options": {
+        "A": "Selling goods through retail stores only",
+        "B": "Distributing goods directly from manufacturer to consumer",
+        "C": "Using only mass media such as television and radio",
+        "D": "Dealing directly with chosen customers"
+      },
+      "correct_answer": "D",
+      "explanation": "Direct marketing bypasses intermediaries to communicate directly with consumers through direct mail, email, telemarketing, and online targeted ads."
+    },
+    {
+      "id": 94,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "A push strategy in promotion involves",
+      "options": {
+        "A": "Using social media to push notifications to consumers",
+        "B": "Persuading middlemen to stock and sell the product",
+        "C": "Setting a low price to push consumers to buy",
+        "D": "Advertising heavily to consumers to pull products through the distribution channel"
+      },
+      "correct_answer": "B",
+      "explanation": "A push strategy directs promotional effort at the distribution channel — trade promotions and personal selling to retailers/wholesalers — encouraging them to stock and recommend the product."
+    },
+    {
+      "id": 95,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "A pull strategy in promotion involves",
+      "options": {
+        "A": "Using a sales force to push products to retailers",
+        "B": "Reducing price to attract bulk purchases from distributors",
+        "C": "Giving discounts to wholesalers and retailers",
+        "D": "Advertising to consumers so that they ask for the product"
+      },
+      "correct_answer": "D",
+      "explanation": "A pull strategy directs promotional effort at consumers through advertising, creating demand that 'pulls' products through the channel — consumers ask retailers for the product."
+    },
+    {
+      "id": 96,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "The AIDA model in advertising stands for",
+      "options": {
+        "A": "Awareness, Influence, Demand, Action",
+        "B": "Attraction, Information, Display, Attitude",
+        "C": "Attention, Interest, Desire, Action",
+        "D": "Advertising, Image, Distribution, Appeal"
+      },
+      "correct_answer": "C",
+      "explanation": "AIDA describes the stages a consumer goes through: Attention (awareness), Interest (interest in the product), Desire (wanting the product), and Action (making the purchase)."
+    },
+    {
+      "id": 97,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Above-the-line (ATL) advertising refers to",
+      "options": {
+        "A": "Advertising above legal limits set by government",
+        "B": "Below-the-line promotional activities such as discounts and coupons",
+        "C": "Advertising directed only at B2B customers",
+        "D": "Advertising through television, radio and newspapers"
+      },
+      "correct_answer": "D",
+      "explanation": "Above-the-line advertising uses paid mass media channels (TV, radio, press, cinema, outdoor). Below-the-line includes sales promotions, direct mail, and POS materials."
+    },
+    {
+      "id": 98,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Which of the following is a disadvantage of television advertising?",
+      "options": {
+        "A": "It is not suitable for consumer goods",
+        "B": "It reaches only a small audience",
+        "C": "It is very expensive",
+        "D": "It cannot use both sight and sound"
+      },
+      "correct_answer": "C",
+      "explanation": "Television advertising is powerful but very expensive to produce and air, making it inaccessible to small businesses."
+    },
+    {
+      "id": 99,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Reach in advertising refers to",
+      "options": {
+        "A": "The number of times an advertisement is repeated to the same audience",
+        "B": "The number of different people who see an advertisement",
+        "C": "The depth of emotional impact of an advertisement",
+        "D": "The geographic distance over which an advertisement is broadcast"
+      },
+      "correct_answer": "B",
+      "explanation": "Reach is the unduplicated number of different people exposed to an ad at least once during a campaign. Frequency is how many times those people see the ad."
+    },
+    {
+      "id": 100,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Frequency in advertising refers to",
+      "options": {
+        "A": "The number of advertising media used in a campaign",
+        "B": "How often a product is advertised in a year",
+        "C": "How many different people see an advertisement",
+        "D": "How many times a person sees an advertisement"
+      },
+      "correct_answer": "D",
+      "explanation": "Frequency measures how many times the average person in the target audience is exposed to an advertisement. Higher frequency builds recall but risks ad fatigue."
+    },
+    {
+      "id": 101,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Institutional advertising aims to",
+      "options": {
+        "A": "Promote products sold exclusively through government institutions",
+        "B": "Promote a specific product or brand",
+        "C": "Advertise goods donated to charitable institutions",
+        "D": "Improve the image of a company"
+      },
+      "correct_answer": "D",
+      "explanation": "Institutional (corporate) advertising promotes the company as a whole — its values, reputation, and corporate identity — building goodwill and long-term brand equity."
+    },
+    {
+      "id": 102,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "The objective of reminder advertising is to",
+      "options": {
+        "A": "Keep a well-known product in consumers' minds",
+        "B": "Introduce a product to consumers for the first time",
+        "C": "Persuade consumers to switch from a competing brand",
+        "D": "Build corporate reputation and goodwill"
+      },
+      "correct_answer": "A",
+      "explanation": "Reminder advertising is used in the maturity stage to keep consumers aware of the product and maintain brand salience."
+    },
+    {
+      "id": 103,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Consumer behaviour is defined as",
+      "options": {
+        "A": "The study of how people choose, buy and use goods",
+        "B": "The study of how products are manufactured and distributed",
+        "C": "The study of how consumers respond to advertising",
+        "D": "The legal obligations of consumers when purchasing products"
+      },
+      "correct_answer": "A",
+      "explanation": "Consumer behaviour examines the buying decision process — what motivates people to buy, how they gather information, evaluate alternatives, purchase, and assess post-purchase satisfaction."
+    },
+    {
+      "id": 104,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Maslow's hierarchy of needs, from the most basic to the highest, is",
+      "options": {
+        "A": "Esteem, physiological, social, safety, self-actualisation",
+        "B": "Safety, physiological, esteem, social, self-actualisation",
+        "C": "Physiological, safety, social (love/belonging), esteem, self-actualisation",
+        "D": "Social, safety, physiological, esteem, self-actualisation"
+      },
+      "correct_answer": "C",
+      "explanation": "Maslow's hierarchy (1943): (1) Physiological, (2) Safety, (3) Social (love/belonging), (4) Esteem, (5) Self-actualisation."
+    },
+    {
+      "id": 105,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "The buying decision process involves which steps in order?",
+      "options": {
+        "A": "Information search, need recognition, purchase, evaluation, alternatives",
+        "B": "Need recognition, information search, evaluation of alternatives, purchase decision, post-purchase behaviour",
+        "C": "Purchase, evaluation, need recognition, information search, alternatives evaluation",
+        "D": "Purchase, need recognition, information search, evaluation, post-purchase"
+      },
+      "correct_answer": "B",
+      "explanation": "The five-stage buyer decision process: (1) Need recognition, (2) Information search, (3) Evaluation of alternatives, (4) Purchase decision, (5) Post-purchase behaviour."
+    },
+    {
+      "id": 106,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Cognitive dissonance in buying behaviour occurs when",
+      "options": {
+        "A": "A consumer becomes addicted to buying unnecessary products",
+        "B": "A buyer doubts a choice after making a purchase",
+        "C": "A consumer is unable to decide between two products",
+        "D": "A consumer changes their mind before completing a purchase"
+      },
+      "correct_answer": "B",
+      "explanation": "Cognitive dissonance (post-purchase dissonance) is buyer's remorse — discomfort felt when the product does not fully match expectations or when the consumer second-guesses their decision."
+    },
+    {
+      "id": 107,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Brand loyalty exists when",
+      "options": {
+        "A": "A consumer recommends a brand to friends on one occasion",
+        "B": "A brand has high awareness in the market",
+        "C": "A consumer buys the same brand again and again",
+        "D": "A consumer buys a brand once and is satisfied"
+      },
+      "correct_answer": "C",
+      "explanation": "Brand loyalty is consistent preference for and repeat purchase of a specific brand. Loyal customers are less price-sensitive and often act as brand advocates."
+    },
+    {
+      "id": 108,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Reference groups influence consumer behaviour by",
+      "options": {
+        "A": "Setting government regulations on what can be purchased",
+        "B": "Serving as a guide for people's choices",
+        "C": "Setting the price of goods in the market",
+        "D": "Providing credit to help consumers purchase expensive items"
+      },
+      "correct_answer": "B",
+      "explanation": "Reference groups (family, friends, celebrities) influence perceptions, aspirations, and brand choices — especially for socially visible products."
+    },
+    {
+      "id": 109,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Habitual buying behaviour occurs when",
+      "options": {
+        "A": "A consumer feels significant dissonance after buying",
+        "B": "A consumer buys a product often with little thought",
+        "C": "A consumer makes a high-involvement, infrequent purchase",
+        "D": "A consumer carefully evaluates many alternatives before buying"
+      },
+      "correct_answer": "B",
+      "explanation": "Habitual buying involves low involvement and little brand differentiation — consumers buy out of habit without much thought."
+    },
+    {
+      "id": 110,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Culture influences buying behaviour because",
+      "options": {
+        "A": "Culture determines the prices consumers are willing to pay",
+        "B": "Culture sets the legal framework for commerce",
+        "C": "It shapes what people want and accept",
+        "D": "Cultural factors are controllable by marketers"
+      },
+      "correct_answer": "C",
+      "explanation": "Culture is the most fundamental determinant of a person's wants and behaviour. Values and preferences learned from family and society shape consumer choices."
+    },
+    {
+      "id": 111,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Post-purchase evaluation determines",
+      "options": {
+        "A": "Whether a consumer will buy the same product again",
+        "B": "The discount the consumer can negotiate on their next purchase",
+        "C": "The government rating of the product's safety",
+        "D": "Whether the consumer is satisfied"
+      },
+      "correct_answer": "D",
+      "explanation": "Post-purchase evaluation compares actual product performance to expectations. Satisfaction drives repurchase; dissatisfaction leads to returns, negative word-of-mouth, and brand switching."
+    },
+    {
+      "id": 112,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Involvement in consumer behaviour refers to",
+      "options": {
+        "A": "The consumer's financial investment in a product",
+        "B": "The importance of a purchase to the consumer",
+        "C": "The degree to which a consumer participates in market research",
+        "D": "The number of people involved in a group purchase decision"
+      },
+      "correct_answer": "B",
+      "explanation": "Involvement is the degree of personal relevance in a product. High involvement (cars, laptops) leads to extensive information search; low involvement (salt, soap) results in habitual buying."
+    },
+    {
+      "id": 113,
+      "topic": "Marketing Environment",
+      "difficulty": "medium",
+      "question": "The macro environment (PESTEL factors) includes",
+      "options": {
+        "A": "Only factors that the firm can directly control",
+        "B": "The company, suppliers, intermediaries, and competitors",
+        "C": "The firm's internal strengths and weaknesses",
+        "D": "Political, economic, social and technological forces"
+      },
+      "correct_answer": "D",
+      "explanation": "PESTEL examines macro environment external factors affecting all organisations. Firms cannot control these but must adapt to them."
+    },
+    {
+      "id": 114,
+      "topic": "Marketing Environment",
+      "difficulty": "medium",
+      "question": "The microenvironment in marketing consists of",
+      "options": {
+        "A": "Suppliers, customers and competitors",
+        "B": "Broad societal forces affecting all firms",
+        "C": "Government policies that regulate the industry",
+        "D": "Technological changes that affect production methods"
+      },
+      "correct_answer": "A",
+      "explanation": "The microenvironment includes actors close to the company that affect its ability to serve customers: suppliers, intermediaries, customer markets, competitors, and publics."
+    },
+    {
+      "id": 115,
+      "topic": "Marketing Environment",
+      "difficulty": "medium",
+      "question": "SWOT analysis in marketing examines",
+      "options": {
+        "A": "Political, economic, social, and technological factors only",
+        "B": "Sales, wages, overheads, and trade performance",
+        "C": "Supplier, wholesale, operations, and trade factors",
+        "D": "Internal strengths and weaknesses, and external opportunities and threats"
+      },
+      "correct_answer": "D",
+      "explanation": "SWOT evaluates the firm's internal Strengths and Weaknesses and external Opportunities and Threats, informing strategic decisions."
+    },
+    {
+      "id": 116,
+      "topic": "Marketing Environment",
+      "difficulty": "medium",
+      "question": "A competitor analysis in marketing assesses",
+      "options": {
+        "A": "The performance of the company's sales team",
+        "B": "Government policies that restrict competition",
+        "C": "The company's own strengths and weaknesses",
+        "D": "The strengths and weaknesses of rival firms"
+      },
+      "correct_answer": "D",
+      "explanation": "Competitor analysis identifies key rivals, analyses their strategies, and anticipates their actions — helping firms position and build competitive advantages."
+    },
+    {
+      "id": 117,
+      "topic": "Marketing Environment",
+      "difficulty": "medium",
+      "question": "Technological factors in the marketing environment include",
+      "options": {
+        "A": "Interest rates, inflation, and exchange rates",
+        "B": "New inventions and digital platforms",
+        "C": "Government policies and regulations",
+        "D": "Demographic shifts and cultural changes"
+      },
+      "correct_answer": "B",
+      "explanation": "Technological factors create opportunities and threats — disrupting industries, enabling new products, changing consumer expectations, and transforming distribution and communication."
+    },
+    {
+      "id": 118,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "The BCG (Boston Consulting Group) matrix classifies products based on",
+      "options": {
+        "A": "Target market and distribution channel",
+        "B": "Market share and market growth rate",
+        "C": "Price and quality",
+        "D": "Profit margin and sales volume"
+      },
+      "correct_answer": "B",
+      "explanation": "The BCG matrix classifies products into Stars (high growth, high share), Cash Cows (low growth, high share), Question Marks (high growth, low share), and Dogs (low growth, low share)."
+    },
+    {
+      "id": 119,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "A 'cash cow' in the BCG matrix is a product that",
+      "options": {
+        "A": "Has a high market share in a slow-growing market",
+        "B": "Has low market share but high market growth",
+        "C": "Has low market share and low market growth",
+        "D": "Has high market share and high market growth"
+      },
+      "correct_answer": "A",
+      "explanation": "Cash cows are products in mature markets with high share. They generate more cash than they consume, providing funds to invest in stars or question marks."
+    },
+    {
+      "id": 120,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "A 'dog' in the BCG matrix is a product that",
+      "options": {
+        "A": "Has high potential but lacks market share",
+        "B": "Is new to the market and growing rapidly",
+        "C": "Generates high cash but requires little investment",
+        "D": "Has a low market share in a slow-growing market"
+      },
+      "correct_answer": "D",
+      "explanation": "Dogs have low share in low-growth markets. They usually generate barely enough to maintain themselves. Strategic recommendation is often to harvest or divest."
+    },
+    {
+      "id": 121,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "The BCG matrix 'star' product is characterised by",
+      "options": {
+        "A": "Low market share and high market growth",
+        "B": "A high share of a fast-growing market",
+        "C": "High market share and low market growth",
+        "D": "Low market share and low market growth"
+      },
+      "correct_answer": "B",
+      "explanation": "Stars have high market share in fast-growing markets. They generate strong returns but need heavy investment to maintain position. They may become cash cows as growth slows."
+    },
+    {
+      "id": 122,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "Ansoff's matrix growth strategy involving selling existing products to existing markets is called",
+      "options": {
+        "A": "Diversification",
+        "B": "Market development",
+        "C": "Market penetration",
+        "D": "Product development"
+      },
+      "correct_answer": "C",
+      "explanation": "Ansoff's matrix: Market penetration = existing products, existing markets (lowest risk). Market development = existing products, new markets. Product development = new products, existing markets. Diversification = new products, new markets (highest risk)."
+    },
+    {
+      "id": 123,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "Diversification in Ansoff's matrix involves",
+      "options": {
+        "A": "Selling new products in new markets",
+        "B": "Introducing a new product to an existing market",
+        "C": "Selling an existing product in new geographic markets",
+        "D": "Selling more of an existing product in current markets"
+      },
+      "correct_answer": "A",
+      "explanation": "Diversification is the most risky growth strategy — entering new markets with new products. It requires new capabilities but can provide the greatest growth opportunities."
+    },
+    {
+      "id": 124,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "A competitive advantage means",
+      "options": {
+        "A": "Having the lowest production cost in the industry",
+        "B": "Being the first firm to enter a market",
+        "C": "Being able to serve customers better than rivals",
+        "D": "Being the largest firm in the market"
+      },
+      "correct_answer": "C",
+      "explanation": "A competitive advantage — through cost leadership, differentiation, or focus — enables a firm to outperform rivals and earn above-average returns."
+    },
+    {
+      "id": 125,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "Cost leadership strategy means",
+      "options": {
+        "A": "Outsourcing all production to the cheapest supplier",
+        "B": "Producing at the lowest cost in the industry",
+        "C": "Setting prices lower than all competitors regardless of costs",
+        "D": "Focusing on reducing marketing costs to increase profit"
+      },
+      "correct_answer": "B",
+      "explanation": "Cost leadership means achieving the lowest cost of production — through economies of scale, efficiency, and cost control — enabling lower prices or higher margins."
+    },
+    {
+      "id": 126,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "Differentiation strategy means",
+      "options": {
+        "A": "Using different distribution channels to reach different customers",
+        "B": "Offering special features that customers value",
+        "C": "Selling products at different prices to different customers",
+        "D": "Producing many different products for many different markets"
+      },
+      "correct_answer": "B",
+      "explanation": "Differentiation means creating a product perceived as unique — through quality, features, design, service, or brand image — commanding a premium price and building loyalty."
+    },
+    {
+      "id": 127,
+      "topic": "Branding",
+      "difficulty": "medium",
+      "question": "Brand extension involves",
+      "options": {
+        "A": "Registering a brand in a new country",
+        "B": "Extending the warranty period of a brand",
+        "C": "Increasing the advertising budget for an existing brand",
+        "D": "Using a known brand name for a new type of product"
+      },
+      "correct_answer": "D",
+      "explanation": "Brand extension uses the equity of an established brand to launch a new product in a different category, reducing launch risk and marketing costs."
+    },
+    {
+      "id": 128,
+      "topic": "Branding",
+      "difficulty": "medium",
+      "question": "A private label (own brand) is",
+      "options": {
+        "A": "A luxury brand available only to private club members",
+        "B": "A brand owned by a retailer",
+        "C": "A brand name registered but not yet launched",
+        "D": "A brand sold exclusively through vending machines"
+      },
+      "correct_answer": "B",
+      "explanation": "Private labels (store brands) are developed by retailers, usually priced below national brands, helping retailers build loyalty and improve margins."
+    },
+    {
+      "id": 129,
+      "topic": "Branding",
+      "difficulty": "medium",
+      "question": "Co-branding involves",
+      "options": {
+        "A": "Using the same brand name in multiple countries",
+        "B": "Two or more brands joining to offer a product",
+        "C": "A company launching a second brand to compete with itself",
+        "D": "A single company using the same brand name across all its products"
+      },
+      "correct_answer": "B",
+      "explanation": "Co-branding combines two or more well-known brands in a single product — e.g., Nike + Apple for fitness tracking. Each brand lends its equity to the combined offering."
+    },
+    {
+      "id": 130,
+      "topic": "Branding",
+      "difficulty": "medium",
+      "question": "Brand positioning involves",
+      "options": {
+        "A": "Giving a brand a distinct place in customers' minds",
+        "B": "Registering a brand name with the intellectual property office",
+        "C": "Physically placing branded items at the front of a retail store",
+        "D": "Allocating a brand to a specific geographic territory"
+      },
+      "correct_answer": "A",
+      "explanation": "Brand positioning deliberately creates a specific perception of a brand in consumers' minds. A clear positioning statement differentiates the brand and guides all marketing decisions."
+    },
+    {
+      "id": 131,
+      "topic": "Branding",
+      "difficulty": "medium",
+      "question": "Rebranding involves",
+      "options": {
+        "A": "Changing the name or image of a brand",
+        "B": "Registering a brand trademark in a new country",
+        "C": "Extending a brand into a new product category",
+        "D": "Launching a product under a brand name for the first time"
+      },
+      "correct_answer": "A",
+      "explanation": "Rebranding changes the brand's identity to better reflect current values, attract new audiences, shed a negative image, or signal a strategic shift."
+    },
+    {
+      "id": 132,
+      "topic": "Services Marketing",
+      "difficulty": "medium",
+      "question": "Which characteristic of services means they cannot be stored or inventoried?",
+      "options": {
+        "A": "Intangibility",
+        "B": "Perishability",
+        "C": "Inseparability",
+        "D": "Variability"
+      },
+      "correct_answer": "B",
+      "explanation": "Perishability means services cannot be stored — an empty airline seat or hotel room is revenue lost forever. This makes supply-demand management critical."
+    },
+    {
+      "id": 133,
+      "topic": "Services Marketing",
+      "difficulty": "medium",
+      "question": "Intangibility of services means",
+      "options": {
+        "A": "Services are always delivered at low quality",
+        "B": "Services vary in quality from one delivery to the next",
+        "C": "Services are produced and consumed simultaneously",
+        "D": "Services cannot be seen or touched before purchase"
+      },
+      "correct_answer": "D",
+      "explanation": "Unlike physical products, services are intangible — they cannot be seen or touched before purchase. Marketers address this through tangible cues."
+    },
+    {
+      "id": 134,
+      "topic": "Services Marketing",
+      "difficulty": "medium",
+      "question": "Inseparability in services means",
+      "options": {
+        "A": "Services are identical each time they are delivered",
+        "B": "Services are produced and used at the same time",
+        "C": "Services cannot be broken down into separate components",
+        "D": "Services cannot be separated from their price"
+      },
+      "correct_answer": "B",
+      "explanation": "Inseparability means services are produced and consumed at the same time in the presence of both provider and customer, limiting mass production."
+    },
+    {
+      "id": 135,
+      "topic": "Services Marketing",
+      "difficulty": "medium",
+      "question": "Variability (heterogeneity) of services means",
+      "options": {
+        "A": "Quality differs from one provider or time to another",
+        "B": "Services are the same every time they are delivered",
+        "C": "Service prices vary unpredictably",
+        "D": "Services can be stored and used at a later time"
+      },
+      "correct_answer": "A",
+      "explanation": "Variability means services are inconsistent — quality depends on provider, customer interaction, and context. Service firms standardise processes and train staff to reduce variability."
+    },
+    {
+      "id": 136,
+      "topic": "Services Marketing",
+      "difficulty": "medium",
+      "question": "The 'physical evidence' element of the 7Ps of services marketing refers to",
+      "options": {
+        "A": "The legal evidence required to operate a service business",
+        "B": "The company's physical assets on the balance sheet",
+        "C": "The physical fitness of service employees",
+        "D": "Things customers can see, such as decor and uniforms"
+      },
+      "correct_answer": "D",
+      "explanation": "Physical evidence is the environment in which the service is delivered and tangible representations that help consumers evaluate and experience the service."
+    },
+    {
+      "id": 137,
+      "topic": "Services Marketing",
+      "difficulty": "medium",
+      "question": "The 'process' element of the 7Ps of services marketing refers to",
+      "options": {
+        "A": "The customer complaints handling process",
+        "B": "The process of hiring and training service staff",
+        "C": "The steps through which a service is delivered",
+        "D": "The manufacturing process for producing physical goods"
+      },
+      "correct_answer": "C",
+      "explanation": "Process in services marketing refers to how the service is delivered — the steps, flow, and mechanisms that affect customer experience."
+    },
+    {
+      "id": 138,
+      "topic": "Services Marketing",
+      "difficulty": "medium",
+      "question": "Service quality is often measured using the SERVQUAL model, which assesses five dimensions. Which of the following is NOT one of them?",
+      "options": {
+        "A": "Empathy",
+        "B": "Profitability",
+        "C": "Reliability",
+        "D": "Responsiveness"
+      },
+      "correct_answer": "B",
+      "explanation": "SERVQUAL measures: Reliability, Responsiveness, Assurance, Empathy, and Tangibles. Profitability is not a service quality dimension."
+    },
+    {
+      "id": 139,
+      "topic": "Relationship Marketing",
+      "difficulty": "medium",
+      "question": "Relationship marketing focuses on",
+      "options": {
+        "A": "Acquiring as many new customers as possible through aggressive promotion",
+        "B": "Setting prices that maintain a stable long-term revenue stream",
+        "C": "Keeping customers for a long time",
+        "D": "Making a single large sale to the customer"
+      },
+      "correct_answer": "C",
+      "explanation": "Relationship marketing builds long-term customer relationships — increasing lifetime value, loyalty, and advocacy through superior service and personalised communication."
+    },
+    {
+      "id": 140,
+      "topic": "Relationship Marketing",
+      "difficulty": "medium",
+      "question": "Customer Relationship Management (CRM) is",
+      "options": {
+        "A": "A method of setting prices based on customer feedback",
+        "B": "A distribution management system for key retail accounts",
+        "C": "A government regulatory system for managing consumer complaints",
+        "D": "A way of managing contact with customers"
+      },
+      "correct_answer": "D",
+      "explanation": "CRM uses data and technology to understand and manage customer interactions, tailor communications, and build loyalty — increasing retention and lifetime value."
+    },
+    {
+      "id": 141,
+      "topic": "Relationship Marketing",
+      "difficulty": "medium",
+      "question": "Customer lifetime value (CLV) is",
+      "options": {
+        "A": "The number of years a customer remains loyal to a brand",
+        "B": "The marketing cost of acquiring one new customer",
+        "C": "The profit expected from a customer over the years",
+        "D": "The total purchases a customer makes in a single transaction"
+      },
+      "correct_answer": "C",
+      "explanation": "CLV is the present value of all future profits from a customer relationship. It justifies investment in customer acquisition and retention."
+    },
+    {
+      "id": 142,
+      "topic": "Relationship Marketing",
+      "difficulty": "medium",
+      "question": "Customer acquisition cost (CAC) is",
+      "options": {
+        "A": "The price increase needed to cover customer service costs",
+        "B": "The cost of producing a product for a new customer",
+        "C": "The marketing cost of winning one new customer",
+        "D": "The distribution cost of delivering to a new customer"
+      },
+      "correct_answer": "C",
+      "explanation": "CAC = Total marketing and sales costs ÷ Number of new customers acquired. It is compared with CLV to assess whether customer acquisition is worthwhile."
+    },
+    {
+      "id": 143,
+      "topic": "Industrial/B2B Marketing",
+      "difficulty": "medium",
+      "question": "Industrial (B2B) markets differ from consumer markets mainly because",
+      "options": {
+        "A": "They have more buyers and smaller transaction volumes",
+        "B": "Marketing is not required in industrial markets",
+        "C": "Goods are bought for production or resale",
+        "D": "Products are always more expensive than consumer goods"
+      },
+      "correct_answer": "C",
+      "explanation": "B2B markets involve fewer but larger buyers, professional purchasing with formal procedures, longer decision cycles, and more complex buyer-seller relationships."
+    },
+    {
+      "id": 144,
+      "topic": "Industrial/B2B Marketing",
+      "difficulty": "medium",
+      "question": "Derived demand in industrial markets means",
+      "options": {
+        "A": "Demand that depends on demand for another product",
+        "B": "Demand artificially stimulated through aggressive marketing",
+        "C": "Demand derived from competitor pricing",
+        "D": "Demand that does not change with price"
+      },
+      "correct_answer": "A",
+      "explanation": "Derived demand means B2B demand depends on consumer demand — e.g., demand for steel is derived from demand for cars. Consumer demand changes ripple back through the supply chain."
+    },
+    {
+      "id": 145,
+      "topic": "International Marketing",
+      "difficulty": "medium",
+      "question": "Globalisation in marketing means",
+      "options": {
+        "A": "Manufacturing products in the cheapest country only",
+        "B": "Selling products only in African markets",
+        "C": "Using global pricing to set the same price in all countries",
+        "D": "Marketing across national boundaries"
+      },
+      "correct_answer": "D",
+      "explanation": "Globalisation is the increasing integration of world markets — firms can source, produce, and sell in multiple countries, opening new markets but also increasing competition."
+    },
+    {
+      "id": 146,
+      "topic": "International Marketing",
+      "difficulty": "medium",
+      "question": "An adapted marketing strategy for international markets involves",
+      "options": {
+        "A": "Using exactly the same product and promotion in every country",
+        "B": "Using the same distributor in all international markets",
+        "C": "Changing the product or promotion to suit each country",
+        "D": "Selling products only in countries with similar cultures"
+      },
+      "correct_answer": "C",
+      "explanation": "An adapted strategy tailors the marketing mix to each country's cultural, economic, regulatory, and competitive environment."
+    },
+    {
+      "id": 147,
+      "topic": "Marketing Planning",
+      "difficulty": "medium",
+      "question": "A marketing plan is a document that",
+      "options": {
+        "A": "Shows a company's annual financial performance",
+        "B": "States marketing aims and how to achieve them",
+        "C": "Records all sales made by the company during the year",
+        "D": "Lists all products offered by the company with their prices"
+      },
+      "correct_answer": "B",
+      "explanation": "A marketing plan outlines marketing objectives, strategies, and tactics along with budgets and performance measures, typically for one year."
+    },
+    {
+      "id": 148,
+      "topic": "Marketing Planning",
+      "difficulty": "medium",
+      "question": "A marketing objective should be SMART, meaning",
+      "options": {
+        "A": "Strategic, Measurable, Achievable, Resourced, Timed",
+        "B": "Specific, Measurable, Achievable, Relevant, Time-bound",
+        "C": "Suitable, Manageable, Accurate, Realistic, Tested",
+        "D": "Simple, Monitored, Aggressive, Reasonable, Tactical"
+      },
+      "correct_answer": "B",
+      "explanation": "SMART objectives are Specific, Measurable, Achievable, Relevant, and Time-bound — e.g., 'Increase market share from 10% to 15% within 12 months.'"
+    },
+    {
+      "id": 149,
+      "topic": "Marketing Planning",
+      "difficulty": "medium",
+      "question": "Gap analysis in marketing planning identifies",
+      "options": {
+        "A": "Missing pages in a marketing plan document",
+        "B": "The gap between a firm's price and the market price",
+        "C": "Gaps in the company's product portfolio",
+        "D": "The difference between desired and expected performance"
+      },
+      "correct_answer": "D",
+      "explanation": "Gap analysis identifies the strategic gap between where the company wants to be and where it is projected to be — highlighting the need for growth strategies."
+    },
+    {
+      "id": 150,
+      "topic": "Marketing Planning",
+      "difficulty": "medium",
+      "question": "The marketing audit is",
+      "options": {
+        "A": "A full examination of a firm's marketing activities",
+        "B": "A financial audit of the marketing department's expenditure",
+        "C": "An assessment of each salesperson's performance targets",
+        "D": "A review of advertising campaign expenditure"
+      },
+      "correct_answer": "A",
+      "explanation": "A marketing audit is a systematic review of all aspects of marketing — external environment, internal performance, strategy, and organisation — to identify strengths, weaknesses, opportunities, and threats."
+    },
+    {
+      "id": 151,
+      "topic": "Ethics in Marketing",
+      "difficulty": "medium",
+      "question": "Ethical marketing requires that firms",
+      "options": {
+        "A": "Avoid all forms of advertising",
+        "B": "Be honest and fair to consumers",
+        "C": "Only market products approved by the government",
+        "D": "Maximise profits at all costs"
+      },
+      "correct_answer": "B",
+      "explanation": "Ethical marketing involves honesty in advertising, fair pricing, responsible targeting, and consideration of social and environmental impacts — building long-term trust and brand reputation."
+    },
+    {
+      "id": 152,
+      "topic": "Ethics in Marketing",
+      "difficulty": "medium",
+      "question": "False advertising (misleading claims) is unethical because",
+      "options": {
+        "A": "It is prohibited by competitors' associations",
+        "B": "It is less effective than truthful advertising",
+        "C": "It reduces the cost of marketing for companies",
+        "D": "It deceives consumers"
+      },
+      "correct_answer": "D",
+      "explanation": "False advertising misleads consumers, violates their right to accurate information, and can cause financial harm. It is regulated by consumer protection laws."
+    },
+    {
+      "id": 153,
+      "topic": "Digital Marketing",
+      "difficulty": "medium",
+      "question": "Search Engine Optimisation (SEO) is a digital marketing technique that",
+      "options": {
+        "A": "Sends promotional emails to potential customers",
+        "B": "Creates viral content for social media platforms",
+        "C": "Helps a website to appear higher in search results",
+        "D": "Pays search engines to display advertisements at the top of results"
+      },
+      "correct_answer": "C",
+      "explanation": "SEO optimises website content and structure to rank higher in organic search results. Unlike paid search (PPC), SEO generates unpaid (earned) traffic."
+    },
+    {
+      "id": 154,
+      "topic": "Digital Marketing",
+      "difficulty": "medium",
+      "question": "Content marketing involves",
+      "options": {
+        "A": "Sharing useful articles and videos to attract customers",
+        "B": "Paying for promotional content in newspapers",
+        "C": "Using celebrities to create content about a product",
+        "D": "Producing product packaging that communicates the product's content"
+      },
+      "correct_answer": "A",
+      "explanation": "Content marketing creates and distributes valuable content to attract a defined audience, building trust and authority — ultimately driving profitable customer action."
+    },
+    {
+      "id": 155,
+      "topic": "Digital Marketing",
+      "difficulty": "medium",
+      "question": "Social media marketing uses platforms to",
+      "options": {
+        "A": "Send bulk emails to all customers simultaneously",
+        "B": "Only broadcast one-way messages to consumers",
+        "C": "Reach and talk with customers online",
+        "D": "Only market to business clients"
+      },
+      "correct_answer": "C",
+      "explanation": "Social media marketing uses various platforms to build brand awareness, engage audiences, run ads, and drive traffic or sales — enabling two-way communication with consumers."
+    },
+    {
+      "id": 156,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Sponsorship as a promotional tool involves",
+      "options": {
+        "A": "Offering free samples to consumers at retail outlets",
+        "B": "Providing trade discounts to retailers for prominent display",
+        "C": "Supporting an event in return for publicity",
+        "D": "Paying celebrities to endorse products on social media"
+      },
+      "correct_answer": "C",
+      "explanation": "Sponsorship provides financial support for events (sports, arts, education) in return for brand exposure and favourable association — building awareness and enhancing brand image."
+    },
+    {
+      "id": 157,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Viral marketing is a strategy that",
+      "options": {
+        "A": "Uses computer viruses to send promotional messages",
+        "B": "Uses biological metaphors in advertising copy",
+        "C": "Places advertisements on highly trafficked websites",
+        "D": "Encourages people to pass on a message"
+      },
+      "correct_answer": "D",
+      "explanation": "Viral marketing creates compelling content that consumers voluntarily share, achieving exponential reach at low cost."
+    },
+    {
+      "id": 158,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Word-of-mouth (WOM) is considered highly effective because",
+      "options": {
+        "A": "People trust their friends and family",
+        "B": "It can be fully controlled by the marketer",
+        "C": "It reaches the largest number of people simultaneously",
+        "D": "It is the most expensive form of promotion"
+      },
+      "correct_answer": "A",
+      "explanation": "Word-of-mouth is highly credible because it comes from people the recipient knows and trusts, not from a paid source."
+    },
+    {
+      "id": 159,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Influencer marketing involves",
+      "options": {
+        "A": "Advertising in influential national newspapers only",
+        "B": "Using people with many online followers to promote",
+        "C": "Using well-known personalities to set industry prices",
+        "D": "Using government officials to endorse public service products"
+      },
+      "correct_answer": "B",
+      "explanation": "Influencer marketing leverages social media personalities who have authority, credibility, and engaged followers in a niche area — their endorsements are seen as more authentic."
+    },
+    {
+      "id": 160,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "A loyalty programme (reward scheme) is designed to",
+      "options": {
+        "A": "Reward customers who buy again",
+        "B": "Promote corporate social responsibility activities",
+        "C": "Give discounts to low-income customers only",
+        "D": "Attract new customers through heavy advertising"
+      },
+      "correct_answer": "A",
+      "explanation": "Loyalty programmes reward customers for repeat purchases, increasing switching costs, boosting retention, and gathering valuable purchase data."
+    },
+    {
+      "id": 161,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Consumer sales promotion tools include",
+      "options": {
+        "A": "Sales force incentives and trade shows",
+        "B": "Trade allowances and cooperative advertising",
+        "C": "Press releases and editorial features",
+        "D": "Coupons, free samples and competitions"
+      },
+      "correct_answer": "D",
+      "explanation": "Consumer promotions are directed at end buyers to stimulate purchase: coupons, samples, cash-back, competitions, point-of-purchase displays, and loyalty programmes."
+    },
+    {
+      "id": 162,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Trade sales promotion tools are directed at",
+      "options": {
+        "A": "The media to generate editorial coverage",
+        "B": "Retailers and wholesalers",
+        "C": "Final consumers to encourage immediate purchase",
+        "D": "The company's sales representatives"
+      },
+      "correct_answer": "B",
+      "explanation": "Trade promotions target intermediaries — offering discounts, free goods, cooperative advertising, and display allowances to encourage distributors and retailers to support the product."
+    },
+    {
+      "id": 163,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Guerrilla marketing involves",
+      "options": {
+        "A": "Aggressive door-to-door sales campaigns",
+        "B": "Placing advertisements in unexpected locations without permission",
+        "C": "Unusual, low-cost ways of attracting attention",
+        "D": "Using military strategy to defeat competitors"
+      },
+      "correct_answer": "C",
+      "explanation": "Guerrilla marketing uses surprise, creativity, and unconventional tactics — flash mobs, unusual installations — to create maximum impact on minimal budget."
+    },
+    {
+      "id": 164,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Telemarketing is a form of direct marketing that involves",
+      "options": {
+        "A": "Selling to customers by telephone",
+        "B": "Marketing through mobile apps and SMS only",
+        "C": "Marketing products through television advertisements",
+        "D": "Automated marketing through pre-recorded messages only"
+      },
+      "correct_answer": "A",
+      "explanation": "Telemarketing uses telephone calls to promote products, generate leads, or take orders directly from consumers."
+    },
+    {
+      "id": 165,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "Event marketing involves",
+      "options": {
+        "A": "Using an event to promote a brand",
+        "B": "Setting up events to train the sales force",
+        "C": "Marketing events management services to corporate clients",
+        "D": "Placing advertisements at sports events only"
+      },
+      "correct_answer": "A",
+      "explanation": "Event marketing promotes a brand by creating brand experiences at events — product launches, festivals, trade shows — generating excitement and direct consumer engagement."
+    },
+    {
+      "id": 166,
+      "topic": "Competition and Market",
+      "difficulty": "medium",
+      "question": "Market share is defined as",
+      "options": {
+        "A": "The share of advertising budget spent relative to competitors",
+        "B": "The number of products sold by a company in a year",
+        "C": "A firm's sales as a percentage of industry sales",
+        "D": "The proportion of customers who are loyal to a brand"
+      },
+      "correct_answer": "C",
+      "explanation": "Market share = (Company's sales ÷ Total industry sales) × 100. It measures a firm's competitive position within its industry."
+    },
+    {
+      "id": 167,
+      "topic": "Competition and Market",
+      "difficulty": "medium",
+      "question": "A market leader is a firm that",
+      "options": {
+        "A": "Was first to enter the market",
+        "B": "Has the most employees in the industry",
+        "C": "Has the highest profit margin in the market",
+        "D": "Has the largest share of the market"
+      },
+      "correct_answer": "D",
+      "explanation": "The market leader holds the largest market share, often sets industry prices, and leads in new products. Examples: Coca-Cola in soft drinks."
+    },
+    {
+      "id": 168,
+      "topic": "Competition and Market",
+      "difficulty": "medium",
+      "question": "Porter's Five Forces model analyses",
+      "options": {
+        "A": "Five strategies for international market entry",
+        "B": "The five stages of the consumer buying process",
+        "C": "Five forces that affect competition in an industry",
+        "D": "The four elements of the marketing mix"
+      },
+      "correct_answer": "C",
+      "explanation": "Porter's Five Forces: (1) Threat of new entrants, (2) Threat of substitutes, (3) Bargaining power of buyers, (4) Bargaining power of suppliers, (5) Rivalry among existing competitors."
+    },
+    {
+      "id": 169,
+      "topic": "Competition and Market",
+      "difficulty": "medium",
+      "question": "A seller's market is one in which",
+      "options": {
+        "A": "Supply equals demand in perfect equilibrium",
+        "B": "Government controls prices to protect sellers",
+        "C": "There are more sellers than buyers, giving buyers an advantage",
+        "D": "Buyers are more than the goods available"
+      },
+      "correct_answer": "D",
+      "explanation": "A seller's market has more demand than supply — sellers have market power to charge higher prices. A buyer's market has excess supply, giving buyers negotiating power."
+    },
+    {
+      "id": 170,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Longitudinal research in marketing involves",
+      "options": {
+        "A": "Conducting research across multiple countries simultaneously",
+        "B": "Collecting data from a large number of respondents at a single point in time",
+        "C": "Studying the long-term effects of advertising",
+        "D": "Collecting data from the same people over a long time"
+      },
+      "correct_answer": "D",
+      "explanation": "Longitudinal research tracks the same subjects over time to study trends and changes in behaviour, attitudes, or brand perceptions — used in brand tracking studies and consumer panels."
+    },
+    {
+      "id": 171,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Ethnographic research in marketing involves",
+      "options": {
+        "A": "Analysing the cultural dimensions of international markets through secondary data",
+        "B": "Using ethnic groups as focus groups for product testing",
+        "C": "Studying the ethnic composition of a target market",
+        "D": "Living among consumers to observe their behaviour"
+      },
+      "correct_answer": "D",
+      "explanation": "Ethnographic research involves observing consumers in their natural settings over time to gain deep insights into behaviour, habits, and cultural influences."
+    },
+    {
+      "id": 172,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "The research hypothesis in marketing research is",
+      "options": {
+        "A": "A list of research questions to be answered",
+        "B": "The researcher's personal opinion about the topic",
+        "C": "The final conclusion of the research",
+        "D": "A statement that the research will test"
+      },
+      "correct_answer": "D",
+      "explanation": "A research hypothesis is a tentative, testable statement predicting a relationship between variables — e.g., 'Increasing advertising spend will increase brand awareness.'"
+    },
+    {
+      "id": 173,
+      "topic": "Marketing Research",
+      "difficulty": "medium",
+      "question": "Cluster sampling is a probability sampling technique where",
+      "options": {
+        "A": "The researcher fills predetermined quotas from specified subgroups",
+        "B": "Every member of the population has an equal chance of selection",
+        "C": "Every nth person on a list is chosen",
+        "D": "Some groups are chosen at random and studied"
+      },
+      "correct_answer": "D",
+      "explanation": "Cluster sampling divides the population into clusters and randomly selects clusters. It is more economical for geographically dispersed populations."
+    },
+    {
+      "id": 174,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Product standardisation means",
+      "options": {
+        "A": "Testing products against industry benchmarks",
+        "B": "Offering the same product in every market",
+        "C": "Setting government quality standards for products",
+        "D": "Producing goods to a minimum quality standard only"
+      },
+      "correct_answer": "B",
+      "explanation": "Product standardisation delivers the same product globally without adaptation, achieving economies of scale and consistent branding."
+    },
+    {
+      "id": 175,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "The concept of product obsolescence refers to",
+      "options": {
+        "A": "A product becoming unsafe for consumer use",
+        "B": "The process of recycling old products",
+        "C": "A product going out of date",
+        "D": "A legal restriction on selling outdated products"
+      },
+      "correct_answer": "C",
+      "explanation": "Product obsolescence occurs when a product is no longer desirable because of changing tastes, newer technology, or better alternatives. Planned obsolescence is a deliberate marketing strategy."
+    },
+    {
+      "id": 176,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "A product recall occurs when",
+      "options": {
+        "A": "A retailer returns unsold goods to the manufacturer",
+        "B": "Unsafe or faulty goods are called back",
+        "C": "A consumer returns a product for a refund",
+        "D": "A product is returned to the warehouse after the sales season ends"
+      },
+      "correct_answer": "B",
+      "explanation": "A product recall is a request by a manufacturer to return a product due to safety concerns or defects. It protects consumers but damages brand reputation if not managed well."
+    },
+    {
+      "id": 177,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Product labelling serves which functions?",
+      "options": {
+        "A": "Only to comply with legal requirements",
+        "B": "To make the product more expensive for consumers",
+        "C": "To identify the product and explain its use",
+        "D": "To increase the weight and size of the product"
+      },
+      "correct_answer": "C",
+      "explanation": "Labels identify the product and brand, describe contents, ingredients and expiry dates, provide instructions, promote the brand, and comply with legal requirements."
+    },
+    {
+      "id": 178,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Geographic pricing adjusts prices based on",
+      "options": {
+        "A": "The place where the buyer lives",
+        "B": "The age and income of the buyer",
+        "C": "The time of day the product is purchased",
+        "D": "The volume of the order placed by the buyer"
+      },
+      "correct_answer": "A",
+      "explanation": "Geographic pricing accounts for differences in location to ensure fair pricing relative to delivery costs and local market conditions."
+    },
+    {
+      "id": 179,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Tender pricing is used when",
+      "options": {
+        "A": "Prices are set by government regulatory authorities",
+        "B": "A firm submits a price to win a contract",
+        "C": "A firm sets prices based on customer demand patterns",
+        "D": "A firm wants to set the lowest possible price in the market"
+      },
+      "correct_answer": "B",
+      "explanation": "Tender (sealed bid) pricing is used when companies submit competitive bids for contracts, balancing a low enough price to win with a high enough price to make profit."
+    },
+    {
+      "id": 180,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Price leadership occurs when",
+      "options": {
+        "A": "The cheapest firm sets the price for all competitors",
+        "B": "All firms simultaneously raise their prices",
+        "C": "The government sets prices for all firms in an industry",
+        "D": "Other firms follow the price of a leading firm"
+      },
+      "correct_answer": "D",
+      "explanation": "Price leadership is when the market leader sets the price and competitors follow, avoiding price wars in oligopolistic markets."
+    },
+    {
+      "id": 181,
+      "topic": "Marketing Environment",
+      "difficulty": "medium",
+      "question": "Demographic factors that affect marketing decisions include",
+      "options": {
+        "A": "Interest rates and inflation",
+        "B": "Age, population size and family size",
+        "C": "Government regulations and trade policies",
+        "D": "Technological innovation and digital transformation"
+      },
+      "correct_answer": "B",
+      "explanation": "Demographic factors (population size, age distribution, urban/rural split, birth rates, household size) directly affect demand for products and help firms target the right segments."
+    },
+    {
+      "id": 182,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "The family life cycle influences buying behaviour because",
+      "options": {
+        "A": "Needs change at different stages of life",
+        "B": "Families have more buying power than individuals",
+        "C": "Families always buy more expensive products",
+        "D": "Family members always agree on what to buy"
+      },
+      "correct_answer": "A",
+      "explanation": "The family life cycle (young single, young married, parents, empty nesters, retired) influences buying behaviour — priorities and spending patterns change at each stage."
+    },
+    {
+      "id": 183,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "Opinion leaders influence consumer behaviour because they",
+      "options": {
+        "A": "Manufacture the products that consumers buy",
+        "B": "Set the prices of goods in the market",
+        "C": "Are respected in their social groups",
+        "D": "Are government officials who approve advertising"
+      },
+      "correct_answer": "C",
+      "explanation": "Opinion leaders are influential members of reference groups whose views are respected. Word-of-mouth from opinion leaders is one of the most powerful forms of promotion."
+    },
+    {
+      "id": 184,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "Market development in Ansoff's matrix involves",
+      "options": {
+        "A": "Introducing new products to existing markets",
+        "B": "Selling more of an existing product in existing markets",
+        "C": "Selling existing products to new markets or new segments",
+        "D": "Launching new products in new markets"
+      },
+      "correct_answer": "C",
+      "explanation": "Market development = existing products to new markets (new geographic regions, new customer segments). It is the second-lowest risk Ansoff strategy after market penetration."
+    },
+    {
+      "id": 185,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "Product development in Ansoff's matrix involves",
+      "options": {
+        "A": "Entering new markets with new products",
+        "B": "Developing new products for existing markets",
+        "C": "Selling existing products to new markets",
+        "D": "Increasing sales of existing products in existing markets"
+      },
+      "correct_answer": "B",
+      "explanation": "Product development = new or modified products offered to existing markets. It leverages existing customer relationships while introducing new products."
+    },
+    {
+      "id": 186,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "A wholesaler adds value in the distribution channel by",
+      "options": {
+        "A": "Storing goods and breaking bulk for retailers",
+        "B": "Setting the final price consumers pay for products",
+        "C": "Manufacturing goods on behalf of retailers",
+        "D": "Advertising directly to consumers to drive traffic to retailers"
+      },
+      "correct_answer": "A",
+      "explanation": "Wholesalers add value through bulk-breaking, storage, credit financing for retailers, risk-bearing, transportation, and market information, enabling manufacturers to reach widely dispersed retailers efficiently."
+    },
+    {
+      "id": 187,
+      "topic": "Promotion",
+      "difficulty": "medium",
+      "question": "The advertising agency's creative brief is a document that",
+      "options": {
+        "A": "Summarises the agency's billing to the client",
+        "B": "States the aims and message of an advertisement",
+        "C": "Describes the media plan for distributing an advertisement",
+        "D": "Provides a legal agreement between the agency and the client"
+      },
+      "correct_answer": "B",
+      "explanation": "A creative brief outlines campaign objectives, target audience, key insight, message, tone, and executional requirements — guiding the creative team in developing the advertisement."
+    },
+    {
+      "id": 188,
+      "topic": "Marketing Metrics",
+      "difficulty": "medium",
+      "question": "Return on Marketing Investment (ROMI) measures",
+      "options": {
+        "A": "The return from marketing compared with its cost",
+        "B": "The total market value of a company's brand portfolio",
+        "C": "The return on investment from advertising only",
+        "D": "The total profit generated by the company in a financial year"
+      },
+      "correct_answer": "A",
+      "explanation": "ROMI = (Revenue attributed to marketing – Marketing costs) ÷ Marketing costs × 100. It assesses the efficiency of marketing spending in generating revenue."
+    },
+    {
+      "id": 189,
+      "topic": "Branding",
+      "difficulty": "medium",
+      "question": "A brand mark (logo) is",
+      "options": {
+        "A": "The registered trademark number of the brand",
+        "B": "The spoken part of the brand — the name",
+        "C": "The part of a brand that is seen but not spoken",
+        "D": "The slogan used in advertising the brand"
+      },
+      "correct_answer": "C",
+      "explanation": "A brand mark is the visual element (logo, symbol, icon) that identifies the brand but cannot be spoken — e.g., Nike's swoosh or Apple's bitten apple."
+    },
+    {
+      "id": 190,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "A want in marketing is defined as",
+      "options": {
+        "A": "A basic state of felt deprivation",
+        "B": "A government regulation on what consumers must buy",
+        "C": "A demand backed by purchasing power",
+        "D": "A need shaped by culture and personality"
+      },
+      "correct_answer": "D",
+      "explanation": "A want is a need shaped by culture and individual personality — e.g., a need for food becomes a want for a specific cuisine. Wants become demands when backed by purchasing power."
+    },
+    {
+      "id": 191,
+      "topic": "Market Segmentation",
+      "difficulty": "medium",
+      "question": "Positioning statement defines",
+      "options": {
+        "A": "Where a product will be sold geographically",
+        "B": "The advertising budget allocated to promote a product",
+        "C": "The price at which a product will be positioned in the market",
+        "D": "The target buyers and the main benefit of a brand"
+      },
+      "correct_answer": "D",
+      "explanation": "A positioning statement communicates the target market, frame of reference, point of difference, and why consumers should believe the brand's claim."
+    },
+    {
+      "id": 192,
+      "topic": "Product",
+      "difficulty": "medium",
+      "question": "Product depth refers to",
+      "options": {
+        "A": "The quality level of a product compared to competitors",
+        "B": "The number of different product lines in a company's mix",
+        "C": "The number of versions or variants offered within each product line",
+        "D": "The total number of individual products in all product lines"
+      },
+      "correct_answer": "C",
+      "explanation": "Product depth refers to the number of variants in a product line — e.g., a shampoo line offered in 5 sizes and 3 formulations has a depth of 15 items."
+    },
+    {
+      "id": 193,
+      "topic": "Pricing",
+      "difficulty": "medium",
+      "question": "Optional product pricing involves",
+      "options": {
+        "A": "Pricing products as part of a bundle",
+        "B": "Selling a main product cheaply and its extras dearly",
+        "C": "Offering the same product at different prices in different markets",
+        "D": "Setting no fixed price — allowing customers to decide what to pay"
+      },
+      "correct_answer": "B",
+      "explanation": "Optional product pricing charges a base price for a product and extra for optional accessories or features — the main product generates traffic; the extras generate profit."
+    },
+    {
+      "id": 194,
+      "topic": "Services Marketing",
+      "difficulty": "medium",
+      "question": "Which of the following marketing strategies can help manage the perishability of services?",
+      "options": {
+        "A": "Charging less at times when demand is low",
+        "B": "Reducing the number of service outlets",
+        "C": "Using more attractive product packaging",
+        "D": "Increasing product inventory during peak demand"
+      },
+      "correct_answer": "A",
+      "explanation": "To manage perishability, service marketers use differential pricing (e.g., off-peak discounts), advance reservations, and demand stimulation during slow periods — matching supply and demand."
+    },
+    {
+      "id": 195,
+      "topic": "Advertising",
+      "difficulty": "medium",
+      "question": "Digital (online) advertising advantages over traditional media include",
+      "options": {
+        "A": "Inability to measure return on investment",
+        "B": "Precise targeting and quick results",
+        "C": "Higher production costs and longer lead times",
+        "D": "Guaranteed high viewership regardless of content quality"
+      },
+      "correct_answer": "B",
+      "explanation": "Digital advertising enables precise audience targeting, real-time tracking of clicks and conversions, interactive formats, and lower entry costs compared to TV or print."
+    },
+    {
+      "id": 196,
+      "topic": "Marketing Planning",
+      "difficulty": "medium",
+      "question": "The marketing budget is",
+      "options": {
+        "A": "The total profit target of the marketing department",
+        "B": "The government's allocation to national marketing campaigns",
+        "C": "The plan for spending on marketing activities",
+        "D": "The revenue generated by the marketing department in a year"
+      },
+      "correct_answer": "C",
+      "explanation": "The marketing budget specifies how funds are allocated across marketing activities — advertising, research, sales force, promotions, PR — aligning spending with strategic priorities."
+    },
+    {
+      "id": 197,
+      "topic": "Distribution",
+      "difficulty": "medium",
+      "question": "Franchising as a distribution method means",
+      "options": {
+        "A": "A manufacturer selling directly to consumers",
+        "B": "Selling goods on credit to retailers",
+        "C": "Distributing goods through government-approved agents only",
+        "D": "Allowing others to use a firm's name for a fee"
+      },
+      "correct_answer": "D",
+      "explanation": "In a franchise distribution system, the franchisor grants the franchisee the right to sell its products using its brand, systems, and support — in return for fees and royalties."
+    },
+    {
+      "id": 198,
+      "topic": "Consumer Behaviour",
+      "difficulty": "medium",
+      "question": "The psychological factor of perception influences buying because",
+      "options": {
+        "A": "People interpret the same information differently",
+        "B": "It determines how much money consumers are willing to spend",
+        "C": "Perception is the same for all consumers in a market",
+        "D": "It only affects consumer choices for luxury goods"
+      },
+      "correct_answer": "A",
+      "explanation": "Perception is the process by which people select and interpret stimuli — two consumers can have different perceptions of the same product, affecting their buying decisions differently."
+    },
+    {
+      "id": 199,
+      "topic": "Marketing Strategy",
+      "difficulty": "medium",
+      "question": "The term 'first mover advantage' in marketing means",
+      "options": {
+        "A": "The benefit of entering a market before others",
+        "B": "The advantage of being the first company to advertise on a new media platform",
+        "C": "The benefit of being the first company to reduce prices in a market",
+        "D": "The benefit of being the first retailer to open in a new geographic area"
+      },
+      "correct_answer": "A",
+      "explanation": "First mover advantage is the competitive edge gained by entering a market early — establishing brand recognition, customer loyalty, and resource control before competitors arrive."
+    },
+    {
+      "id": 200,
+      "topic": "Introduction to Marketing",
+      "difficulty": "medium",
+      "question": "The marketing mix is described as 'controllable' variables because",
+      "options": {
+        "A": "They control the behaviour of consumers in the market",
+        "B": "The firm can adjust them",
+        "C": "They are fixed once a marketing plan is developed",
+        "D": "They are set by government regulations"
+      },
+      "correct_answer": "B",
+      "explanation": "The marketing mix (4Ps/7Ps) consists of variables within the firm's control — unlike external PESTEL and competitive forces. Firms adjust the mix to respond to market conditions and customer needs."
+    }
+  ]
+}

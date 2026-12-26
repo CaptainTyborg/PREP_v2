@@ -1,0 +1,2806 @@
+{
+  "subject": "Agricultural Science",
+  "total_questions": 200,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Introduction to Agriculture",
+      "difficulty": "medium",
+      "question": "Agriculture is best defined as:",
+      "options": {
+        "A": "studying the structure of plants and animals",
+        "B": "managing forests and protecting wild animals",
+        "C": "buying and selling processed food products",
+        "D": "growing crops and rearing animals for human use"
+      },
+      "correct_answer": "D",
+      "explanation": "Agriculture encompasses all activities involved in cultivating land, growing crops, and raising animals for food, fibre, and other products for human use."
+    },
+    {
+      "id": 2,
+      "topic": "Introduction to Agriculture",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT a branch of agriculture?",
+      "options": {
+        "A": "Geology",
+        "B": "Animal husbandry",
+        "C": "Aquaculture",
+        "D": "Crop production"
+      },
+      "correct_answer": "A",
+      "explanation": "Geology is the study of rocks and the Earth's structure — it is not a branch of agriculture. Branches of agriculture include crop production, animal husbandry, aquaculture, forestry, and agricultural engineering."
+    },
+    {
+      "id": 3,
+      "topic": "Introduction to Agriculture",
+      "difficulty": "medium",
+      "question": "Subsistence farming is a system where:",
+      "options": {
+        "A": "the farmer grows food mainly for the family",
+        "B": "all farm work is done with machines",
+        "C": "large quantities of food are grown for export",
+        "D": "only cash crops are cultivated for industries"
+      },
+      "correct_answer": "A",
+      "explanation": "Subsistence farming produces just enough food for the farmer's household with little or no surplus for sale. It is the dominant form of farming in rural Nigeria."
+    },
+    {
+      "id": 4,
+      "topic": "Introduction to Agriculture",
+      "difficulty": "medium",
+      "question": "Commercial farming differs from subsistence farming in that commercial farming:",
+      "options": {
+        "A": "is limited to small plots of land",
+        "B": "avoids the use of fertilizers",
+        "C": "uses only simple hand tools",
+        "D": "produces mainly for sale"
+      },
+      "correct_answer": "D",
+      "explanation": "Commercial farming is large-scale, profit-oriented agriculture where crops and livestock are produced primarily for sale, using modern inputs, machinery, and improved varieties."
+    },
+    {
+      "id": 5,
+      "topic": "Introduction to Agriculture",
+      "difficulty": "medium",
+      "question": "Mixed farming involves:",
+      "options": {
+        "A": "growing crops and rearing animals on one farm",
+        "B": "growing two food crops on the same ridge",
+        "C": "farming on both wet land and dry land",
+        "D": "using both organic and inorganic fertilizers"
+      },
+      "correct_answer": "A",
+      "explanation": "Mixed farming integrates crop production and animal husbandry. Crop residues feed animals; animal manure fertilizes crops, creating a beneficial cycle."
+    },
+    {
+      "id": 6,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "Soil is formed through the process of:",
+      "options": {
+        "A": "weathering of rocks and decay of organic matter",
+        "B": "cooling of ash from erupting volcanoes",
+        "C": "settling of rock particles at the bottom of seas",
+        "D": "evaporation of water from underground rocks"
+      },
+      "correct_answer": "A",
+      "explanation": "Soil formation (pedogenesis) involves the physical and chemical weathering of parent rock material, decomposition of organic matter, and the activity of living organisms over thousands of years."
+    },
+    {
+      "id": 7,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "The three main soil particles in order of decreasing size are:",
+      "options": {
+        "A": "Sand, Silt, Clay",
+        "B": "Gravel, Clay, Sand",
+        "C": "Silt, Sand, Clay",
+        "D": "Clay, Silt, Sand"
+      },
+      "correct_answer": "A",
+      "explanation": "Soil particle sizes: Sand (0.05-2mm) > Silt (0.002-0.05mm) > Clay (<0.002mm). Sandy soils drain fast; clay soils retain water and nutrients but may become waterlogged."
+    },
+    {
+      "id": 8,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "Loam soil is considered the best agricultural soil because it:",
+      "options": {
+        "A": "holds water and drains well",
+        "B": "contains only sand particles",
+        "C": "is very fine and compact",
+        "D": "has the highest pH of all soils"
+      },
+      "correct_answer": "A",
+      "explanation": "Loam soil combines sand (drainage), silt (nutrient retention), and clay (water and nutrient retention) in balanced proportions, making it ideal for most crops."
+    },
+    {
+      "id": 9,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "Soil pH measures the:",
+      "options": {
+        "A": "amount of organic matter in the soil",
+        "B": "quantity of nitrogen in the soil",
+        "C": "acidity or alkalinity of the soil",
+        "D": "amount of water held by the soil"
+      },
+      "correct_answer": "C",
+      "explanation": "Soil pH measures how acidic or alkaline the soil is, on a scale of 0 to 14. A pH of 7 is neutral, below 7 is acidic and above 7 is alkaline."
+    },
+    {
+      "id": 10,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "Liming of acidic soil is done to:",
+      "options": {
+        "A": "raise the pH of the soil",
+        "B": "increase the acidity of the soil",
+        "C": "make the soil more sandy",
+        "D": "add nitrogen to the soil"
+      },
+      "correct_answer": "A",
+      "explanation": "Liming (applying calcium carbonate/limestone) neutralizes soil acidity, raising the pH. This improves nutrient availability (especially phosphorus) and creates better conditions for soil bacteria."
+    },
+    {
+      "id": 11,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "Humus is important in soil because it:",
+      "options": {
+        "A": "makes the soil hard and compact",
+        "B": "improves structure and holds water",
+        "C": "makes the soil excessively acidic",
+        "D": "stops plant roots from going deep"
+      },
+      "correct_answer": "B",
+      "explanation": "Humus (decomposed organic matter) improves soil structure by binding particles, increases water-holding capacity, provides nutrients, and supports beneficial soil organisms."
+    },
+    {
+      "id": 12,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "The main agents of soil erosion are:",
+      "options": {
+        "A": "water and wind",
+        "B": "earthworms and termites",
+        "C": "temperature and humidity",
+        "D": "fertilizers and pesticides"
+      },
+      "correct_answer": "A",
+      "explanation": "The primary agents of soil erosion are water (raindrop impact, surface runoff) and wind. Erosion removes the fertile topsoil, reducing agricultural productivity."
+    },
+    {
+      "id": 13,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "Contour farming as a method of soil conservation involves:",
+      "options": {
+        "A": "ploughing and planting across the slope",
+        "B": "spraying chemicals to bind the soil",
+        "C": "burning crop residues after harvest",
+        "D": "planting in rows that run down the slope"
+      },
+      "correct_answer": "A",
+      "explanation": "Contour farming involves ploughing and planting along the contour (across the slope) rather than up and down. This creates ridges that slow water runoff and trap soil."
+    },
+    {
+      "id": 14,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "Terracing as a soil conservation method is most effective on:",
+      "options": {
+        "A": "sandy deserts",
+        "B": "steep slopes",
+        "C": "flat plains",
+        "D": "coastal areas"
+      },
+      "correct_answer": "B",
+      "explanation": "Terracing cuts a series of level steps (terraces) into steep hillsides, reducing runoff speed and erosion. It is widely used in Nigeria's southeastern states and other hilly areas."
+    },
+    {
+      "id": 15,
+      "topic": "Soil Nutrients",
+      "difficulty": "medium",
+      "question": "The three primary (major) macronutrients essential for plant growth are:",
+      "options": {
+        "A": "carbon, hydrogen and oxygen",
+        "B": "nitrogen, phosphorus and potassium",
+        "C": "iron, zinc and copper",
+        "D": "calcium, magnesium and sulphur"
+      },
+      "correct_answer": "B",
+      "explanation": "NPK — Nitrogen (promotes leafy growth), Phosphorus (root and flower development), and Potassium (disease resistance, fruit quality) are the three primary macronutrients in fertilizers."
+    },
+    {
+      "id": 16,
+      "topic": "Soil Nutrients",
+      "difficulty": "medium",
+      "question": "Nitrogen deficiency in plants causes:",
+      "options": {
+        "A": "purple colour of leaves",
+        "B": "rotting of the fruits",
+        "C": "curling of leaf edges only",
+        "D": "yellowing of older leaves"
+      },
+      "correct_answer": "D",
+      "explanation": "Nitrogen deficiency causes yellowing (chlorosis) of older leaves first (nitrogen is mobile and moves from old to new leaves), stunted growth, and pale green coloration."
+    },
+    {
+      "id": 17,
+      "topic": "Soil Nutrients",
+      "difficulty": "medium",
+      "question": "Phosphorus deficiency in plants typically causes:",
+      "options": {
+        "A": "excessive growth of leaves",
+        "B": "yellowing of the oldest leaves",
+        "C": "sudden wilting in hot weather",
+        "D": "purple colour of the leaves"
+      },
+      "correct_answer": "D",
+      "explanation": "Phosphorus deficiency causes a characteristic purple or reddish discoloration of leaves (due to anthocyanin accumulation), poor root development, and delayed maturity."
+    },
+    {
+      "id": 18,
+      "topic": "Fertilizers",
+      "difficulty": "medium",
+      "question": "Organic fertilizers differ from inorganic (chemical) fertilizers in that organic fertilizers:",
+      "options": {
+        "A": "come from living things and improve soil structure",
+        "B": "release their nutrients to crops more quickly",
+        "C": "contain higher concentrations of nitrogen",
+        "D": "are manufactured in factories from mineral salts"
+      },
+      "correct_answer": "A",
+      "explanation": "Organic fertilizers (manure, compost, bone meal) are derived from organic matter, release nutrients slowly, improve soil structure, and support soil microbial life."
+    },
+    {
+      "id": 19,
+      "topic": "Fertilizers",
+      "difficulty": "medium",
+      "question": "Urea is a nitrogenous fertilizer that contains approximately:",
+      "options": {
+        "A": "15% nitrogen",
+        "B": "46% nitrogen",
+        "C": "100% nitrogen",
+        "D": "25% nitrogen"
+      },
+      "correct_answer": "B",
+      "explanation": "Urea (CO(NH₂)₂) contains approximately 46% nitrogen, making it the most concentrated and widely used solid nitrogen fertilizer."
+    },
+    {
+      "id": 20,
+      "topic": "Fertilizers",
+      "difficulty": "medium",
+      "question": "Green manuring involves:",
+      "options": {
+        "A": "spraying liquid nutrients on green leaves",
+        "B": "applying green-coloured chemical fertilizers",
+        "C": "composting dry leaves and dung in a pit",
+        "D": "ploughing young green plants into the soil"
+      },
+      "correct_answer": "D",
+      "explanation": "Green manuring involves growing nitrogen-fixing crops (legumes like cowpea, mucuna) and incorporating them into the soil while still green, adding organic matter and nitrogen."
+    },
+    {
+      "id": 21,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "Crop rotation is the practice of:",
+      "options": {
+        "A": "growing different crops in turn on the same land",
+        "B": "changing the direction of ploughing every year",
+        "C": "moving seedlings from one field to another",
+        "D": "growing the same crop on the land every year"
+      },
+      "correct_answer": "A",
+      "explanation": "Crop rotation alternates different crops (e.g., cereals, legumes, roots) in sequence on the same land. It prevents nutrient depletion, breaks pest/disease cycles, and improves soil structure."
+    },
+    {
+      "id": 22,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "Intercropping is the agricultural practice of:",
+      "options": {
+        "A": "growing one crop after another within the same year",
+        "B": "growing a single crop over a large area of land",
+        "C": "growing crops with water supplied by canals",
+        "D": "growing two or more crops together on the same land"
+      },
+      "correct_answer": "D",
+      "explanation": "Intercropping grows two or more crops together at the same time on the same land, maximizing land use, reducing erosion, and providing multiple harvests."
+    },
+    {
+      "id": 23,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The main advantage of shifting cultivation is:",
+      "options": {
+        "A": "the soil regains its fertility during fallow",
+        "B": "it gives a very high yield per hectare",
+        "C": "it allows the use of modern machinery",
+        "D": "it produces a large surplus of food for export"
+      },
+      "correct_answer": "A",
+      "explanation": "Shifting cultivation allows farmers to move to fresh land when old plots lose fertility, letting them regenerate naturally. The major disadvantages are low productivity and contribution to deforestation."
+    },
+    {
+      "id": 24,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The process of seed germination requires:",
+      "options": {
+        "A": "direct sunlight and fertilizer",
+        "B": "rich soil and carbon dioxide",
+        "C": "water, oxygen and suitable warmth",
+        "D": "light, soil and manure"
+      },
+      "correct_answer": "C",
+      "explanation": "Seed germination requires: (1) water (to activate enzymes and soften the seed coat), (2) oxygen (for aerobic respiration), and (3) suitable temperature (warmth to activate biochemical processes). Light is not required."
+    },
+    {
+      "id": 25,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "Transplanting of seedlings is done in crop production to:",
+      "options": {
+        "A": "increase the space needed by each plant",
+        "B": "raise young plants under care before field planting",
+        "C": "reduce the amount of fertilizer needed on the field",
+        "D": "remove all the weeds around the crop"
+      },
+      "correct_answer": "B",
+      "explanation": "Transplanting involves raising seedlings in a nursery under controlled conditions, then moving them to the main field. It saves land, ensures uniform plant stands, and protects early stages."
+    },
+    {
+      "id": 26,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The process of removing extra seedlings from a stand to achieve the desired plant population is called:",
+      "options": {
+        "A": "Weeding",
+        "B": "Thinning",
+        "C": "Topping",
+        "D": "Pruning"
+      },
+      "correct_answer": "B",
+      "explanation": "Thinning removes excess seedlings from an overcrowded stand, leaving the desired number of plants at the correct spacing to reduce competition and optimize yields."
+    },
+    {
+      "id": 27,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "Mulching in crop production involves:",
+      "options": {
+        "A": "turning the soil deeply with a plough",
+        "B": "covering the soil surface to conserve moisture",
+        "C": "applying chemicals to kill growing weeds",
+        "D": "supplying water to the crops through plastic pipes"
+      },
+      "correct_answer": "B",
+      "explanation": "Mulching covers the soil around plants with organic materials (straw, leaves, wood chips) or plastic to conserve moisture, moderate soil temperature, suppress weeds, and add organic matter."
+    },
+    {
+      "id": 28,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "Ridging in crop production is primarily done to:",
+      "options": {
+        "A": "improve drainage and ease the harvest of root crops",
+        "B": "prevent animals from entering the farm",
+        "C": "raise the temperature of the soil for seeds",
+        "D": "compact the soil so that it holds more water for crops"
+      },
+      "correct_answer": "A",
+      "explanation": "Ridging creates raised mounds or furrows, improving soil drainage, aeration, and ease of harvesting root and tuber crops like yam and cassava. It also helps with hilling up plants."
+    },
+    {
+      "id": 29,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "Staking in crop production is done to:",
+      "options": {
+        "A": "measure the spacing between crops",
+        "B": "support climbing or weak-stemmed plants",
+        "C": "keep pests and stray animals away from crops",
+        "D": "mark the boundaries of the field"
+      },
+      "correct_answer": "B",
+      "explanation": "Staking provides physical support (bamboo sticks, poles) for climbing plants (yam, tomato, beans) or tall crops prone to lodging (falling over), improving air circulation and yields."
+    },
+    {
+      "id": 30,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The term 'lodging' in crop production refers to:",
+      "options": {
+        "A": "housing of farm workers",
+        "B": "falling over of crop stems",
+        "C": "storage of harvested crops",
+        "D": "planting of seeds too deeply"
+      },
+      "correct_answer": "B",
+      "explanation": "Lodging occurs when crop stems bend or collapse (especially cereals like maize and sorghum) due to strong winds, heavy rain, excessive nitrogen, or weak stems, reducing yields significantly."
+    },
+    {
+      "id": 31,
+      "topic": "Farm Tools and Equipment",
+      "difficulty": "medium",
+      "question": "A cutlass (machete) is primarily used in farm operations for:",
+      "options": {
+        "A": "ploughing the soil deeply",
+        "B": "planting seeds in rows",
+        "C": "spreading fertilizer evenly",
+        "D": "clearing bush and cutting weeds"
+      },
+      "correct_answer": "D",
+      "explanation": "The cutlass/machete is the most widely used farm tool in West Africa for clearing bush, cutting weeds, harvesting crops, and general farm clearing."
+    },
+    {
+      "id": 32,
+      "topic": "Farm Tools and Equipment",
+      "difficulty": "medium",
+      "question": "A hoe is mainly used for:",
+      "options": {
+        "A": "weeding and making ridges",
+        "B": "harvesting grains",
+        "C": "measuring farm areas",
+        "D": "spraying chemicals"
+      },
+      "correct_answer": "A",
+      "explanation": "The hoe is a fundamental hand tool used for soil cultivation, making ridges/mounds, weeding, and breaking the soil surface. It is the most common planting tool in subsistence farming."
+    },
+    {
+      "id": 33,
+      "topic": "Farm Tools and Equipment",
+      "difficulty": "medium",
+      "question": "A tractor is classified as:",
+      "options": {
+        "A": "a storage structure",
+        "B": "a simple hand tool",
+        "C": "a measuring instrument",
+        "D": "a power-driven farm machine"
+      },
+      "correct_answer": "D",
+      "explanation": "Tractors are complex, power-driven machines that provide power for various farm operations (ploughing, harrowing, planting, harvesting) by attaching different implements."
+    },
+    {
+      "id": 34,
+      "topic": "Farm Tools and Equipment",
+      "difficulty": "medium",
+      "question": "A plough is used in farm operations to:",
+      "options": {
+        "A": "cut and gather grain crops",
+        "B": "spray pesticides on the crops",
+        "C": "measure the acidity of the soil",
+        "D": "turn over and break up the soil"
+      },
+      "correct_answer": "D",
+      "explanation": "A plough (moldboard, disc, or chisel) is the primary tillage implement used to turn over the upper layer of soil, preparing it for planting by burying weeds and crop residues."
+    },
+    {
+      "id": 35,
+      "topic": "Farm Tools and Equipment",
+      "difficulty": "medium",
+      "question": "A harrow is a farm implement used to:",
+      "options": {
+        "A": "break up clods after ploughing",
+        "B": "measure the size of the field",
+        "C": "plant seeds in straight rows",
+        "D": "supply water to the farm"
+      },
+      "correct_answer": "A",
+      "explanation": "Harrowing is secondary tillage that breaks up clods left after ploughing, levels the soil surface, and creates a fine, firm seedbed suitable for planting."
+    },
+    {
+      "id": 36,
+      "topic": "Farm Tools and Equipment",
+      "difficulty": "medium",
+      "question": "Proper maintenance of farm tools includes all of the following EXCEPT:",
+      "options": {
+        "A": "oiling metal parts to prevent rust",
+        "B": "sharpening cutting edges",
+        "C": "leaving tools in the rain after use",
+        "D": "cleaning tools after use"
+      },
+      "correct_answer": "C",
+      "explanation": "Proper tool maintenance includes: cleaning after use, sharpening blades, oiling metal parts, storing in dry places, and repairing handles. Leaving tools in rain causes rust and deterioration."
+    },
+    {
+      "id": 37,
+      "topic": "Land Preparation",
+      "difficulty": "medium",
+      "question": "Primary tillage refers to the:",
+      "options": {
+        "A": "first turning of the soil with a plough",
+        "B": "spraying of herbicides before planting",
+        "C": "final levelling of the soil before planting",
+        "D": "digging of channels to drain the land"
+      },
+      "correct_answer": "A",
+      "explanation": "Primary tillage (ploughing) is the first and deepest soil cultivation operation that turns over and loosens the soil. Secondary tillage (harrowing) refines the seedbed."
+    },
+    {
+      "id": 38,
+      "topic": "Land Preparation",
+      "difficulty": "medium",
+      "question": "The slash and burn method of land clearing involves:",
+      "options": {
+        "A": "spraying chemicals to kill the plants",
+        "B": "flooding the land to kill the weeds",
+        "C": "using bulldozers to remove the trees",
+        "D": "cutting and burning the vegetation"
+      },
+      "correct_answer": "D",
+      "explanation": "Slash and burn (swidden agriculture) involves cutting vegetation and burning it. The ash adds potassium and other nutrients, temporarily improving fertility. It is associated with shifting cultivation."
+    },
+    {
+      "id": 39,
+      "topic": "Crop Improvement",
+      "difficulty": "medium",
+      "question": "Plant breeding aims to develop varieties with:",
+      "options": {
+        "A": "higher yield and resistance to disease",
+        "B": "a longer period of growth in the field",
+        "C": "a greater need for water and fertilizer",
+        "D": "lower yield but more colourful flowers"
+      },
+      "correct_answer": "A",
+      "explanation": "Plant breeding develops new crop varieties with improved traits: higher yields, disease and pest resistance, drought tolerance, improved nutritional quality, and better adaptability."
+    },
+    {
+      "id": 40,
+      "topic": "Crop Improvement",
+      "difficulty": "medium",
+      "question": "Hybridization in plant breeding involves:",
+      "options": {
+        "A": "exposing plants to radiation",
+        "B": "selecting the best plants for seed",
+        "C": "crossing two different varieties",
+        "D": "growing identical plants from tissue"
+      },
+      "correct_answer": "C",
+      "explanation": "Hybridization is the crossing of genetically different parents (varieties or species) to produce hybrids that combine desirable traits from both parents, often showing hybrid vigor (heterosis)."
+    },
+    {
+      "id": 41,
+      "topic": "Crop Improvement",
+      "difficulty": "medium",
+      "question": "The International Institute of Tropical Agriculture (IITA) located in Ibadan, Nigeria, is known for:",
+      "options": {
+        "A": "training doctors for animals",
+        "B": "producing chemical fertilizers",
+        "C": "managing Nigeria's oil resources",
+        "D": "developing improved crop varieties"
+      },
+      "correct_answer": "D",
+      "explanation": "IITA (International Institute of Tropical Agriculture) based in Ibadan is a leading international agricultural research center developing improved varieties of cassava, maize, soybean, and other tropical crops."
+    },
+    {
+      "id": 42,
+      "topic": "Irrigation",
+      "difficulty": "medium",
+      "question": "Drip irrigation is an efficient method because it:",
+      "options": {
+        "A": "requires no pipes or technical skill",
+        "B": "applies large amounts of water to the field",
+        "C": "is the cheapest method to install",
+        "D": "delivers water directly to plant roots"
+      },
+      "correct_answer": "D",
+      "explanation": "Drip (trickle) irrigation delivers water drop by drop directly to the plant root zone through emitters. It has up to 95% water use efficiency, far better than flood (50%) or sprinkler (75%) irrigation."
+    },
+    {
+      "id": 43,
+      "topic": "Irrigation",
+      "difficulty": "medium",
+      "question": "Flood (furrow) irrigation is the most common method in Nigeria mainly because:",
+      "options": {
+        "A": "it is simple and cheap",
+        "B": "it wastes the least water",
+        "C": "it needs no source of water",
+        "D": "it prevents waterlogging"
+      },
+      "correct_answer": "A",
+      "explanation": "Flood/furrow irrigation is widely used in Nigeria despite lower efficiency because it is simple to implement, requires no expensive equipment, and uses gravity to distribute water."
+    },
+    {
+      "id": 44,
+      "topic": "Weeds",
+      "difficulty": "medium",
+      "question": "Weeds are harmful to crops because they:",
+      "options": {
+        "A": "attract insects that pollinate crops",
+        "B": "allow too much air and sunlight to reach the crops",
+        "C": "compete with crops for nutrients, water and light",
+        "D": "make the soil too fertile for crops"
+      },
+      "correct_answer": "C",
+      "explanation": "Weeds compete with crops for water, nutrients, light, and space, reducing crop yields. They also harbor pests and diseases, and may release allelopathic chemicals that inhibit crop growth."
+    },
+    {
+      "id": 45,
+      "topic": "Weeds",
+      "difficulty": "medium",
+      "question": "Striga (witch weed) is a particularly harmful weed because it:",
+      "options": {
+        "A": "has thorns that injure farm workers",
+        "B": "attaches to the roots of cereals and feeds on them",
+        "C": "releases a poison that kills earthworms and bees",
+        "D": "blocks the channels that drain the farm"
+      },
+      "correct_answer": "B",
+      "explanation": "Striga (witchweed) is a parasitic weed that attaches to cereal roots, extracting water and nutrients. It is a major constraint to cereal production in sub-Saharan Africa."
+    },
+    {
+      "id": 46,
+      "topic": "Weeds",
+      "difficulty": "medium",
+      "question": "Herbicides are chemicals used for:",
+      "options": {
+        "A": "attracting beneficial insects",
+        "B": "controlling insect pests",
+        "C": "killing or suppressing weeds",
+        "D": "preventing fungal diseases"
+      },
+      "correct_answer": "C",
+      "explanation": "Herbicides are chemical weed killers. They can be selective (killing specific weeds without harming crops) or non-selective (killing all vegetation). Examples: atrazine, glyphosate, 2,4-D."
+    },
+    {
+      "id": 47,
+      "topic": "Weeds",
+      "difficulty": "medium",
+      "question": "The most reliable method of weed control on small farms in Nigeria is:",
+      "options": {
+        "A": "introducing insects that eat weeds",
+        "B": "spraying with chemical herbicides",
+        "C": "weeding with a hoe or by hand",
+        "D": "covering the soil with plastic"
+      },
+      "correct_answer": "C",
+      "explanation": "Manual weeding (hand-hoeing) is the most widely practiced weed control method on smallholder farms in Nigeria due to low cost, accessibility, and no risk of chemical contamination."
+    },
+    {
+      "id": 48,
+      "topic": "Pest and Disease Control",
+      "difficulty": "medium",
+      "question": "Integrated Pest Management (IPM) is:",
+      "options": {
+        "A": "depending only on the natural enemies of pests",
+        "B": "spraying chemicals at regular intervals",
+        "C": "combining several methods to keep pests at a low level",
+        "D": "spraying chemicals to kill every insect found on the farm"
+      },
+      "correct_answer": "C",
+      "explanation": "IPM uses a combination of pest control strategies (biological, cultural, physical, chemical) to reduce pest populations below economically damaging levels while minimizing environmental impact."
+    },
+    {
+      "id": 49,
+      "topic": "Pest and Disease Control",
+      "difficulty": "medium",
+      "question": "Biological control of pests involves:",
+      "options": {
+        "A": "burning the crops that are infected",
+        "B": "using the natural enemies of pests",
+        "C": "spraying the crop with chemicals",
+        "D": "changing the crop grown each season"
+      },
+      "correct_answer": "B",
+      "explanation": "Biological control uses natural enemies — predatory insects, parasitic wasps, bacteria (Bt), fungi, or viruses — to reduce pest populations. It is environmentally friendly and sustainable."
+    },
+    {
+      "id": 50,
+      "topic": "Pest and Disease Control",
+      "difficulty": "medium",
+      "question": "Cassava mosaic disease is caused by a:",
+      "options": {
+        "A": "nematode",
+        "B": "fungus",
+        "C": "virus",
+        "D": "bacterium"
+      },
+      "correct_answer": "C",
+      "explanation": "Cassava Mosaic Disease (CMD) is caused by a geminivirus transmitted by the whitefly (Bemisia tabaci). It causes mottled, distorted leaves and can cause severe yield losses."
+    },
+    {
+      "id": 51,
+      "topic": "Pest and Disease Control",
+      "difficulty": "medium",
+      "question": "Maize stalk borer (Busseola fusca) is a major pest of maize that damages the crop by:",
+      "options": {
+        "A": "boring into the stem",
+        "B": "eating the grains in storage",
+        "C": "feeding on the roots",
+        "D": "sucking sap from the leaves"
+      },
+      "correct_answer": "A",
+      "explanation": "The stalk borer larva bores into the maize stem, causing 'deadheart' (death of the central shoot) in young plants and 'tassel damage' and broken stems in older plants."
+    },
+    {
+      "id": 52,
+      "topic": "Pest and Disease Control",
+      "difficulty": "medium",
+      "question": "The best way to control soil-borne diseases is through:",
+      "options": {
+        "A": "adding nitrogen fertilizer",
+        "B": "more frequent irrigation",
+        "C": "spraying the leaves",
+        "D": "crop rotation"
+      },
+      "correct_answer": "D",
+      "explanation": "Crop rotation with non-host crops effectively controls soil-borne pathogens (fungi, bacteria, nematodes) by breaking their life cycle, as they cannot survive without their specific host plant."
+    },
+    {
+      "id": 53,
+      "topic": "Crop Storage",
+      "difficulty": "medium",
+      "question": "Post-harvest losses in crop storage are caused by:",
+      "options": {
+        "A": "lack of irrigation during growth",
+        "B": "poor soil during growth",
+        "C": "heavy rainfall after planting",
+        "D": "insects, moulds and rodents"
+      },
+      "correct_answer": "D",
+      "explanation": "Post-harvest losses are caused by insects (weevils, borers), moulds/fungi, rodents, excessive moisture, improper temperature, and lack of proper storage facilities — causing 25-40% losses in Nigeria."
+    },
+    {
+      "id": 54,
+      "topic": "Crop Storage",
+      "difficulty": "medium",
+      "question": "Grain weevils (Sitophilus species) are major pests of stored grains. The best method to control them in small-scale storage is:",
+      "options": {
+        "A": "store the grain in open bags",
+        "B": "sprinkle water on the grain",
+        "C": "treat the grain with ash or neem leaves",
+        "D": "harvest the grain before it is mature"
+      },
+      "correct_answer": "C",
+      "explanation": "Traditional methods like mixing dry wood ash or neem powder, or modern grain protectants (insecticides), effectively control grain weevils in storage. Airtight containers also prevent infestation."
+    },
+    {
+      "id": 55,
+      "topic": "Crop Storage",
+      "difficulty": "medium",
+      "question": "Aflatoxin contamination of groundnuts and maize in storage is caused by:",
+      "options": {
+        "A": "an insect that bores into the seeds",
+        "B": "the excessive dryness of the seeds",
+        "C": "a fungus that grows in damp storage",
+        "D": "bacteria in rodent droppings"
+      },
+      "correct_answer": "C",
+      "explanation": "Aflatoxins are toxic compounds produced by the fungi Aspergillus flavus and A. parasiticus, which grow on groundnuts, maize, and other crops stored in warm, humid conditions. They are highly carcinogenic."
+    },
+    {
+      "id": 56,
+      "topic": "Animal Husbandry - Cattle",
+      "difficulty": "medium",
+      "question": "Cattle in Nigeria are reared mainly for:",
+      "options": {
+        "A": "eggs and feathers",
+        "B": "wool and fur",
+        "C": "silk and honey",
+        "D": "meat, milk and hides"
+      },
+      "correct_answer": "D",
+      "explanation": "Cattle are multipurpose animals providing beef, milk (dairy), draught power for farming, and hides and skins for leather. They also serve cultural and ceremonial purposes."
+    },
+    {
+      "id": 57,
+      "topic": "Animal Husbandry - Cattle",
+      "difficulty": "medium",
+      "question": "The White Fulani (Bunaji) is the most common indigenous cattle breed in Nigeria and is known for:",
+      "options": {
+        "A": "its production of fine wool",
+        "B": "its very high milk yield",
+        "C": "its ability to survive tropical conditions",
+        "D": "its very rapid gain in weight when it is young"
+      },
+      "correct_answer": "C",
+      "explanation": "The White Fulani (Bunaji) is the most numerically dominant cattle breed in Nigeria, valued for its adaptability to tropical heat, disease resistance (especially trypanosomiasis), and dual meat-milk purpose."
+    },
+    {
+      "id": 58,
+      "topic": "Animal Husbandry - Cattle",
+      "difficulty": "medium",
+      "question": "Ruminant animals like cattle, goats, and sheep have a special stomach called the rumen that enables them to:",
+      "options": {
+        "A": "absorb minerals directly from the soil",
+        "B": "digest cellulose with the help of microbes",
+        "C": "produce milk throughout the year",
+        "D": "store large amounts of fat for the dry season"
+      },
+      "correct_answer": "B",
+      "explanation": "Ruminants have a four-chambered stomach (rumen, reticulum, omasum, abomasum). Microorganisms in the rumen ferment and break down cellulose in plant material through a process of chewing the cud (rumination)."
+    },
+    {
+      "id": 59,
+      "topic": "Animal Husbandry - Cattle",
+      "difficulty": "medium",
+      "question": "Mastitis is a disease of cattle that affects the:",
+      "options": {
+        "A": "rumen",
+        "B": "lungs",
+        "C": "womb",
+        "D": "udder"
+      },
+      "correct_answer": "D",
+      "explanation": "Mastitis is the inflammation of the udder (mammary gland) in dairy cows, usually caused by bacterial infection (Staphylococcus, Streptococcus). It causes reduced milk production and poor milk quality."
+    },
+    {
+      "id": 60,
+      "topic": "Animal Husbandry - Poultry",
+      "difficulty": "medium",
+      "question": "The two main systems of poultry production are:",
+      "options": {
+        "A": "subsistence and commercial",
+        "B": "traditional and modern",
+        "C": "intensive and extensive",
+        "D": "organic and inorganic"
+      },
+      "correct_answer": "C",
+      "explanation": "Poultry systems include intensive (battery cages for layers, deep litter for broilers and layers) and extensive/semi-intensive (free-range, backyard) systems, each with different management requirements."
+    },
+    {
+      "id": 61,
+      "topic": "Animal Husbandry - Poultry",
+      "difficulty": "medium",
+      "question": "Newcastle disease in poultry is caused by a:",
+      "options": {
+        "A": "virus",
+        "B": "bacterium",
+        "C": "fungus",
+        "D": "protozoan"
+      },
+      "correct_answer": "A",
+      "explanation": "Newcastle Disease (ND) is a highly contagious viral disease of poultry caused by the Newcastle disease virus (NDV/avian paramyxovirus type 1). It causes respiratory, nervous, and digestive signs and high mortality."
+    },
+    {
+      "id": 62,
+      "topic": "Animal Husbandry - Poultry",
+      "difficulty": "medium",
+      "question": "Fowl pox in poultry is characterized by:",
+      "options": {
+        "A": "paralysis of the legs and wings",
+        "B": "greenish and watery droppings",
+        "C": "wart-like growths on the comb and wattles",
+        "D": "loss of weight and breathing problems only"
+      },
+      "correct_answer": "C",
+      "explanation": "Fowl pox (dry/cutaneous form) causes warty scab lesions on featherless skin (comb, wattles). The wet/diphtheritic form causes lesions in the mouth and throat, making breathing difficult."
+    },
+    {
+      "id": 63,
+      "topic": "Animal Husbandry - Poultry",
+      "difficulty": "medium",
+      "question": "The incubation period for domestic chicken eggs is approximately:",
+      "options": {
+        "A": "14 days",
+        "B": "28 days",
+        "C": "7 days",
+        "D": "21 days"
+      },
+      "correct_answer": "D",
+      "explanation": "Domestic chicken eggs hatch after approximately 21 days of incubation at 37-38°C with proper humidity and turning. Duck eggs take 28 days; quail eggs take 17-18 days."
+    },
+    {
+      "id": 64,
+      "topic": "Animal Husbandry - Pigs",
+      "difficulty": "medium",
+      "question": "Pigs are monogastric animals, which means they:",
+      "options": {
+        "A": "have a stomach with four chambers",
+        "B": "have a simple stomach",
+        "C": "do not have a stomach",
+        "D": "chew the cud"
+      },
+      "correct_answer": "B",
+      "explanation": "Pigs are monogastric (single-stomached) animals that cannot digest cellulose. They require a diet high in digestible carbohydrates, proteins, and fat — unlike ruminants."
+    },
+    {
+      "id": 65,
+      "topic": "Animal Husbandry - Pigs",
+      "difficulty": "medium",
+      "question": "African Swine Fever (ASF) is a highly contagious disease of pigs that:",
+      "options": {
+        "A": "spreads from pig to pig only by the bite of mosquitoes",
+        "B": "is controlled mainly by slaughtering infected pigs",
+        "C": "is easily cured with common antibiotics",
+        "D": "attacks piglets but never affects adult pigs"
+      },
+      "correct_answer": "B",
+      "explanation": "African Swine Fever spreads rapidly and kills most infected pigs. It has no cure, so it is controlled by slaughtering infected animals, isolation and strict farm hygiene."
+    },
+    {
+      "id": 66,
+      "topic": "Animal Husbandry - Goats and Sheep",
+      "difficulty": "medium",
+      "question": "The West African Dwarf (WAD) goat is well suited to the humid south because it:",
+      "options": {
+        "A": "has the highest body weight of all goats",
+        "B": "gives more milk than cattle",
+        "C": "produces fine wool",
+        "D": "resists trypanosomiasis"
+      },
+      "correct_answer": "D",
+      "explanation": "The West African Dwarf (WAD) goat is valued for its trypanotolerance, adaptability to the humid tropics, disease resistance, and hardiness on poor-quality feeds."
+    },
+    {
+      "id": 67,
+      "topic": "Animal Husbandry - Goats and Sheep",
+      "difficulty": "medium",
+      "question": "Peste des Petits Ruminants (PPR) is a highly contagious viral disease that primarily affects:",
+      "options": {
+        "A": "cattle and horses",
+        "B": "pigs only",
+        "C": "goats and sheep",
+        "D": "poultry"
+      },
+      "correct_answer": "C",
+      "explanation": "PPR (goat and sheep plague) is a highly contagious viral disease of small ruminants (goats and sheep) causing fever, nasal discharge, pneumonia, diarrhoea, and high mortality. Vaccination is the primary control."
+    },
+    {
+      "id": 68,
+      "topic": "Animal Husbandry - Fish",
+      "difficulty": "medium",
+      "question": "Aquaculture is the:",
+      "options": {
+        "A": "treatment of water for drinking",
+        "B": "rearing of fish and other water animals",
+        "C": "storage of rainwater for use in dry-season farming",
+        "D": "catching of fish in the deep sea"
+      },
+      "correct_answer": "B",
+      "explanation": "Aquaculture is the farming of fish, shellfish, seaweed, and other aquatic organisms under controlled conditions. Catfish and tilapia farming are the most popular in Nigeria."
+    },
+    {
+      "id": 69,
+      "topic": "Animal Husbandry - Fish",
+      "difficulty": "medium",
+      "question": "The most commonly farmed fish species in Nigeria is:",
+      "options": {
+        "A": "tuna and sardine",
+        "B": "catfish and tilapia",
+        "C": "salmon and cod",
+        "D": "carp and trout"
+      },
+      "correct_answer": "B",
+      "explanation": "Catfish (Clarias gariepinus, Heterobranchus species) and tilapia are the most widely farmed fish in Nigeria due to their rapid growth rate, tolerance of poor water quality, and market demand."
+    },
+    {
+      "id": 70,
+      "topic": "Animal Nutrition",
+      "difficulty": "medium",
+      "question": "The energy source in animal feeds is primarily provided by:",
+      "options": {
+        "A": "Proteins",
+        "B": "Vitamins and water only",
+        "C": "Minerals",
+        "D": "Carbohydrates and fats"
+      },
+      "correct_answer": "D",
+      "explanation": "Carbohydrates (grains: maize, sorghum) and fats are the primary energy sources in animal feeds. Proteins are for growth and tissue repair; vitamins and minerals are for metabolic functions."
+    },
+    {
+      "id": 71,
+      "topic": "Animal Nutrition",
+      "difficulty": "medium",
+      "question": "Protein deficiency in farm animals causes:",
+      "options": {
+        "A": "poor growth and low milk or egg yield",
+        "B": "night blindness and dry skin",
+        "C": "softening of the bones without other signs",
+        "D": "excessive gain in weight"
+      },
+      "correct_answer": "A",
+      "explanation": "Protein deficiency causes poor growth and weight gain, reduced milk and egg production, impaired reproduction, poor immune response, and edema (fluid swelling) in severe cases."
+    },
+    {
+      "id": 72,
+      "topic": "Animal Nutrition",
+      "difficulty": "medium",
+      "question": "A concentrate feed in animal nutrition is:",
+      "options": {
+        "A": "low in energy but very rich in fibre",
+        "B": "made up of vitamins and minerals only",
+        "C": "a mixture of fresh grasses and legumes",
+        "D": "rich in energy or protein but low in fibre"
+      },
+      "correct_answer": "D",
+      "explanation": "Concentrates are feeds high in energy (grain: maize, wheat bran) or protein (soybean meal, groundnut cake) with low fibre content, used to supplement roughages (forages/grasses)."
+    },
+    {
+      "id": 73,
+      "topic": "Animal Diseases",
+      "difficulty": "medium",
+      "question": "Rinderpest (cattle plague) was a major viral disease of cattle that has been:",
+      "options": {
+        "A": "spread to poultry",
+        "B": "wiped out worldwide",
+        "C": "found only in Nigeria",
+        "D": "found in poultry as well"
+      },
+      "correct_answer": "B",
+      "explanation": "Rinderpest was declared globally eradicated in 2011 by the FAO and OIE — only the second disease ever eradicated (after human smallpox). Global vaccination campaigns achieved this historic victory."
+    },
+    {
+      "id": 74,
+      "topic": "Animal Diseases",
+      "difficulty": "medium",
+      "question": "Foot and Mouth Disease (FMD) in cattle is characterized by:",
+      "options": {
+        "A": "bloody diarrhoea",
+        "B": "coughing and difficulty in breathing",
+        "C": "blisters on the mouth and feet",
+        "D": "swellings on the back"
+      },
+      "correct_answer": "C",
+      "explanation": "FMD (Foot-and-Mouth Disease) is a highly contagious viral disease causing fever, vesicles (blisters) on the mouth/tongue/feet/teats, excessive salivation, and lameness. It spreads rapidly and causes severe economic losses."
+    },
+    {
+      "id": 75,
+      "topic": "Animal Diseases",
+      "difficulty": "medium",
+      "question": "Trypanosomiasis (sleeping sickness in cattle, nagana) is transmitted by the:",
+      "options": {
+        "A": "mite",
+        "B": "tick",
+        "C": "mosquito",
+        "D": "tsetse fly"
+      },
+      "correct_answer": "D",
+      "explanation": "Trypanosomiasis (nagana in livestock, sleeping sickness in humans) is caused by Trypanosoma species transmitted by the bite of infected tsetse flies (Glossina species). It is a major constraint to livestock production in the tsetse belt."
+    },
+    {
+      "id": 76,
+      "topic": "Animal Diseases",
+      "difficulty": "medium",
+      "question": "Anthrax is a bacterial disease caused by Bacillus anthracis and is characterized by:",
+      "options": {
+        "A": "sudden death with bleeding from body openings",
+        "B": "rashes on the skin of humans only",
+        "C": "a sharp fall in the egg production of birds",
+        "D": "gradual loss of weight over several years"
+      },
+      "correct_answer": "A",
+      "explanation": "Anthrax causes sudden death (peracute form) in cattle and horses with bloating, bloody discharge from body orifices, and failure of blood to clot. Carcasses must NOT be opened due to contamination risk."
+    },
+    {
+      "id": 77,
+      "topic": "Animal Diseases",
+      "difficulty": "medium",
+      "question": "Coccidiosis in poultry is caused by a:",
+      "options": {
+        "A": "protozoan",
+        "B": "fungus",
+        "C": "bacterium",
+        "D": "virus"
+      },
+      "correct_answer": "A",
+      "explanation": "Coccidiosis is caused by Eimeria protozoa that invade intestinal cells of poultry. It causes bloody diarrhea, weight loss, and high mortality in young chicks. Anticoccidials in feed are used for prevention."
+    },
+    {
+      "id": 78,
+      "topic": "Animal Parasites",
+      "difficulty": "medium",
+      "question": "Ticks are ectoparasites (external parasites) of cattle that cause harm by:",
+      "options": {
+        "A": "block the nose and the windpipe",
+        "B": "destroy the lining of the stomach",
+        "C": "suck blood and transmit diseases",
+        "D": "lay their eggs in the udder"
+      },
+      "correct_answer": "C",
+      "explanation": "Ticks suck large amounts of blood (causing anaemia), transmit diseases (East Coast Fever, babesiosis, anaplasmosis), cause skin damage, and induce restlessness (tick worry), all reducing livestock productivity."
+    },
+    {
+      "id": 79,
+      "topic": "Animal Parasites",
+      "difficulty": "medium",
+      "question": "Liver fluke (Fasciola hepatica) in cattle and sheep is an endoparasite (internal parasite) that:",
+      "options": {
+        "A": "damages the liver and bile ducts",
+        "B": "feeds on the skin and hair",
+        "C": "lives in the lungs and windpipe",
+        "D": "attacks the brain and nerves"
+      },
+      "correct_answer": "A",
+      "explanation": "Liver fluke (Fasciola hepatica) is a parasitic flatworm that damages the liver and bile ducts of cattle, sheep, and goats, causing fasciolosis characterized by anaemia, bottle jaw (oedema), and emaciation."
+    },
+    {
+      "id": 80,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "The law of diminishing returns in farming states that:",
+      "options": {
+        "A": "extra output falls as more of one input is added",
+        "B": "profit falls whenever total output rises",
+        "C": "output falls whenever the farm becomes larger",
+        "D": "doubling all inputs always doubles the output"
+      },
+      "correct_answer": "A",
+      "explanation": "The law of diminishing returns: adding successive units of a variable input (e.g., fertilizer) to fixed inputs (land) will initially increase output, but each additional unit eventually produces less additional output."
+    },
+    {
+      "id": 81,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "Farm record keeping is important because it helps the farmer to:",
+      "options": {
+        "A": "know whether the farm makes a profit",
+        "B": "reduce the number of workers needed",
+        "C": "prevent erosion on the farm",
+        "D": "avoid the payment of tax"
+      },
+      "correct_answer": "A",
+      "explanation": "Farm records (input records, output records, financial records) help farmers track costs and revenues, plan future production, obtain loans, pay taxes, and determine whether the farm is profitable."
+    },
+    {
+      "id": 82,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "A farm budget is a:",
+      "options": {
+        "A": "report of a soil test",
+        "B": "plan of expected income and expenses",
+        "C": "record of past farm activities",
+        "D": "list of the tools and machines on the farm"
+      },
+      "correct_answer": "B",
+      "explanation": "A farm budget is a financial plan that estimates income (from crop/livestock sales) and expenditure (seeds, fertilizers, labor, etc.) for a farming period, helping in decision-making."
+    },
+    {
+      "id": 83,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "Agricultural cooperative societies benefit farmers mainly by:",
+      "options": {
+        "A": "helping members to buy and sell together",
+        "B": "providing members with free land",
+        "C": "giving free grants to every farmer",
+        "D": "managing the large farms owned by government"
+      },
+      "correct_answer": "A",
+      "explanation": "Agricultural cooperatives allow small farmers to pool resources for bulk purchasing of inputs at lower prices, access credit facilities, collectively market their produce, and share technical knowledge."
+    },
+    {
+      "id": 84,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "Agricultural extension services are provided to farmers to:",
+      "options": {
+        "A": "manage farms owned by government",
+        "B": "collect taxes from farmers",
+        "C": "control the export of crops",
+        "D": "teach farmers improved methods"
+      },
+      "correct_answer": "D",
+      "explanation": "Agricultural extension services link research institutions to farmers, transferring improved technologies (varieties, practices, management) through demonstrations, farm visits, and training."
+    },
+    {
+      "id": 85,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "The main problems of agricultural marketing in Nigeria include all of the following EXCEPT:",
+      "options": {
+        "A": "exploitation by middlemen",
+        "B": "lack of storage facilities",
+        "C": "poor roads and transport",
+        "D": "too many buyers for the produce"
+      },
+      "correct_answer": "D",
+      "explanation": "Agricultural marketing in Nigeria is hampered by poor roads, inadequate storage, perishability of produce, price exploitation by middlemen, and lack of market information. Too many buyers would actually benefit farmers."
+    },
+    {
+      "id": 86,
+      "topic": "Farm Management",
+      "difficulty": "medium",
+      "question": "Farm management is the process of:",
+      "options": {
+        "A": "keeping the money made from the farm",
+        "B": "growing crops without a written plan",
+        "C": "caring for the animals on the farm only",
+        "D": "taking decisions to run a farm profitably"
+      },
+      "correct_answer": "D",
+      "explanation": "Farm management involves planning, organizing, directing, and controlling all farm resources (land, labour, capital, management) to achieve maximum profit and efficiency."
+    },
+    {
+      "id": 87,
+      "topic": "Farm Management",
+      "difficulty": "medium",
+      "question": "Opportunity cost in farm management refers to:",
+      "options": {
+        "A": "the profit from selling crops",
+        "B": "the total cost of farm inputs",
+        "C": "the best alternative given up",
+        "D": "the wages paid to farm workers"
+      },
+      "correct_answer": "C",
+      "explanation": "Opportunity cost is the forgone benefit of the next best alternative when resources are allocated to one use. For example, land used for maize cannot simultaneously be used for cassava."
+    },
+    {
+      "id": 88,
+      "topic": "Farm Survey and Planning",
+      "difficulty": "medium",
+      "question": "A farm map shows:",
+      "options": {
+        "A": "the income and expenses of the farm",
+        "B": "the layout of fields, buildings and roads",
+        "C": "the names of the workers on the farm",
+        "D": "the prices of the crops on the farm"
+      },
+      "correct_answer": "B",
+      "explanation": "A farm map is a scaled diagram showing the physical layout of the farm: field boundaries, farm buildings, roads, water bodies, drainage, and other features essential for farm planning."
+    },
+    {
+      "id": 89,
+      "topic": "Crop Physiology",
+      "difficulty": "medium",
+      "question": "Photosynthesis is the process by which green plants:",
+      "options": {
+        "A": "lose water vapour through their leaves",
+        "B": "absorb mineral salts from the soil",
+        "C": "make food using light, water and carbon dioxide",
+        "D": "break down food to release energy for their growth"
+      },
+      "correct_answer": "C",
+      "explanation": "Photosynthesis: 6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ (glucose) + 6O₂. It occurs in chloroplasts using chlorophyll to capture light energy."
+    },
+    {
+      "id": 90,
+      "topic": "Crop Physiology",
+      "difficulty": "medium",
+      "question": "Transpiration in plants is the loss of water vapour mainly through the:",
+      "options": {
+        "A": "petals of the flowers",
+        "B": "stomata of the leaves",
+        "C": "bark of the woody stem",
+        "D": "root hairs"
+      },
+      "correct_answer": "B",
+      "explanation": "Transpiration is the evaporation of water from plant surfaces, mainly through stomata on leaves. It drives the upward movement of water and minerals through the xylem (transpiration pull)."
+    },
+    {
+      "id": 91,
+      "topic": "Crop Physiology",
+      "difficulty": "medium",
+      "question": "The function of roots in a plant includes all of the following EXCEPT:",
+      "options": {
+        "A": "storage of food in some plants",
+        "B": "photosynthesis",
+        "C": "absorbing water and minerals",
+        "D": "anchoring the plant in the soil"
+      },
+      "correct_answer": "B",
+      "explanation": "Roots do not carry out photosynthesis (they lack chlorophyll and are underground). Root functions: anchorage, absorption of water/minerals, storage (cassava, carrot), and sometimes vegetative reproduction."
+    },
+    {
+      "id": 92,
+      "topic": "Crop Physiology",
+      "difficulty": "medium",
+      "question": "The main function of flowers in plants is:",
+      "options": {
+        "A": "reproduction",
+        "B": "photosynthesis",
+        "C": "absorption of water",
+        "D": "storage of food"
+      },
+      "correct_answer": "A",
+      "explanation": "Flowers are the reproductive organs of angiosperms (flowering plants). They facilitate sexual reproduction through pollination, fertilization, and seed/fruit production."
+    },
+    {
+      "id": 93,
+      "topic": "Crop Classification",
+      "difficulty": "medium",
+      "question": "Cereal crops are:",
+      "options": {
+        "A": "grasses grown for their edible grains",
+        "B": "plants grown for their edible leaves",
+        "C": "legumes grown for their oily seeds",
+        "D": "plants grown for their underground tubers"
+      },
+      "correct_answer": "A",
+      "explanation": "Cereals are grass-family (Gramineae/Poaceae) crops cultivated for their starchy, edible seeds (grains). Examples in Nigeria: maize, sorghum, millet, rice, wheat."
+    },
+    {
+      "id": 94,
+      "topic": "Crop Classification",
+      "difficulty": "medium",
+      "question": "Leguminous crops are important in agriculture primarily because:",
+      "options": {
+        "A": "grow faster than other crops",
+        "B": "add nitrogen to the soil",
+        "C": "provide mainly starchy food",
+        "D": "are never attacked by pests"
+      },
+      "correct_answer": "B",
+      "explanation": "Legumes (cowpea, soybean, groundnut) host Rhizobium bacteria in root nodules that fix atmospheric nitrogen into plant-available forms, enriching soil nitrogen and reducing need for nitrogen fertilizers."
+    },
+    {
+      "id": 95,
+      "topic": "Crop Classification",
+      "difficulty": "medium",
+      "question": "Tuber crops store food (starch) in their:",
+      "options": {
+        "A": "swollen roots or underground stems",
+        "B": "flowers and flower buds",
+        "C": "dry fruits that contain many seeds",
+        "D": "broad green leaves"
+      },
+      "correct_answer": "A",
+      "explanation": "Tuber crops store starch in swollen underground structures: true tubers (yam, potato — swollen stems), root tubers (cassava, sweet potato — swollen roots), and corms (cocoyam)."
+    },
+    {
+      "id": 96,
+      "topic": "Specific Crops - Cassava",
+      "difficulty": "medium",
+      "question": "Cassava (Manihot esculenta) is an important food crop in Nigeria because:",
+      "options": {
+        "A": "it is the only crop grown in the rainforest",
+        "B": "it is a major source of protein",
+        "C": "it tolerates drought and grows on poor soils",
+        "D": "it is ready for harvest within a month"
+      },
+      "correct_answer": "C",
+      "explanation": "Cassava is drought-tolerant, grows on poor, acidic soils, produces year-round, and is a major source of carbohydrates for millions of Nigerians. Nigeria is the world's largest cassava producer."
+    },
+    {
+      "id": 97,
+      "topic": "Specific Crops - Cassava",
+      "difficulty": "medium",
+      "question": "Cassava is propagated (planted) using:",
+      "options": {
+        "A": "suckers",
+        "B": "tubers",
+        "C": "stem cuttings",
+        "D": "pieces of root"
+      },
+      "correct_answer": "C",
+      "explanation": "Cassava is vegetatively propagated using stem cuttings (stakes) 25-30 cm long. It is rarely grown from true seeds (mainly in breeding programs)."
+    },
+    {
+      "id": 98,
+      "topic": "Specific Crops - Maize",
+      "difficulty": "medium",
+      "question": "Maize (Zea mays) is a crop that is pollinated by:",
+      "options": {
+        "A": "snails",
+        "B": "bats",
+        "C": "water",
+        "D": "wind"
+      },
+      "correct_answer": "D",
+      "explanation": "Maize is wind-pollinated (anemophilous). The tassel (male flower at the top) releases pollen that is carried by wind to the silk (female flowers) of other plants."
+    },
+    {
+      "id": 99,
+      "topic": "Specific Crops - Groundnut",
+      "difficulty": "medium",
+      "question": "Groundnut (Arachis hypogaea) is unique among food crops because its:",
+      "options": {
+        "A": "pods develop underground",
+        "B": "seeds develop on the leaves",
+        "C": "roots store most of the food",
+        "D": "flowers open underground"
+      },
+      "correct_answer": "A",
+      "explanation": "Groundnut (peanut) flowers above ground, but after fertilization the flower stalk (peg/gynophore) curves downward, penetrating the soil where the pod develops underground — a process called geocarpy."
+    },
+    {
+      "id": 100,
+      "topic": "Specific Crops - Yam",
+      "difficulty": "medium",
+      "question": "The most widely cultivated yam species in Nigeria is:",
+      "options": {
+        "A": "yellow yam",
+        "B": "lesser yam",
+        "C": "water yam",
+        "D": "white yam"
+      },
+      "correct_answer": "D",
+      "explanation": "Dioscorea rotundata (white Guinea yam) is the most widely cultivated and economically important yam species in Nigeria, accounting for the majority of production."
+    },
+    {
+      "id": 101,
+      "topic": "Specific Crops - Rice",
+      "difficulty": "medium",
+      "question": "Rice (Oryza sativa) cultivation in Nigeria is concentrated mainly in:",
+      "options": {
+        "A": "dry sandy land",
+        "B": "swamps and irrigated land",
+        "C": "high mountain slopes",
+        "D": "coastal forests only"
+      },
+      "correct_answer": "B",
+      "explanation": "Rice is grown in three main ecosystems in Nigeria: upland (rainforest belt), lowland/inland valley swamps (central Nigeria), and irrigated fields (Benue, Niger, Kano, Kebbi rivers). Nigeria is Africa's largest rice consumer."
+    },
+    {
+      "id": 102,
+      "topic": "Specific Crops - Oil Palm",
+      "difficulty": "medium",
+      "question": "Oil palm (Elaeis guineensis) produces two types of oil:",
+      "options": {
+        "A": "crude oil and refined oil",
+        "B": "palm oil and palm kernel oil",
+        "C": "groundnut oil and palm kernel oil",
+        "D": "coconut oil and palm oil"
+      },
+      "correct_answer": "B",
+      "explanation": "Oil palm produces: (1) palm oil — red oil extracted from the mesocarp (fleshy part of the fruit), and (2) palm kernel oil — extracted from the kernel (seed inside the hard nut)."
+    },
+    {
+      "id": 103,
+      "topic": "Specific Crops - Cocoa",
+      "difficulty": "medium",
+      "question": "The main cocoa-growing area of Nigeria is the:",
+      "options": {
+        "A": "Niger Delta swamps",
+        "B": "Far North",
+        "C": "Jos Plateau",
+        "D": "South-West"
+      },
+      "correct_answer": "D",
+      "explanation": "Cocoa production in Nigeria is concentrated in the southwestern states (Ondo, Ogun, Ekiti, Osun, Oyo) and Cross River State, where the humid forest climate is suitable."
+    },
+    {
+      "id": 104,
+      "topic": "Specific Crops - Cocoa",
+      "difficulty": "medium",
+      "question": "The post-harvest processing of cocoa involves:",
+      "options": {
+        "A": "milling and packaging the pods",
+        "B": "roasting and grinding the pods",
+        "C": "soaking the beans in salt water",
+        "D": "fermenting and drying the beans"
+      },
+      "correct_answer": "D",
+      "explanation": "Cocoa processing: pods are broken to extract wet beans → fermented (5-7 days to develop flavor) → dried (sun or artificial drying to 7-8% moisture) → bagged for export or further processing."
+    },
+    {
+      "id": 105,
+      "topic": "Specific Crops - Cotton",
+      "difficulty": "medium",
+      "question": "Cotton (Gossypium species) is grown in Nigeria mainly for:",
+      "options": {
+        "A": "food for humans",
+        "B": "fuel for vehicles",
+        "C": "fibre for textiles",
+        "D": "feed for poultry only"
+      },
+      "correct_answer": "C",
+      "explanation": "Cotton is a cash crop cultivated mainly in northern and middle belt states for cotton lint (textile fiber) and cottonseed (oil for cooking; cake as animal feed)."
+    },
+    {
+      "id": 106,
+      "topic": "Pasture and Fodder Crops",
+      "difficulty": "medium",
+      "question": "Legume pasture crops are preferred in mixed farming systems because they:",
+      "options": {
+        "A": "grow faster than all the common grasses",
+        "B": "are rich in protein and add nitrogen to the soil",
+        "C": "need more water than grasses do",
+        "D": "are avoided by goats, sheep and most other animals"
+      },
+      "correct_answer": "B",
+      "explanation": "Legume pastures (Stylosanthes, Centrosema, cowpea) fix atmospheric nitrogen through root nodules, improving soil fertility, and provide high-protein feed for livestock compared to pure grass pastures."
+    },
+    {
+      "id": 107,
+      "topic": "Pasture and Fodder Crops",
+      "difficulty": "medium",
+      "question": "Napier grass (Pennisetum purpureum, elephant grass) is important in livestock farming because it:",
+      "options": {
+        "A": "fixes nitrogen in the soil",
+        "B": "is poisonous to insects that attack crops",
+        "C": "produces edible fruits for goats",
+        "D": "gives a large quantity of fodder"
+      },
+      "correct_answer": "D",
+      "explanation": "Napier grass (elephant grass) is a tall, fast-growing perennial grass widely used as cut-and-carry fodder for dairy cattle, goats, and rabbits. It produces high biomass and can be harvested multiple times per year."
+    },
+    {
+      "id": 108,
+      "topic": "Agricultural Credit and Finance",
+      "difficulty": "medium",
+      "question": "The Agricultural Credit Guarantee Scheme Fund (ACGSF) in Nigeria was established to:",
+      "options": {
+        "A": "sell fertilizers directly to farmers",
+        "B": "collect taxes from commercial farmers",
+        "C": "guarantee bank loans given to farmers",
+        "D": "manage farms owned by the government"
+      },
+      "correct_answer": "C",
+      "explanation": "The ACGSF (established 1977) guarantees loans to farmers from commercial and merchant banks, encouraging banks to lend to the agricultural sector by reducing default risk."
+    },
+    {
+      "id": 109,
+      "topic": "Agricultural Policies",
+      "difficulty": "medium",
+      "question": "Operation Feed the Nation (OFN) was an agricultural program launched in Nigeria in:",
+      "options": {
+        "A": "1960",
+        "B": "1999",
+        "C": "1976",
+        "D": "1985"
+      },
+      "correct_answer": "C",
+      "explanation": "Operation Feed the Nation (OFN) was launched in 1976 under General Obasanjo's government to boost food production and achieve self-sufficiency. It encouraged urban dwellers to engage in farming."
+    },
+    {
+      "id": 110,
+      "topic": "Agricultural Policies",
+      "difficulty": "medium",
+      "question": "The Green Revolution program introduced during the 2nd Republic under President Shagari was aimed at:",
+      "options": {
+        "A": "supplying clean water to rural areas",
+        "B": "increasing the production of crude oil",
+        "C": "making the country self-sufficient in food",
+        "D": "planting trees to protect the environment"
+      },
+      "correct_answer": "C",
+      "explanation": "The Green Revolution (1980-1983) aimed to transform Nigerian agriculture through introduction of high-yielding seed varieties, chemical inputs, mechanization, and expanded irrigation under the River Basin Development Authorities."
+    },
+    {
+      "id": 111,
+      "topic": "Water Management",
+      "difficulty": "medium",
+      "question": "Waterlogging in agricultural soils is harmful because it:",
+      "options": {
+        "A": "deprives the roots of oxygen",
+        "B": "makes the soil too salty for weeds",
+        "C": "raises the temperature of the soil",
+        "D": "adds too many nutrients to the soil"
+      },
+      "correct_answer": "A",
+      "explanation": "Waterlogging saturates soil pores with water, excluding oxygen. This creates anaerobic conditions where roots cannot respire properly, leading to root rot, nutrient deficiency, and plant death."
+    },
+    {
+      "id": 112,
+      "topic": "Water Management",
+      "difficulty": "medium",
+      "question": "Drainage of agricultural land is important to:",
+      "options": {
+        "A": "increase the acidity of the soil",
+        "B": "remove excess water and let in air",
+        "C": "add mineral salts to the soil",
+        "D": "reduce evaporation from the soil"
+      },
+      "correct_answer": "B",
+      "explanation": "Drainage removes excess water from waterlogged soils, restoring soil aeration, improving root development, allowing earlier cultivation, and preventing root diseases."
+    },
+    {
+      "id": 113,
+      "topic": "Crop Harvesting",
+      "difficulty": "medium",
+      "question": "The best time to harvest maize for grain is when:",
+      "options": {
+        "A": "the husks are dry and the grains are hard",
+        "B": "the first leaves begin to turn yellow",
+        "C": "the husks are still fresh and green",
+        "D": "the silk first appears on the cob"
+      },
+      "correct_answer": "A",
+      "explanation": "Maize for grain should be harvested when fully mature and dry (grain moisture 13-15%). Harvesting too early gives soft, immature grain; too late risks pest damage and aflatoxin contamination."
+    },
+    {
+      "id": 114,
+      "topic": "Crop Harvesting",
+      "difficulty": "medium",
+      "question": "Yam is ready for harvest when the:",
+      "options": {
+        "A": "rains begin again after the dry season",
+        "B": "leaves and vines turn yellow and dry up",
+        "C": "vines produce their first flowers",
+        "D": "leaves are broad and have a dark green colour"
+      },
+      "correct_answer": "B",
+      "explanation": "Yam is ready for harvest when the leaves turn yellow and the vines die back, indicating maturity. This typically occurs 7-10 months after planting, depending on the variety."
+    },
+    {
+      "id": 115,
+      "topic": "Animal Reproduction",
+      "difficulty": "medium",
+      "question": "Artificial Insemination (AI) in livestock farming involves:",
+      "options": {
+        "A": "placing collected semen in the female's tract",
+        "B": "injecting hormones to increase milk yield",
+        "C": "removing embryos by a surgical operation",
+        "D": "allowing the male to mate with many females"
+      },
+      "correct_answer": "A",
+      "explanation": "AI involves collecting, storing, and depositing semen into the female's uterus, allowing one superior bull to sire thousands of offspring, improving genetic quality without transporting bulls."
+    },
+    {
+      "id": 116,
+      "topic": "Animal Reproduction",
+      "difficulty": "medium",
+      "question": "The gestation period of cattle is approximately:",
+      "options": {
+        "A": "9 months",
+        "B": "5 months",
+        "C": "3 months",
+        "D": "12 months"
+      },
+      "correct_answer": "A",
+      "explanation": "Cattle have a gestation period of approximately 9 months (280-285 days). Compare: goat/sheep = 5 months, pig = 3 months 3 weeks 3 days (3-3-3 rule), rabbit = 31 days."
+    },
+    {
+      "id": 117,
+      "topic": "Animal Reproduction",
+      "difficulty": "medium",
+      "question": "Oestrus (heat) in female animals refers to the period when:",
+      "options": {
+        "A": "female is ready to mate",
+        "B": "female gives birth",
+        "C": "animal is pregnant",
+        "D": "animal gives the most milk"
+      },
+      "correct_answer": "A",
+      "explanation": "Oestrus (heat) is the period of sexual receptivity in female animals when ovulation occurs and conception is possible. Signs include restlessness, mounting other animals, and vulval discharge."
+    },
+    {
+      "id": 118,
+      "topic": "Animal Production Systems",
+      "difficulty": "medium",
+      "question": "Rotational grazing involves:",
+      "options": {
+        "A": "feeding animals with hay in the dry season",
+        "B": "keeping animals in one paddock all year",
+        "C": "moving animals from one paddock to another",
+        "D": "cutting grass and carrying it to the animals"
+      },
+      "correct_answer": "C",
+      "explanation": "Rotational grazing divides pasture into paddocks, rotating animals through them systematically to allow each paddock to regrow before being grazed again, preventing overgrazing and maintaining pasture productivity."
+    },
+    {
+      "id": 119,
+      "topic": "Animal Production Systems",
+      "difficulty": "medium",
+      "question": "Overgrazing leads to all of the following EXCEPT:",
+      "options": {
+        "A": "improved soil fertility",
+        "B": "soil erosion",
+        "C": "desertification",
+        "D": "reduced pasture productivity"
+      },
+      "correct_answer": "A",
+      "explanation": "Overgrazing removes excessive vegetation, exposing soil to erosion, depleting pasture plants, compacting soil, reducing water infiltration, and eventually causing desertification. It does not improve soil fertility."
+    },
+    {
+      "id": 120,
+      "topic": "Crop Diseases",
+      "difficulty": "medium",
+      "question": "Early blight of tomato is caused by the fungus:",
+      "options": {
+        "A": "Botrytis cinerea",
+        "B": "Alternaria solani",
+        "C": "Phytophthora infestans",
+        "D": "Fusarium oxysporum"
+      },
+      "correct_answer": "B",
+      "explanation": "Early blight of tomato is caused by Alternaria solani, producing characteristic target-like (concentric ring) brown spots on lower leaves, causing defoliation and yield loss."
+    },
+    {
+      "id": 121,
+      "topic": "Crop Diseases",
+      "difficulty": "medium",
+      "question": "Black pod disease of cocoa is caused by the pathogen:",
+      "options": {
+        "A": "Sclerotinia sclerotiorum",
+        "B": "Xanthomonas campestris",
+        "C": "Fusarium oxysporum",
+        "D": "Phytophthora megakarya"
+      },
+      "correct_answer": "D",
+      "explanation": "Black pod disease (caused by Phytophthora species, mainly P. megakarya in West Africa) is the most devastating cocoa disease, causing pods to turn black and rot, causing 30-90% yield losses."
+    },
+    {
+      "id": 122,
+      "topic": "Crop Diseases",
+      "difficulty": "medium",
+      "question": "Damping off in seedlings is caused by:",
+      "options": {
+        "A": "lack of nutrients",
+        "B": "too much sunlight",
+        "C": "fungi in the soil",
+        "D": "viruses carried by insects"
+      },
+      "correct_answer": "C",
+      "explanation": "Damping off is a fungal nursery disease (caused by Pythium, Rhizoctonia, Fusarium) where seedling stems rot at soil level, causing collapse. It is favored by wet, poorly drained soils."
+    },
+    {
+      "id": 123,
+      "topic": "Biotechnology in Agriculture",
+      "difficulty": "medium",
+      "question": "Genetically Modified Organisms (GMOs) in agriculture are crops that have been:",
+      "options": {
+        "A": "grown without the use of pesticides",
+        "B": "crossed by natural pollination",
+        "C": "given genes from another organism",
+        "D": "treated with chemical fertilizers"
+      },
+      "correct_answer": "C",
+      "explanation": "GMOs are created using recombinant DNA technology to insert specific genes conferring desired traits (pest resistance, drought tolerance, herbicide resistance, improved nutrition) into crop plants."
+    },
+    {
+      "id": 124,
+      "topic": "Biotechnology in Agriculture",
+      "difficulty": "medium",
+      "question": "Tissue culture in plant propagation is used to:",
+      "options": {
+        "A": "test the nutrients in a soil sample",
+        "B": "multiply disease-free plants rapidly",
+        "C": "grow bacteria for making manure",
+        "D": "store seeds for a very long time"
+      },
+      "correct_answer": "B",
+      "explanation": "Plant tissue culture (micropropagation) rapidly produces thousands of disease-free, genetically uniform plantlets from small pieces of tissue in sterile laboratory conditions — used for banana, oil palm, cassava."
+    },
+    {
+      "id": 125,
+      "topic": "Agricultural Mechanization",
+      "difficulty": "medium",
+      "question": "Agricultural mechanization in Nigeria is limited mainly by:",
+      "options": {
+        "A": "too much rainfall in most of the country",
+        "B": "the high cost of machines and small farm sizes",
+        "C": "the large number of trained machine operators",
+        "D": "laws that forbid the use of farm machines"
+      },
+      "correct_answer": "B",
+      "explanation": "Agricultural mechanization in Nigeria is constrained by: high cost of tractors and equipment, small fragmented farm holdings, poor maintenance culture, lack of skilled operators, and inadequate fuel supply."
+    },
+    {
+      "id": 126,
+      "topic": "Apiculture (Beekeeping)",
+      "difficulty": "medium",
+      "question": "Apiculture is the practice of:",
+      "options": {
+        "A": "rearing fish",
+        "B": "keeping bees",
+        "C": "rearing snails",
+        "D": "rearing silkworms"
+      },
+      "correct_answer": "B",
+      "explanation": "Apiculture (beekeeping) involves the management of bee colonies to produce honey, beeswax, propolis, and royal jelly, and to provide pollination services for crops."
+    },
+    {
+      "id": 127,
+      "topic": "Snail Farming (Heliculture)",
+      "difficulty": "medium",
+      "question": "Snail farming (heliculture) in Nigeria is becoming popular because snails:",
+      "options": {
+        "A": "provide cheap protein and are easy to rear",
+        "B": "need a very large area of land",
+        "C": "are the main export of the country",
+        "D": "grow faster than broiler chickens and turkeys"
+      },
+      "correct_answer": "A",
+      "explanation": "Heliculture is gaining popularity as snails (Archachatina marginata, Achatina achatina) are a cheap protein source, easy to raise in small spaces, require minimal capital, and have a ready market."
+    },
+    {
+      "id": 128,
+      "topic": "Rabbit Farming",
+      "difficulty": "medium",
+      "question": "Rabbits are suitable for small-scale farming because they:",
+      "options": {
+        "A": "have a stomach with four separate chambers",
+        "B": "breed rapidly and need little space",
+        "C": "are active at night and need no care",
+        "D": "produce large quantities of milk"
+      },
+      "correct_answer": "B",
+      "explanation": "Rabbits are ideal for small-scale farming: they reproduce rapidly (litter of 5-12 kits every 30-35 days), require minimal space and feed, produce high-quality lean meat, and have low startup costs."
+    },
+    {
+      "id": 129,
+      "topic": "Agricultural Land Tenure",
+      "difficulty": "medium",
+      "question": "The Land Use Act of 1978 in Nigeria vested ownership of all land in Nigeria in:",
+      "options": {
+        "A": "local government chairmen",
+        "B": "the Governor of each state",
+        "C": "traditional rulers",
+        "D": "individual farmers"
+      },
+      "correct_answer": "B",
+      "explanation": "The Land Use Act of 1978 vests all land in the territory of each state in the Governor of that state, who holds it in trust for the people."
+    },
+    {
+      "id": 130,
+      "topic": "Agricultural Land Tenure",
+      "difficulty": "medium",
+      "question": "Land fragmentation (small, scattered farm plots) in Nigeria is a problem because it:",
+      "options": {
+        "A": "makes the use of machines difficult",
+        "B": "makes farming too easy",
+        "C": "prevents farmers from growing food",
+        "D": "encourages intensive farming"
+      },
+      "correct_answer": "A",
+      "explanation": "Land fragmentation creates small, scattered plots that prevent mechanization, waste time in moving between plots, reduce economies of scale, and discourage farm investment and improvement."
+    },
+    {
+      "id": 131,
+      "topic": "Food Processing",
+      "difficulty": "medium",
+      "question": "Fermentation is used in food processing to:",
+      "options": {
+        "A": "kill every microorganism in food",
+        "B": "add vitamins to food",
+        "C": "change sugars into alcohol or acids",
+        "D": "remove all the water from food"
+      },
+      "correct_answer": "C",
+      "explanation": "Fermentation uses microorganisms (bacteria, yeasts, moulds) to transform food biochemically, improving flavor, texture, nutritional value, and shelf life. Used for ogi, ugba, dawadawa, ogi, and palm wine in Nigeria."
+    },
+    {
+      "id": 132,
+      "topic": "Food Processing",
+      "difficulty": "medium",
+      "question": "Sun drying of fish and agricultural produce is a simple preservation method that works by:",
+      "options": {
+        "A": "cooling the food to a low temperature",
+        "B": "removing oxygen from around the food",
+        "C": "removing the moisture that microbes need",
+        "D": "adding chemicals that prevent decay"
+      },
+      "correct_answer": "C",
+      "explanation": "Sun drying removes moisture from food (reduces water activity), creating conditions unfavourable for bacterial and fungal growth, thereby extending shelf life. It is widely used for fish, meat, vegetables, and grains in Nigeria."
+    },
+    {
+      "id": 133,
+      "topic": "Agro-forestry",
+      "difficulty": "medium",
+      "question": "Agroforestry is a land-use system that:",
+      "options": {
+        "A": "clears the forest to grow crops",
+        "B": "combines trees with crops or livestock",
+        "C": "replaces crops with forest trees",
+        "D": "produces timber as its only product"
+      },
+      "correct_answer": "B",
+      "explanation": "Agroforestry intentionally integrates trees with crops and/or livestock to provide multiple benefits: shade, windbreaks, nitrogen fixation, timber, fruits, fodder, and improved soil fertility."
+    },
+    {
+      "id": 134,
+      "topic": "Seed Technology",
+      "difficulty": "medium",
+      "question": "Seed viability refers to the seed's:",
+      "options": {
+        "A": "ability to germinate",
+        "B": "colour and size when dry",
+        "C": "size and shape",
+        "D": "colour and texture"
+      },
+      "correct_answer": "A",
+      "explanation": "Seed viability is the capacity of a seed to germinate and produce a normal healthy seedling under favorable conditions. Viability decreases with age, improper storage, and pest or disease damage."
+    },
+    {
+      "id": 135,
+      "topic": "Seed Technology",
+      "difficulty": "medium",
+      "question": "Seed dormancy refers to a state where seeds:",
+      "options": {
+        "A": "have been destroyed by storage pests",
+        "B": "absorb water quickly and begin to grow within a day",
+        "C": "do not germinate even when conditions are right",
+        "D": "germinate before they leave the fruit"
+      },
+      "correct_answer": "C",
+      "explanation": "Seed dormancy is a condition where viable seeds remain dormant and fail to germinate even when environmental conditions (water, temperature, oxygen) are favorable. It prevents premature germination."
+    },
+    {
+      "id": 136,
+      "topic": "Crop Production Seasons",
+      "difficulty": "medium",
+      "question": "In southern Nigeria, there are typically:",
+      "options": {
+        "A": "three planting seasons",
+        "B": "one planting season",
+        "C": "two planting seasons",
+        "D": "four planting seasons"
+      },
+      "correct_answer": "C",
+      "explanation": "Southern Nigeria has two distinct rainfall peaks, allowing two cropping seasons: the early (first) rains season (March-July) and the late (second) rains season (September-November)."
+    },
+    {
+      "id": 137,
+      "topic": "Crop Production Seasons",
+      "difficulty": "medium",
+      "question": "In northern Nigeria, crop production without irrigation is mainly limited to:",
+      "options": {
+        "A": "one rainy season",
+        "B": "three rainy seasons",
+        "C": "two rainy seasons",
+        "D": "the cold harmattan period only"
+      },
+      "correct_answer": "A",
+      "explanation": "Northern Nigeria has one rainy season (May-September) allowing one main cropping season. In the dry season, fadama farming (irrigated cultivation along floodplains and water sources) is practiced."
+    },
+    {
+      "id": 138,
+      "topic": "Plant Propagation",
+      "difficulty": "medium",
+      "question": "Vegetative propagation is preferred over seed propagation for some crops because it:",
+      "options": {
+        "A": "gives offspring with many differences",
+        "B": "produces larger seeds for planting",
+        "C": "needs no land for the young plants",
+        "D": "produces plants identical to the parent"
+      },
+      "correct_answer": "D",
+      "explanation": "Vegetative propagation (cuttings, grafting, budding, suckers) produces genetically identical plants (clones) that maintain the parent's desired traits and often bear fruit earlier than seed-grown plants."
+    },
+    {
+      "id": 139,
+      "topic": "Plant Propagation",
+      "difficulty": "medium",
+      "question": "Grafting in fruit tree propagation involves:",
+      "options": {
+        "A": "dividing a clump of roots",
+        "B": "raising a new tree from a seed",
+        "C": "bending a branch into the soil to root",
+        "D": "joining a shoot to a rooted plant"
+      },
+      "correct_answer": "D",
+      "explanation": "Grafting joins a scion (shoot from desired variety for fruit quality) onto a rootstock (different plant with desirable root traits like vigor, disease resistance). Used for citrus, mango, and cocoa."
+    },
+    {
+      "id": 140,
+      "topic": "Plant Propagation",
+      "difficulty": "medium",
+      "question": "Budding is a form of grafting that uses:",
+      "options": {
+        "A": "a piece of root cut from a tree",
+        "B": "a whole shoot joined to a root",
+        "C": "a stem cutting placed in water",
+        "D": "a single bud placed under the bark"
+      },
+      "correct_answer": "D",
+      "explanation": "Budding (T-budding, chip budding) inserts a single bud from the desired variety under the bark of the rootstock. It is simpler and uses less scion material than full grafting. Used for roses, citrus, and rubber."
+    },
+    {
+      "id": 141,
+      "topic": "Compost Making",
+      "difficulty": "medium",
+      "question": "Compost is produced by:",
+      "options": {
+        "A": "burning of plant wastes",
+        "B": "decay of plant and animal wastes",
+        "C": "mixing of chemical fertilizers",
+        "D": "flooding of wastes with salt water"
+      },
+      "correct_answer": "B",
+      "explanation": "Compost is made by piling organic materials (plant residues, manure, food waste) and allowing them to decompose through microbial activity, producing a humus-rich organic fertilizer."
+    },
+    {
+      "id": 142,
+      "topic": "Compost Making",
+      "difficulty": "medium",
+      "question": "For effective composting, the compost heap should contain:",
+      "options": {
+        "A": "chemical fertilizers only",
+        "B": "dry sand and gravel",
+        "C": "animal bones and plastic",
+        "D": "plant waste, moisture and air"
+      },
+      "correct_answer": "D",
+      "explanation": "Effective composting requires a balance of carbon-rich (dry leaves, straw) and nitrogen-rich (fresh plant material, animal manure) materials, adequate moisture (like a wrung-out sponge), and oxygen for aerobic decomposition."
+    },
+    {
+      "id": 143,
+      "topic": "Specific Crops - Sugar Cane",
+      "difficulty": "medium",
+      "question": "Sugar cane (Saccharum officinarum) is propagated by:",
+      "options": {
+        "A": "seeds",
+        "B": "suckers",
+        "C": "stem cuttings",
+        "D": "leaf cuttings"
+      },
+      "correct_answer": "C",
+      "explanation": "Sugarcane is propagated vegetatively using stem cuttings (setts) — pieces of the mature stalk with 2-3 buds (nodes) that sprout to form new plants."
+    },
+    {
+      "id": 144,
+      "topic": "Animal Products Processing",
+      "difficulty": "medium",
+      "question": "Pasteurization of milk involves:",
+      "options": {
+        "A": "freezing milk to keep it longer",
+        "B": "souring milk to make yoghurt",
+        "C": "heating milk to kill harmful germs",
+        "D": "adding chemicals to preserve milk"
+      },
+      "correct_answer": "C",
+      "explanation": "Pasteurization kills pathogenic bacteria (TB, Brucella, Salmonella) in milk by heating to 72°C for 15 seconds (HTST) or 63°C for 30 minutes (LTLT), extending shelf life and improving safety."
+    },
+    {
+      "id": 145,
+      "topic": "Agricultural Ecology",
+      "difficulty": "medium",
+      "question": "Biological nitrogen fixation in legume crops is carried out by the bacteria:",
+      "options": {
+        "A": "Rhizobium",
+        "B": "Nitrobacter",
+        "C": "Clostridium",
+        "D": "Azospirillum"
+      },
+      "correct_answer": "A",
+      "explanation": "Rhizobium bacteria form symbiotic root nodules in legumes, fixing atmospheric nitrogen (N₂) into ammonia (NH₃) that the plant can use. In return, the plant provides carbohydrates to the bacteria."
+    },
+    {
+      "id": 146,
+      "topic": "Agricultural Ecology",
+      "difficulty": "medium",
+      "question": "Earthworms are beneficial to soil and agriculture because they:",
+      "options": {
+        "A": "release nitrogen gas for plants to absorb",
+        "B": "compete with crops for mineral salts",
+        "C": "loosen the soil and break down organic matter",
+        "D": "feed on insects that attack crops"
+      },
+      "correct_answer": "C",
+      "explanation": "Earthworms improve soil structure by creating channels (improving aeration and drainage), mixing soil layers, breaking down organic matter into humus, and producing nutrient-rich castings."
+    },
+    {
+      "id": 147,
+      "topic": "Plant Nutrition",
+      "difficulty": "medium",
+      "question": "Micronutrients (trace elements) are nutrients required by plants in:",
+      "options": {
+        "A": "very large amounts",
+        "B": "dry soils only",
+        "C": "the same amounts as nitrogen",
+        "D": "very small amounts"
+      },
+      "correct_answer": "D",
+      "explanation": "Micronutrients (Fe, Zn, Mn, Cu, B, Mo, Cl, Ni) are required in tiny amounts (parts per million) but are essential for specific enzyme functions, chlorophyll synthesis, and other metabolic processes."
+    },
+    {
+      "id": 148,
+      "topic": "Plant Nutrition",
+      "difficulty": "medium",
+      "question": "Zinc deficiency in maize causes a symptom known as:",
+      "options": {
+        "A": "purple stem",
+        "B": "black pod",
+        "C": "white bud",
+        "D": "leaf rust"
+      },
+      "correct_answer": "C",
+      "explanation": "Zinc deficiency in maize causes 'white bud' — young leaves emerge pale white/yellow with striped pattern, shortened internodes, and stunted growth. Zinc is critical for auxin synthesis and enzyme activation."
+    },
+    {
+      "id": 149,
+      "topic": "Specific Animals - Horses",
+      "difficulty": "medium",
+      "question": "Horses in Nigeria are used mainly for:",
+      "options": {
+        "A": "ploughing rice fields",
+        "B": "transport and ceremonies",
+        "C": "milk production",
+        "D": "wool production"
+      },
+      "correct_answer": "B",
+      "explanation": "Horses in Nigeria are used for transportation (riding), ceremonial durbar festivals, polo sport, and traditional ceremonies mainly in the northern states. They are not major livestock for meat or dairy."
+    },
+    {
+      "id": 150,
+      "topic": "Crop Physiology",
+      "difficulty": "medium",
+      "question": "Vernalization in plants refers to the process where:",
+      "options": {
+        "A": "high temperature makes a seed germinate",
+        "B": "cold weather helps roots to take in salts",
+        "C": "low temperature makes a plant flower",
+        "D": "chemicals protect a plant from disease"
+      },
+      "correct_answer": "C",
+      "explanation": "Vernalization is the promotion of flowering by prolonged cold temperature exposure. Some temperate cereals (wheat) and biennial plants require cold treatment to switch from vegetative to reproductive growth."
+    },
+    {
+      "id": 151,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The practice of pricking out in the nursery involves:",
+      "options": {
+        "A": "removing dead leaves from the seedlings",
+        "B": "moving young seedlings to give them more space",
+        "C": "adding fertilizer around the seedlings",
+        "D": "using pins to mark the places where seeds will grow"
+      },
+      "correct_answer": "B",
+      "explanation": "Pricking out is the transfer of young seedlings from the germination tray/flat to a larger container or nursery bed to give them more space to grow before final transplanting to the field."
+    },
+    {
+      "id": 152,
+      "topic": "Agricultural Waste Management",
+      "difficulty": "medium",
+      "question": "Biogas production from animal waste (biodigester) is beneficial because it:",
+      "options": {
+        "A": "kills weeds in the farm",
+        "B": "replaces crop rotation",
+        "C": "prevents soil erosion",
+        "D": "gives fuel and manure"
+      },
+      "correct_answer": "D",
+      "explanation": "Biodigesters convert animal manure and organic waste into biogas (methane for cooking/lighting) and bioslurry (nutrient-rich organic fertilizer), providing clean energy and improving farm waste management."
+    },
+    {
+      "id": 153,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The optimum planting depth for maize seeds is approximately:",
+      "options": {
+        "A": "10-15 cm",
+        "B": "3-5 cm",
+        "C": "20 cm",
+        "D": "1 cm"
+      },
+      "correct_answer": "B",
+      "explanation": "Maize seeds should be planted at 3-5 cm depth — shallow enough for the seedling to emerge easily but deep enough to access moisture and be anchored in the soil."
+    },
+    {
+      "id": 154,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "Topping of tobacco plants is done to:",
+      "options": {
+        "A": "make the leaves grow better",
+        "B": "allow the plants to produce flowers",
+        "C": "mark the plants to be kept for seed",
+        "D": "remove the oldest leaves"
+      },
+      "correct_answer": "A",
+      "explanation": "Topping in tobacco removes the terminal flower bud to prevent seed formation, redirecting the plant's energy to the leaves, increasing their size, thickness, and nicotine content."
+    },
+    {
+      "id": 155,
+      "topic": "Animal Housing",
+      "difficulty": "medium",
+      "question": "The main purpose of providing housing for farm animals is to:",
+      "options": {
+        "A": "make them eat more food than usual",
+        "B": "keep them away from people at all times",
+        "C": "reduce the quantity of water they drink",
+        "D": "protect them from bad weather and predators"
+      },
+      "correct_answer": "D",
+      "explanation": "Animal housing protects livestock from rain, sun, cold, and predators; facilitates feeding, watering, treatment, and record-keeping; and prevents disease transmission by controlling the environment."
+    },
+    {
+      "id": 156,
+      "topic": "Animal Housing",
+      "difficulty": "medium",
+      "question": "A deep litter system for poultry uses bedding material (wood shavings, rice husks) that is:",
+      "options": {
+        "A": "soaked with clean water every morning and evening",
+        "B": "left in place until the birds are removed",
+        "C": "replaced every day",
+        "D": "heated by electric lamps"
+      },
+      "correct_answer": "B",
+      "explanation": "In the deep litter system, bedding (8-10 cm of wood shavings, rice husks, or straw) accumulates throughout the production cycle. Managed properly (kept dry, turned regularly), it generates heat and controls pathogens."
+    },
+    {
+      "id": 157,
+      "topic": "Agricultural Statistics",
+      "difficulty": "medium",
+      "question": "Crop yield is typically expressed as:",
+      "options": {
+        "A": "number of workers per farm",
+        "B": "number of leaves per plant",
+        "C": "weight of all farms in a country",
+        "D": "weight per hectare"
+      },
+      "correct_answer": "D",
+      "explanation": "Crop yield is the amount of produce (grain, tubers, fruits) harvested per unit area of land, typically expressed as kilograms per hectare (kg/ha) or tonnes per hectare (t/ha)."
+    },
+    {
+      "id": 158,
+      "topic": "Nigerian Cash Crops",
+      "difficulty": "medium",
+      "question": "Rubber (Hevea brasiliensis) is cultivated in Nigeria mainly in the:",
+      "options": {
+        "A": "coastal swamps only",
+        "B": "Jos Plateau",
+        "C": "Sahel savanna",
+        "D": "southern forest zone"
+      },
+      "correct_answer": "D",
+      "explanation": "Rubber cultivation in Nigeria is concentrated in the rainforest belt, particularly in Edo, Delta, Cross River, and Ondo states, where the humid tropical climate suits Hevea brasiliensis."
+    },
+    {
+      "id": 159,
+      "topic": "Nigerian Cash Crops",
+      "difficulty": "medium",
+      "question": "Latex (raw rubber) is collected from the rubber tree by the process of:",
+      "options": {
+        "A": "felling",
+        "B": "pressing",
+        "C": "tapping",
+        "D": "boiling"
+      },
+      "correct_answer": "C",
+      "explanation": "Rubber tapping involves making a diagonal incision in the tree's bark down to the cambium. Latex (milky sap) flows out and is collected in cups. Tapping is done in the cool early morning."
+    },
+    {
+      "id": 160,
+      "topic": "Soil Conservation",
+      "difficulty": "medium",
+      "question": "Strip cropping as a soil conservation technique involves:",
+      "options": {
+        "A": "growing one crop over the entire field",
+        "B": "building concrete walls across the field",
+        "C": "removing all the plants from a sloping field",
+        "D": "growing different crops in bands across a slope"
+      },
+      "correct_answer": "D",
+      "explanation": "Strip cropping alternates strips of erosion-susceptible crops (maize, cotton) with erosion-resistant strips (grass, legumes) across slopes, reducing runoff velocity and soil loss."
+    },
+    {
+      "id": 161,
+      "topic": "Soil Conservation",
+      "difficulty": "medium",
+      "question": "Cover cropping involves growing:",
+      "options": {
+        "A": "vegetables under sheets of plastic",
+        "B": "crops inside covered greenhouses",
+        "C": "tall trees to give shade to young cash crops",
+        "D": "low spreading plants to protect the soil"
+      },
+      "correct_answer": "D",
+      "explanation": "Cover crops (cowpea, mucuna, sweet potato) are grown to protect bare soil from erosion, add organic matter, fix nitrogen (legumes), suppress weeds, and improve soil structure."
+    },
+    {
+      "id": 162,
+      "topic": "Soil Conservation",
+      "difficulty": "medium",
+      "question": "Windbreaks (shelterbelts) are planted in farms to:",
+      "options": {
+        "A": "attract insects for pollination",
+        "B": "mark the boundaries of the farm",
+        "C": "supply timber for farm buildings",
+        "D": "reduce the speed of the wind"
+      },
+      "correct_answer": "D",
+      "explanation": "Windbreaks are rows of trees or shrubs planted perpendicular to prevailing winds to reduce wind speed, protect crops from wind damage and desiccation, prevent wind erosion, and provide habitat for wildlife."
+    },
+    {
+      "id": 163,
+      "topic": "Livestock Breeds",
+      "difficulty": "medium",
+      "question": "The Holstein-Friesian cattle breed is known for:",
+      "options": {
+        "A": "very small body size",
+        "B": "high milk yield",
+        "C": "resistance to tropical diseases",
+        "D": "strength for pulling ploughs"
+      },
+      "correct_answer": "B",
+      "explanation": "Holstein-Friesian (black and white cows from Holland) are the world's highest milk-producing dairy breed, producing 8,000-12,000 litres per lactation under ideal conditions."
+    },
+    {
+      "id": 164,
+      "topic": "Livestock Breeds",
+      "difficulty": "medium",
+      "question": "The N'Dama cattle breed is important in West Africa because of its:",
+      "options": {
+        "A": "extremely fast growth rate",
+        "B": "very large body size",
+        "C": "resistance to trypanosomiasis",
+        "D": "very high milk production"
+      },
+      "correct_answer": "C",
+      "explanation": "The N'Dama is a West African Bos taurus breed renowned for its trypanotolerance — genetic resistance to trypanosomiasis — making it valuable in tsetse-infested humid zones where exotic breeds cannot survive."
+    },
+    {
+      "id": 165,
+      "topic": "Livestock Breeds",
+      "difficulty": "medium",
+      "question": "The Rhode Island Red is a dual-purpose poultry breed that is:",
+      "options": {
+        "A": "kept for meat only",
+        "B": "kept for both eggs and meat",
+        "C": "kept for eggs only",
+        "D": "native to Nigeria"
+      },
+      "correct_answer": "B",
+      "explanation": "Rhode Island Red is an American dual-purpose breed that produces reasonable quantities of both eggs and meat. It is hardy, adaptable to village conditions, and popular in small-scale farming."
+    },
+    {
+      "id": 166,
+      "topic": "Veterinary Practices",
+      "difficulty": "medium",
+      "question": "Vaccination of farm animals is done to:",
+      "options": {
+        "A": "cure those that are already sick",
+        "B": "make them grow more quickly",
+        "C": "protect them from specific diseases",
+        "D": "remove worms from their stomach"
+      },
+      "correct_answer": "C",
+      "explanation": "Vaccination stimulates the animal's immune system to produce antibodies against specific pathogens, providing protection (immunity) against that disease without causing the illness."
+    },
+    {
+      "id": 167,
+      "topic": "Veterinary Practices",
+      "difficulty": "medium",
+      "question": "Drenching of livestock involves:",
+      "options": {
+        "A": "giving liquid medicine by mouth",
+        "B": "giving animals clean water to drink",
+        "C": "treating wounds with antiseptic",
+        "D": "washing animals with disinfectant"
+      },
+      "correct_answer": "A",
+      "explanation": "Drenching is the oral administration of liquid medicines (anthelmintics for deworming, mineral supplements, vitamins) to livestock using a drenching gun or improvised bottle."
+    },
+    {
+      "id": 168,
+      "topic": "Veterinary Practices",
+      "difficulty": "medium",
+      "question": "Deworming of livestock is done to control:",
+      "options": {
+        "A": "viruses in the lungs",
+        "B": "bacteria in the blood",
+        "C": "ticks and lice on the skin",
+        "D": "worms inside the body"
+      },
+      "correct_answer": "D",
+      "explanation": "Deworming (using anthelmintics like albendazole, ivermectin) controls gastrointestinal and other internal parasites (roundworms, tapeworms, flukes, lungworms) that reduce animal productivity and health."
+    },
+    {
+      "id": 169,
+      "topic": "Horticulture",
+      "difficulty": "medium",
+      "question": "Horticulture is the branch of agriculture that deals with:",
+      "options": {
+        "A": "fruits, vegetables and flowers",
+        "B": "forest trees and timber",
+        "C": "maize, rice and sorghum",
+        "D": "cattle, sheep and goats"
+      },
+      "correct_answer": "A",
+      "explanation": "Horticulture covers the cultivation of fruit crops (pomology), vegetables (olericulture), flowers and ornamentals (floriculture), and landscape plants. It involves intensive, high-value crop production."
+    },
+    {
+      "id": 170,
+      "topic": "Horticulture",
+      "difficulty": "medium",
+      "question": "Pruning of fruit trees is done to:",
+      "options": {
+        "A": "stop the tree from producing fruits",
+        "B": "remove dead or overcrowded branches",
+        "C": "reduce the water taken in by the tree",
+        "D": "kill the insects inside the roots"
+      },
+      "correct_answer": "B",
+      "explanation": "Pruning removes dead, diseased, crossing, or surplus branches to: improve light distribution and air circulation within the canopy, reduce disease incidence, encourage new growth, and improve fruit size and quality."
+    },
+    {
+      "id": 171,
+      "topic": "Specific Crops - Tomato",
+      "difficulty": "medium",
+      "question": "Tomato production in Nigeria is limited mainly by:",
+      "options": {
+        "A": "insufficient sunlight in the growing areas",
+        "B": "the absence of any market for tomatoes",
+        "C": "pests, diseases and spoilage after harvest",
+        "D": "a law that limits the size of tomato farms"
+      },
+      "correct_answer": "C",
+      "explanation": "Tomato production in Nigeria faces challenges including: pests (tomato worm, thrips), diseases (early and late blight, bacterial wilt), massive post-harvest losses (up to 45%), and infrastructure/storage inadequacy."
+    },
+    {
+      "id": 172,
+      "topic": "Specific Crops - Sorghum",
+      "difficulty": "medium",
+      "question": "Sorghum (Sorghum bicolor) is important in northern Nigeria because it:",
+      "options": {
+        "A": "is used only for animal feed",
+        "B": "requires very high rainfall to grow",
+        "C": "fixes nitrogen in the soil",
+        "D": "tolerates drought and heat"
+      },
+      "correct_answer": "D",
+      "explanation": "Sorghum is well adapted to the dry northern conditions — it is drought-tolerant, heat-resistant, and can produce grain even with limited rainfall, making it a staple in Nigeria's semi-arid north."
+    },
+    {
+      "id": 173,
+      "topic": "Specific Crops - Cowpea",
+      "difficulty": "medium",
+      "question": "Cowpea (Vigna unguiculata) is an important food crop in Nigeria because it:",
+      "options": {
+        "A": "provides mainly starch and sugar",
+        "B": "is rich in protein and fixes nitrogen",
+        "C": "is the main source of vegetable oil",
+        "D": "provides fibre for making cloth"
+      },
+      "correct_answer": "B",
+      "explanation": "Cowpea (black-eyed pea) is Nigeria's most important grain legume — it provides high-quality protein (23-25%), fixes atmospheric nitrogen improving soil fertility, grows in poor sandy soils, and tolerates drought."
+    },
+    {
+      "id": 174,
+      "topic": "Water Resources in Agriculture",
+      "difficulty": "medium",
+      "question": "Fadama farming in northern Nigeria refers to:",
+      "options": {
+        "A": "farming on low-lying land near rivers",
+        "B": "burning the bush before planting",
+        "C": "growing rice with large machines",
+        "D": "growing crops on steep hillsides"
+      },
+      "correct_answer": "A",
+      "explanation": "Fadama refers to low-lying, seasonally flooded plains along river valleys in northern Nigeria. Fadama farming uses shallow groundwater or surface water for dry-season vegetable, rice, and crop production."
+    },
+    {
+      "id": 175,
+      "topic": "Integrated Agriculture",
+      "difficulty": "medium",
+      "question": "Rice-fish farming (integrated rice-fish culture) is practiced because:",
+      "options": {
+        "A": "rice makes the water salty for fish",
+        "B": "fish dry out the rice field",
+        "C": "fish and rice need separate ponds",
+        "D": "fish eat weeds and pests of rice"
+      },
+      "correct_answer": "D",
+      "explanation": "In rice-fish integration, fish (tilapia, carp) eat weeds, insects, and pests in the paddy, reducing weed/pest control costs; their excrement fertilizes rice; rice provides shelter and food for fish — a mutually beneficial system."
+    },
+    {
+      "id": 176,
+      "topic": "Animal Husbandry - Turkeys",
+      "difficulty": "medium",
+      "question": "Turkeys are reared primarily for:",
+      "options": {
+        "A": "pest control",
+        "B": "feathers",
+        "C": "meat",
+        "D": "eggs"
+      },
+      "correct_answer": "C",
+      "explanation": "Turkeys are reared primarily for meat. They are the largest domesticated poultry birds, with commercial breeds reaching 15-25 kg at market weight."
+    },
+    {
+      "id": 177,
+      "topic": "Agricultural Extension",
+      "difficulty": "medium",
+      "question": "An Agricultural Development Programme (ADP) in Nigeria is a government initiative to:",
+      "options": {
+        "A": "collect taxes from small-scale farmers",
+        "B": "grow crops for export on large government farms",
+        "C": "provide extension services and inputs to farmers",
+        "D": "manage cattle ranches owned by states"
+      },
+      "correct_answer": "C",
+      "explanation": "Agricultural Development Programmes (ADPs) established in each state in the 1970s-80s aimed to reach small-scale farmers with extension services, improved seeds, fertilizers, credit, and rural infrastructure."
+    },
+    {
+      "id": 178,
+      "topic": "Food Security",
+      "difficulty": "medium",
+      "question": "Food security exists when:",
+      "options": {
+        "A": "a country keeps food for emergencies only",
+        "B": "only wealthy citizens can buy food",
+        "C": "everyone can always get enough safe food",
+        "D": "a country exports all the food it grows"
+      },
+      "correct_answer": "C",
+      "explanation": "The FAO defines food security as existing when all people, at all times, have physical, social, and economic access to sufficient, safe, and nutritious food for an active and healthy life."
+    },
+    {
+      "id": 179,
+      "topic": "Agricultural Science Terminology",
+      "difficulty": "medium",
+      "question": "A seedbed is:",
+      "options": {
+        "A": "a heap of decaying manure",
+        "B": "a tray for hatching eggs",
+        "C": "a store where seeds are kept",
+        "D": "soil prepared for planting seeds"
+      },
+      "correct_answer": "D",
+      "explanation": "A seedbed is soil that has been carefully prepared (ploughed, harrowed, levelled) to create a fine, firm, moist, and well-aerated surface suitable for sowing seeds and early plant establishment."
+    },
+    {
+      "id": 180,
+      "topic": "Agricultural Science Terminology",
+      "difficulty": "medium",
+      "question": "Hardening off of seedlings refers to:",
+      "options": {
+        "A": "cutting the roots of seedlings before planting",
+        "B": "leaving seedlings without water until they wilt",
+        "C": "gradually exposing nursery plants to field conditions",
+        "D": "spraying chemicals on seedlings to make their stems tough"
+      },
+      "correct_answer": "C",
+      "explanation": "Hardening off gradually acclimatizes tender nursery-raised seedlings to outdoor conditions (reduced watering, increased sun exposure, wind) over 1-2 weeks, reducing transplanting shock."
+    },
+    {
+      "id": 181,
+      "topic": "Farm Safety",
+      "difficulty": "medium",
+      "question": "When using chemical pesticides on the farm, it is essential to:",
+      "options": {
+        "A": "mix chemicals with bare hands",
+        "B": "wear gloves and a mask",
+        "C": "spray on windy days",
+        "D": "spray close to streams"
+      },
+      "correct_answer": "B",
+      "explanation": "Pesticide use requires: full PPE (gloves, mask, goggles, overalls, boots), reading the label, correct mixing, avoiding application on windy days, and keeping pesticides away from water sources and food."
+    },
+    {
+      "id": 182,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The recommended spacing for maize planting in Nigeria (75cm × 25cm with 2 plants per stand) gives a plant population of approximately:",
+      "options": {
+        "A": "100,000 plants/ha",
+        "B": "20,000 plants/ha",
+        "C": "10,000 plants/ha",
+        "D": "53,000 plants/ha"
+      },
+      "correct_answer": "D",
+      "explanation": "Plant population = 10,000 m² / (0.75m × 0.25m) × 2 plants = 10,000/0.1875 × 2 = approximately 53,333 plants/ha. This is the standard recommended maize density in Nigeria."
+    },
+    {
+      "id": 183,
+      "topic": "Agricultural Organizations",
+      "difficulty": "medium",
+      "question": "The Food and Agriculture Organization (FAO) is an agency of the United Nations that works to:",
+      "options": {
+        "A": "control the sale of farm machines",
+        "B": "fight hunger and improve food supply",
+        "C": "fix the prices of food in all countries",
+        "D": "grow food for developing countries"
+      },
+      "correct_answer": "B",
+      "explanation": "FAO leads international efforts to defeat hunger, improve nutrition, and ensure food security. It provides data, technical assistance, and policy guidance to member countries."
+    },
+    {
+      "id": 184,
+      "topic": "Animal Feeding",
+      "difficulty": "medium",
+      "question": "Ad libitum feeding in animal production means:",
+      "options": {
+        "A": "feeding animals at fixed hours",
+        "B": "limiting feed to control body weight",
+        "C": "allowing animals to eat at any time",
+        "D": "feeding animals once a day"
+      },
+      "correct_answer": "C",
+      "explanation": "Ad libitum (ad lib) feeding allows animals continuous free access to feed. It maximizes growth rate but requires monitoring to prevent waste and obesity in some species."
+    },
+    {
+      "id": 185,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "A nursery in crop production is a place where:",
+      "options": {
+        "A": "young animals are reared",
+        "B": "harvested crops are stored before sale",
+        "C": "seedlings are raised before transplanting",
+        "D": "chemical fertilizers are made"
+      },
+      "correct_answer": "C",
+      "explanation": "A plant nursery is a facility where seeds are germinated and seedlings raised under controlled conditions (shade, irrigation, fertilization) until they are strong enough to be transplanted to the field."
+    },
+    {
+      "id": 186,
+      "topic": "Animal Husbandry",
+      "difficulty": "medium",
+      "question": "Castration of male farm animals is practiced to:",
+      "options": {
+        "A": "make males calmer and improve the meat",
+        "B": "prevent the spread of disease",
+        "C": "increase the number of offspring they produce",
+        "D": "increase the production of milk"
+      },
+      "correct_answer": "A",
+      "explanation": "Castration (removal or destruction of testes) of male animals reduces aggression and fighting, improves feed conversion and meat quality (less tough, better marbling), and facilitates mixed-sex group management."
+    },
+    {
+      "id": 187,
+      "topic": "Animal Husbandry",
+      "difficulty": "medium",
+      "question": "Dehorning of cattle is practiced to:",
+      "options": {
+        "A": "make the horns grow back stronger",
+        "B": "stop diseases that enter through the horns",
+        "C": "prevent injury to other animals and handlers",
+        "D": "increase the amount of milk produced"
+      },
+      "correct_answer": "C",
+      "explanation": "Dehorning prevents cattle from injuring other animals (causing wounds, abscesses, even death) and handlers, reduces feed trough space needed, and reduces carcass bruising during transport."
+    },
+    {
+      "id": 188,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The main advantage of using certified seeds over farm-saved seeds is that certified seeds:",
+      "options": {
+        "A": "cost less than seeds saved by farmers",
+        "B": "are tested for purity and germination",
+        "C": "do not require any fertilizer",
+        "D": "germinate more slowly than other seeds"
+      },
+      "correct_answer": "B",
+      "explanation": "Certified seeds have been tested and approved for genetic purity, physical purity, germination rate, and freedom from seed-borne diseases. They give predictable, improved performance compared to farm-saved seeds."
+    },
+    {
+      "id": 189,
+      "topic": "Pest Management",
+      "difficulty": "medium",
+      "question": "The economic threshold in pest management is the point at which:",
+      "options": {
+        "A": "control costs as much as the damage prevented",
+        "B": "the farmer can no longer buy pesticides",
+        "C": "every plant in the field has been attacked",
+        "D": "the first pest is seen on any part of the crop"
+      },
+      "correct_answer": "A",
+      "explanation": "The Economic Threshold (ET) is the pest density at which control measures are economically justified — when the cost of the pest damage exceeds the cost of control. This guides rational pesticide use."
+    },
+    {
+      "id": 190,
+      "topic": "Agricultural Science Terminology",
+      "difficulty": "medium",
+      "question": "A hectare (ha) is a unit of area equal to:",
+      "options": {
+        "A": "1,000 square metres",
+        "B": "100,000 square metres",
+        "C": "1,000,000 square metres",
+        "D": "10,000 square metres"
+      },
+      "correct_answer": "D",
+      "explanation": "1 hectare = 10,000 m² (a square 100m × 100m). 1 ha ≈ 2.47 acres. It is the standard unit of land area in agriculture. 1 km² = 100 hectares."
+    },
+    {
+      "id": 191,
+      "topic": "Soil Science",
+      "difficulty": "medium",
+      "question": "The cation exchange capacity (CEC) of a soil refers to its ability to:",
+      "options": {
+        "A": "hold and exchange nutrient ions",
+        "B": "allow water to pass through",
+        "C": "resist being compacted",
+        "D": "break down into much smaller particles"
+      },
+      "correct_answer": "A",
+      "explanation": "CEC is the total capacity of soil to hold exchangeable cations (Ca²⁺, Mg²⁺, K⁺, NH₄⁺, etc.). Soils with high CEC (clays, organic matter) hold more nutrients and are potentially more fertile."
+    },
+    {
+      "id": 192,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "The C:N ratio (carbon to nitrogen ratio) of organic matter affects:",
+      "options": {
+        "A": "the formation of clay",
+        "B": "the temperature of the soil",
+        "C": "the rate of decomposition",
+        "D": "the drainage of the soil"
+      },
+      "correct_answer": "C",
+      "explanation": "C:N ratio determines decomposition rate. Low C:N (<20:1, like legume residues) decomposes quickly, releasing N; high C:N (>30:1, like straw, wood) decomposes slowly and may cause N immobilization."
+    },
+    {
+      "id": 193,
+      "topic": "Crop Production",
+      "difficulty": "medium",
+      "question": "Zero tillage (no-till) farming is practiced to:",
+      "options": {
+        "A": "remove weeds by turning the soil",
+        "B": "conserve moisture and reduce erosion",
+        "C": "increase the need for fertilizers",
+        "D": "make the soil more compact"
+      },
+      "correct_answer": "B",
+      "explanation": "Zero/no-till farming avoids soil disturbance, conserving soil moisture, reducing erosion, maintaining soil organic matter and structure, reducing fuel costs, and preserving beneficial soil organisms."
+    },
+    {
+      "id": 194,
+      "topic": "Agricultural Science",
+      "difficulty": "medium",
+      "question": "The primary function of the cotyledon(s) in a seed is to:",
+      "options": {
+        "A": "produce the first true leaves",
+        "B": "absorb mineral salts from the soil",
+        "C": "supply food to the young seedling",
+        "D": "attach the seed to the fruit"
+      },
+      "correct_answer": "C",
+      "explanation": "Cotyledons (seed leaves) are the food storage organs of seeds. They supply the germinating seedling with energy and nutrients until it develops true leaves and can photosynthesize independently."
+    },
+    {
+      "id": 195,
+      "topic": "Agricultural Science",
+      "difficulty": "medium",
+      "question": "A monocotyledonous plant has seeds with:",
+      "options": {
+        "A": "two seed leaves",
+        "B": "one seed leaf",
+        "C": "three seed leaves",
+        "D": "no seed leaves"
+      },
+      "correct_answer": "B",
+      "explanation": "Monocots (e.g., maize, sorghum, rice, wheat, onion, grass) have one cotyledon (seed leaf). Dicots (e.g., bean, tomato, groundnut, cowpea) have two cotyledons."
+    },
+    {
+      "id": 196,
+      "topic": "Specific Crops - Sweet Potato",
+      "difficulty": "medium",
+      "question": "Sweet potato (Ipomoea batatas) is propagated by:",
+      "options": {
+        "A": "budding",
+        "B": "vine cuttings",
+        "C": "suckers",
+        "D": "dry seeds only"
+      },
+      "correct_answer": "B",
+      "explanation": "Sweet potato is propagated vegetatively using vine cuttings (slips sprouted from the storage root) or stem/vine cuttings. It is rarely grown from true seed except in breeding programs."
+    },
+    {
+      "id": 197,
+      "topic": "Specific Crops - Soybean",
+      "difficulty": "medium",
+      "question": "Soybean (Glycine max) is an important crop in Nigeria because it:",
+      "options": {
+        "A": "is the main substitute for cocoa beans",
+        "B": "is a major source of starch",
+        "C": "grows well in the desert",
+        "D": "is rich in protein and oil"
+      },
+      "correct_answer": "D",
+      "explanation": "Soybean is Nigeria's most important oilseed crop, rich in protein (40%) and oil (20%). It is used for human food (soy milk, tofu), animal feed, vegetable oil, and as raw material for various industries."
+    },
+    {
+      "id": 198,
+      "topic": "Animal Products",
+      "difficulty": "medium",
+      "question": "Hide and skin from cattle and goats are used primarily for:",
+      "options": {
+        "A": "making leather",
+        "B": "feeding fish",
+        "C": "producing energy",
+        "D": "making paper"
+      },
+      "correct_answer": "A",
+      "explanation": "Hide (from cattle) and skin (from goats and sheep) are processed into leather used for manufacturing shoes, belts, handbags, furniture, and other leather products. Nigeria is a major exporter of hides and skins."
+    },
+    {
+      "id": 199,
+      "topic": "Plant Pests",
+      "difficulty": "medium",
+      "question": "Nematodes (roundworms) as plant pests cause damage to crops by:",
+      "options": {
+        "A": "eating the leaves",
+        "B": "sucking sap from the flowers",
+        "C": "blocking the stomata",
+        "D": "attacking the roots"
+      },
+      "correct_answer": "D",
+      "explanation": "Plant-parasitic nematodes (Meloidogyne root-knot nematodes) penetrate roots, causing galls (swellings) that disrupt water/nutrient uptake, leading to stunting, yellowing, and yield losses."
+    },
+    {
+      "id": 200,
+      "topic": "Agricultural Science",
+      "difficulty": "medium",
+      "question": "The major benefit of practicing conservation agriculture is:",
+      "options": {
+        "A": "complete elimination of all pests",
+        "B": "lasting productivity from healthy soil",
+        "C": "very high yields for one season only",
+        "D": "greater use of chemical inputs"
+      },
+      "correct_answer": "B",
+      "explanation": "Conservation agriculture (minimum tillage, permanent soil cover, crop rotation) improves long-term soil health, reduces erosion and degradation, conserves water and organic matter, and lowers production costs."
+    }
+  ]
+}

@@ -1,0 +1,1199 @@
+{
+  "comprehension": [
+    {
+      "id": "comp1",
+      "title": "The Water Kiosk",
+      "text": "For years, the women of Agbede walked two kilometres each morning to fetch water from a stream. The journey was tiring, but it was also the time when news was shared and quarrels were settled. When a company built a water kiosk at the centre of the village, everyone expected the women to rejoice.\n\nAt first they did. Children who used to arrive late at school now came on time, and cases of stomach illness fell sharply. Yet within a few months, some of the older women began to complain. Neighbours who once met every day now saw one another only on market days. Small misunderstandings, which would have been cleared up on the way to the stream, were left to fester.\n\nThe village head did not suggest that the kiosk be closed. Instead, he asked the carpenter to build long benches under the mango tree beside it, and he fixed one evening a week for a general meeting. Before long, people were coming to the kiosk early and leaving late. The village had learnt that progress may take something away even as it gives, and that a wise community replaces what it has lost.",
+      "questions": [
+        {
+          "question": "The women's walk to the stream was useful because it",
+          "options": {
+            "A": "kept them from falling ill",
+            "B": "helped them to sell goods to travellers",
+            "C": "gave them time away from their children",
+            "D": "allowed them to talk and settle disputes"
+          },
+          "correct_answer": "D",
+          "explanation": "The first paragraph says it was the time when news was shared and quarrels were settled."
+        },
+        {
+          "question": "Which of these resulted from the building of the kiosk?",
+          "options": {
+            "A": "The stream dried up",
+            "B": "Food became cheaper",
+            "C": "Pupils got to school early",
+            "D": "Market days were cancelled"
+          },
+          "correct_answer": "C",
+          "explanation": "The second paragraph says that children who used to arrive late now came on time."
+        },
+        {
+          "question": "The word 'fester', as used in the passage, means to",
+          "options": {
+            "A": "be forgotten",
+            "B": "become public",
+            "C": "grow worse",
+            "D": "disappear"
+          },
+          "correct_answer": "C",
+          "explanation": "Misunderstandings that were not cleared up became more serious with time."
+        },
+        {
+          "question": "The village head provided benches in order to",
+          "options": {
+            "A": "reward the carpenter for his work",
+            "B": "bring people together again",
+            "C": "make buyers wait for their turn",
+            "D": "prevent people from wasting water"
+          },
+          "correct_answer": "B",
+          "explanation": "The benches and weekly meeting replaced the contact that people had lost."
+        },
+        {
+          "question": "The main lesson of the passage is that",
+          "options": {
+            "A": "old people always dislike new things",
+            "B": "the losses that come with progress can be made good",
+            "C": "companies should not work in rural areas",
+            "D": "villages are better off without modern facilities"
+          },
+          "correct_answer": "B",
+          "explanation": "The last sentence says that a wise community replaces what it has lost."
+        }
+      ]
+    },
+    {
+      "id": "comp2",
+      "title": "Sleep and the Student",
+      "text": "Many students believe that the surest road to success is to read through the night. They boast of how little they sleep, as though tiredness were a medal. What they seldom mention is how little they remember the next day.\n\nSleep is not wasted time. While the body rests, the brain is busy sorting what was learnt during the day and storing it for later use. A student who studies for two hours and then sleeps well is therefore likely to recall more than one who reads for six hours and goes straight into the examination hall. Lack of sleep also shortens the temper, slows the hand and makes simple questions look difficult.\n\nThis is not an argument for laziness. No amount of sleep will help a student who has read nothing. The point is that study and rest are partners, not rivals. Those who plan their work over several weeks rarely need to sacrifice their nights, while those who leave everything until the last moment usually lose both their sleep and their marks.",
+      "questions": [
+        {
+          "question": "According to the passage, students who read all night often",
+          "options": {
+            "A": "refuse to admit their failure",
+            "B": "come first in their class",
+            "C": "forget what they have read",
+            "D": "fall seriously ill"
+          },
+          "correct_answer": "C",
+          "explanation": "The first paragraph says they remember little the next day."
+        },
+        {
+          "question": "The expression 'as though tiredness were a medal' suggests that such students",
+          "options": {
+            "A": "are proud of being tired",
+            "B": "are paid for reading at night",
+            "C": "have won prizes at school",
+            "D": "dislike sporting activities"
+          },
+          "correct_answer": "A",
+          "explanation": "A medal is something to show off, so they treat tiredness as an achievement."
+        },
+        {
+          "question": "What does the brain do during sleep, according to the writer?",
+          "options": {
+            "A": "It removes unpleasant memories",
+            "B": "It stops working completely",
+            "C": "It prepares questions for the next day",
+            "D": "It arranges and keeps what was learnt"
+          },
+          "correct_answer": "D",
+          "explanation": "The second paragraph says that the brain sorts and stores what was learnt."
+        },
+        {
+          "question": "The writer describes study and rest as 'partners' to show that they",
+          "options": {
+            "A": "support each other",
+            "B": "are equally tiring",
+            "C": "take the same length of time",
+            "D": "cannot be planned"
+          },
+          "correct_answer": "A",
+          "explanation": "Partners work together, while rivals work against each other."
+        },
+        {
+          "question": "Which piece of advice would the writer most likely give?",
+          "options": {
+            "A": "Read only on the night before an examination",
+            "B": "Sleep instead of reading",
+            "C": "Avoid difficult questions",
+            "D": "Spread your reading over many weeks"
+          },
+          "correct_answer": "D",
+          "explanation": "The last paragraph praises those who plan their work over several weeks."
+        }
+      ]
+    },
+    {
+      "id": "comp3",
+      "title": "What the Gutters Say",
+      "text": "Every rainy season, the same scene is repeated in many of our towns. The rain falls for an hour, the streets become rivers, and residents stand at their doorways blaming the government. Few of them look down at what is floating past: sachets, bottles, nylon bags and the remains of last week's shopping.\n\nIt is true that some drains are too narrow and that others were never completed. The authorities cannot escape blame for these. But even the widest gutter is useless when it is treated as a dustbin. Water must go somewhere, and when its path is blocked it simply enters our sitting rooms.\n\nSome streets have refused to wait for help. In one of them, residents clear their drains on the last Saturday of each month, and children collect empty sachets, which are sold to a recycling company. The money buys brooms and shovels. That street has not been flooded for three years. Its people have not become richer or better educated than their neighbours. They have merely decided that the gutter in front of a house belongs to the person who lives there.",
+      "questions": [
+        {
+          "question": "Residents blame the government for the floods without noticing",
+          "options": {
+            "A": "the cost of building new roads",
+            "B": "the amount of rain that falls",
+            "C": "the danger to their children",
+            "D": "their own contribution to the problem"
+          },
+          "correct_answer": "D",
+          "explanation": "They do not look at the waste floating past, which they themselves threw away."
+        },
+        {
+          "question": "In the writer's opinion, responsibility for flooding lies with",
+          "options": {
+            "A": "the authorities alone",
+            "B": "both the authorities and the residents",
+            "C": "people who live in other towns",
+            "D": "the recycling companies"
+          },
+          "correct_answer": "B",
+          "explanation": "The second paragraph blames unfinished drains as well as the habit of using gutters as dustbins."
+        },
+        {
+          "question": "The money made from selling sachets is used to",
+          "options": {
+            "A": "widen the gutters",
+            "B": "buy cleaning tools",
+            "C": "pay the children's school fees",
+            "D": "hire government workers"
+          },
+          "correct_answer": "B",
+          "explanation": "The passage says that the money buys brooms and shovels."
+        },
+        {
+          "question": "The street described in the last paragraph escaped flooding because its people",
+          "options": {
+            "A": "moved to higher ground",
+            "B": "built bigger houses",
+            "C": "kept their drains clear",
+            "D": "were wealthier than others"
+          },
+          "correct_answer": "C",
+          "explanation": "They clear their drains every month."
+        },
+        {
+          "question": "The writer's attitude to the residents of that street is one of",
+          "options": {
+            "A": "suspicion",
+            "B": "pity",
+            "C": "indifference",
+            "D": "admiration"
+          },
+          "correct_answer": "D",
+          "explanation": "The writer presents them as an example for others to follow."
+        }
+      ]
+    },
+    {
+      "id": "comp4",
+      "title": "Grandmother's Radio",
+      "text": "My grandmother owned only one thing that nobody was allowed to touch: a small brown radio with a broken handle. Each evening at seven she placed it on the window ledge, turned the knob with great care and listened to the news as if the reader were speaking to her alone.\n\nWhen my uncle returned from the city with a shining new television, he expected her to throw the radio away. She thanked him warmly, dusted the television every morning and covered it with a white cloth every night. She never switched it on. My uncle was hurt, but he was too polite to say so.\n\nIt was only after her burial that I understood. Inside the battery compartment we found a folded paper, yellow with age. It was a note from my grandfather, written in the year he went away to work on the railway. 'I cannot send my voice,' it said, 'but listen at seven each evening. I shall be listening too, and we shall hear the same words at the same time.' He had died in an accident before I was born. For more than forty years, she had kept the appointment.",
+      "questions": [
+        {
+          "question": "The grandmother listened to the radio at seven every evening because",
+          "options": {
+            "A": "it linked her to her husband",
+            "B": "the television was faulty",
+            "C": "the news reader was her relative",
+            "D": "she wanted to improve her English"
+          },
+          "correct_answer": "A",
+          "explanation": "The note asked her to listen at seven so that they would hear the same words together."
+        },
+        {
+          "question": "How did the grandmother treat the television?",
+          "options": {
+            "A": "She cared for it but did not use it",
+            "B": "She gave it back to her son",
+            "C": "She sold it to a neighbour",
+            "D": "She watched it only at night"
+          },
+          "correct_answer": "A",
+          "explanation": "She dusted and covered it but never switched it on."
+        },
+        {
+          "question": "The uncle was hurt because",
+          "options": {
+            "A": "he was not told about the note",
+            "B": "nobody thanked him for the gift",
+            "C": "his mother touched the radio",
+            "D": "his gift was not being used"
+          },
+          "correct_answer": "D",
+          "explanation": "He expected the television to replace the radio."
+        },
+        {
+          "question": "'She had kept the appointment' means that she had",
+          "options": {
+            "A": "visited the railway station regularly",
+            "B": "hidden the letter from her family",
+            "C": "listened faithfully as her husband asked",
+            "D": "met her husband every evening"
+          },
+          "correct_answer": "C",
+          "explanation": "The appointment was the promise to listen at the same time each evening."
+        },
+        {
+          "question": "Which word best describes the grandmother?",
+          "options": {
+            "A": "Forgetful",
+            "B": "Wasteful",
+            "C": "Ungrateful",
+            "D": "Devoted"
+          },
+          "correct_answer": "D",
+          "explanation": "Her habit lasted for more than forty years out of love for her husband."
+        }
+      ]
+    },
+    {
+      "id": "comp5",
+      "title": "Two Tongues",
+      "text": "Some parents forbid their children to speak their mother tongue at home. They fear that it will spoil the child's English and close the doors of good schools. The intention is kind, but the fear is misplaced.\n\nA child's mind is not a cup that can hold only one drink. Children who grow up with two languages learn early that a thing may have more than one name and that people may see the world in more than one way. The skills they gain in one language, such as telling a story in order or guessing the meaning of a new word, are carried into the other. What truly weakens a child's English is not Igbo, Hausa or Yoruba, but the absence of books and conversation in English.\n\nThere is also a price that school reports do not show. A child who cannot greet a grandparent, follow a proverb or laugh at a village joke has been cut off from part of the family. English may open the doors of the world, but it should not be used to lock the door of the home.",
+      "questions": [
+        {
+          "question": "Some parents stop their children from speaking the mother tongue because they",
+          "options": {
+            "A": "do not understand it themselves",
+            "B": "believe it will harm the child's English",
+            "C": "want to please the grandparents",
+            "D": "think that it has no proverbs"
+          },
+          "correct_answer": "B",
+          "explanation": "The first paragraph says they fear it will spoil the child's English."
+        },
+        {
+          "question": "The writer compares the mind to a cup in order to",
+          "options": {
+            "A": "explain how children learn to drink",
+            "B": "prove that learning is always slow",
+            "C": "reject the idea that it holds only one language",
+            "D": "show that children forget easily"
+          },
+          "correct_answer": "C",
+          "explanation": "The writer says that the mind is NOT a cup that holds only one drink."
+        },
+        {
+          "question": "According to the passage, a child's English is weakened by",
+          "options": {
+            "A": "learning too many proverbs",
+            "B": "speaking a Nigerian language at home",
+            "C": "listening to village jokes",
+            "D": "too little reading and talking in English"
+          },
+          "correct_answer": "D",
+          "explanation": "The second paragraph blames the absence of books and conversation in English."
+        },
+        {
+          "question": "The word 'misplaced', as used in the passage, means",
+          "options": {
+            "A": "unjustified",
+            "B": "lost",
+            "C": "hidden",
+            "D": "dangerous"
+          },
+          "correct_answer": "A",
+          "explanation": "A misplaced fear is one for which there is no good reason."
+        },
+        {
+          "question": "The last sentence of the passage advises parents to",
+          "options": {
+            "A": "let children learn English without losing their own language",
+            "B": "teach children at home instead of in school",
+            "C": "lock their doors when they go out",
+            "D": "send their children to live in the village"
+          },
+          "correct_answer": "A",
+          "explanation": "English should open doors but should not cut children off from home."
+        }
+      ]
+    },
+    {
+      "id": "comp6",
+      "title": "The Honest Mechanic",
+      "text": "Musa's workshop was the smallest on the road, a single shed between two large garages with painted signs and waiting rooms. When he told a customer that the noise in her engine came from a loose bolt and charged her almost nothing, the other mechanics laughed at him. 'You will die poor,' one of them said. 'She would have paid for a new engine and thanked you.'\n\nFor a while it seemed that they were right. The big garages were always full, and Musa sometimes closed for the day without earning enough for supper. But the woman with the loose bolt told her sister. The sister told her colleagues at the bank. One by one they came, not because the shed was attractive but because they were tired of being deceived.\n\nFive years later, Musa employed eleven young men. He still kept the old bolt in a glass jar on his table. New apprentices always asked about it, and he always gave the same answer: 'That is my signboard.'",
+      "questions": [
+        {
+          "question": "The other mechanics laughed at Musa because he",
+          "options": {
+            "A": "charged more than they did",
+            "B": "could not repair the engine",
+            "C": "refused an easy chance to cheat",
+            "D": "had no signboard on his shed"
+          },
+          "correct_answer": "C",
+          "explanation": "They thought he should have sold the customer a new engine."
+        },
+        {
+          "question": "Musa's business grew mainly through",
+          "options": {
+            "A": "a loan from the bank",
+            "B": "the recommendations of satisfied customers",
+            "C": "the closure of the big garages",
+            "D": "advertisements on the radio"
+          },
+          "correct_answer": "B",
+          "explanation": "The first customer told her sister, who told her colleagues."
+        },
+        {
+          "question": "Why did new customers come to Musa?",
+          "options": {
+            "A": "They could not find any other garage",
+            "B": "They wanted someone they could trust",
+            "C": "They were related to his apprentices",
+            "D": "They liked the look of his shed"
+          },
+          "correct_answer": "B",
+          "explanation": "The passage says that they were tired of being deceived."
+        },
+        {
+          "question": "By calling the bolt his signboard, Musa meant that",
+          "options": {
+            "A": "his honesty advertised his work",
+            "B": "he was too poor to buy a real one",
+            "C": "the bolt was very expensive",
+            "D": "he sold bolts to the public"
+          },
+          "correct_answer": "A",
+          "explanation": "The bolt reminded people of the honest act that brought him customers."
+        },
+        {
+          "question": "A suitable proverb for this passage is",
+          "options": {
+            "A": "Too many cooks spoil the broth",
+            "B": "Make hay while the sun shines",
+            "C": "Honesty is the best policy",
+            "D": "Pride goes before a fall"
+          },
+          "correct_answer": "C",
+          "explanation": "Musa succeeded in the end because he was honest."
+        }
+      ]
+    },
+    {
+      "id": "comp7",
+      "title": "Farmers and Bees",
+      "text": "Ask a farmer to name his most valuable workers and he will probably mention his labourers, his tractor driver or his sons. He is unlikely to mention the bees, although without them many of his crops would produce little or nothing.\n\nAs a bee moves from flower to flower in search of food, a fine dust called pollen sticks to its body and is carried from one plant to another. This accidental service allows the plants to form fruits and seeds. Melons, mangoes, oranges and many vegetables depend heavily on such visitors. The bee, of course, knows nothing of this. It is simply looking for its next meal.\n\nUnfortunately, the farmer often destroys his helpers without knowing it. Chemicals sprayed at midday, when bees are most active, kill them along with the pests. Bush burning removes the wild flowers on which they feed between harvests. Neither practice needs to be abandoned at once, but small changes help. Spraying in the evening and leaving a strip of wild plants at the edge of the farm cost almost nothing, and the unpaid workers will return.",
+      "questions": [
+        {
+          "question": "The farmer is unlikely to mention bees because he",
+          "options": {
+            "A": "is afraid of being stung",
+            "B": "does not realise their importance",
+            "C": "prefers to keep them secret",
+            "D": "has never seen them on his farm"
+          },
+          "correct_answer": "B",
+          "explanation": "The writer suggests that he overlooks workers without whom his crops would fail."
+        },
+        {
+          "question": "The service that bees give to plants is described as 'accidental' because the bees",
+          "options": {
+            "A": "are often injured",
+            "B": "do not intend it",
+            "C": "perform it badly",
+            "D": "do it only once"
+          },
+          "correct_answer": "B",
+          "explanation": "The bee is only looking for food and knows nothing of the help it gives."
+        },
+        {
+          "question": "Why is spraying at midday harmful?",
+          "options": {
+            "A": "Bees are busiest at that time",
+            "B": "The sun destroys the chemicals",
+            "C": "Pests are asleep at that hour",
+            "D": "Farmers are tired by then"
+          },
+          "correct_answer": "A",
+          "explanation": "The last paragraph says that bees are most active at midday."
+        },
+        {
+          "question": "Which of these does the writer recommend?",
+          "options": {
+            "A": "Leaving some wild plants near the farm",
+            "B": "Burning the bush after every harvest",
+            "C": "Paying workers to carry pollen",
+            "D": "Stopping the use of all chemicals at once"
+          },
+          "correct_answer": "A",
+          "explanation": "The writer suggests leaving a strip of wild plants at the edge of the farm."
+        },
+        {
+          "question": "'The unpaid workers' in the last sentence refers to the",
+          "options": {
+            "A": "labourers",
+            "B": "bees",
+            "C": "tractor drivers",
+            "D": "farmer's sons"
+          },
+          "correct_answer": "B",
+          "explanation": "Bees help the farmer without receiving wages."
+        }
+      ]
+    },
+    {
+      "id": "comp8",
+      "title": "The Empty Seat",
+      "text": "On the first day of the new term, Ngozi noticed that the seat beside hers was empty. Halima, who had shared her textbooks and her lunch for three years, had not returned. 'Her father has stopped her,' a girl whispered. 'There is no money for both her and her brother.'\n\nNgozi said nothing in class, but that evening she copied out all her notes twice. On Saturday she carried the second copy to Halima's house and found her washing plates behind a food stall. Halima wiped her hands, read the first page and began to cry. After that, Ngozi came every Saturday.\n\nThe class teacher discovered the arrangement by chance when she saw two sets of notes in the same handwriting. She did not punish Ngozi, as Ngozi had feared. She spoke to the principal, the principal spoke to the old students' association, and a letter was written. In the second term Halima was back in her seat. When the results came out, she had beaten Ngozi by two marks. 'You see what you have caused,' said the teacher, smiling. Ngozi was smiling even more broadly.",
+      "questions": [
+        {
+          "question": "Halima did not return to school because",
+          "options": {
+            "A": "she had failed her examinations",
+            "B": "her father could not pay for two children",
+            "C": "she had quarrelled with Ngozi",
+            "D": "her family had moved to another town"
+          },
+          "correct_answer": "B",
+          "explanation": "A classmate said there was no money for both Halima and her brother."
+        },
+        {
+          "question": "Ngozi copied her notes twice so that",
+          "options": {
+            "A": "she could remember them better",
+            "B": "the teacher would praise her",
+            "C": "she could sell one copy",
+            "D": "Halima could keep up with the lessons"
+          },
+          "correct_answer": "D",
+          "explanation": "She carried the second copy to Halima every Saturday."
+        },
+        {
+          "question": "The teacher learnt what Ngozi was doing when she",
+          "options": {
+            "A": "received a letter from Halima",
+            "B": "spoke to the old students",
+            "C": "saw two copies in one handwriting",
+            "D": "visited the food stall"
+          },
+          "correct_answer": "C",
+          "explanation": "The third paragraph says that she discovered it by chance in this way."
+        },
+        {
+          "question": "Who is most likely to have paid for Halima's return?",
+          "options": {
+            "A": "Halima's brother",
+            "B": "The class teacher",
+            "C": "The old students' association",
+            "D": "Ngozi's parents"
+          },
+          "correct_answer": "C",
+          "explanation": "The principal spoke to the association, a letter was written, and Halima returned."
+        },
+        {
+          "question": "Ngozi's reaction to the result shows that she was",
+          "options": {
+            "A": "angry with the teacher",
+            "B": "careless about her studies",
+            "C": "jealous of her friend",
+            "D": "happy for her friend"
+          },
+          "correct_answer": "D",
+          "explanation": "She smiled even more broadly than the teacher although Halima had beaten her."
+        }
+      ]
+    },
+    {
+      "id": "comp9",
+      "title": "The Price of a Rumour",
+      "text": "A rumour needs neither legs nor money to travel. Today it does not even need a voice. With one touch of a finger, a message can reach thousands of people before anyone has asked whether it is true.\n\nLast year, a message warned the people of one town that the salt in the market had been poisoned. By noon, traders were pouring good salt into the gutter. By evening, two of them had been beaten by an angry crowd. The next day, laboratory tests showed that nothing was wrong with the salt. The person who first sent the message said that he had 'only wanted to help'. Perhaps he had. But good intentions did not heal the wounds of the traders or restore their goods.\n\nIt is easy to condemn the sender. It is harder to admit that he would have harmed nobody if others had not passed the message on. Each of them could have stopped it by asking three short questions. Who said so? How does he know? What will happen if it is false? A lie may be born in one mind, but it takes many hands to raise it.",
+      "questions": [
+        {
+          "question": "The writer says that a rumour 'does not even need a voice' because it",
+          "options": {
+            "A": "is known to be false",
+            "B": "is started by quiet people",
+            "C": "can be sent by phone",
+            "D": "is usually whispered"
+          },
+          "correct_answer": "C",
+          "explanation": "One touch of a finger is enough to send a message to thousands."
+        },
+        {
+          "question": "The traders threw away their salt because they",
+          "options": {
+            "A": "had bought too much of it",
+            "B": "were ordered to do so by the laboratory",
+            "C": "could not find buyers",
+            "D": "believed it was poisoned"
+          },
+          "correct_answer": "D",
+          "explanation": "The message claimed that the salt in the market had been poisoned."
+        },
+        {
+          "question": "What did the laboratory tests prove?",
+          "options": {
+            "A": "The salt was safe",
+            "B": "The salt was old",
+            "C": "The water was poisoned",
+            "D": "The traders were guilty"
+          },
+          "correct_answer": "A",
+          "explanation": "The tests showed that nothing was wrong with the salt."
+        },
+        {
+          "question": "According to the writer, those who passed the message on were",
+          "options": {
+            "A": "also to blame",
+            "B": "braver than the sender",
+            "C": "trying to protect the traders",
+            "D": "completely innocent"
+          },
+          "correct_answer": "A",
+          "explanation": "The writer says that the sender would have harmed nobody without them."
+        },
+        {
+          "question": "'It takes many hands to raise it' means that a lie",
+          "options": {
+            "A": "spreads with the help of many people",
+            "B": "is difficult to understand",
+            "C": "is always told by a group",
+            "D": "can never be corrected"
+          },
+          "correct_answer": "A",
+          "explanation": "Like a child who is raised by many, a lie grows because many people pass it on."
+        }
+      ]
+    }
+  ],
+  "cloze": [
+    {
+      "id": "cloze1",
+      "title": "A Visit to the Dentist",
+      "text": "Many people wait until they are in great (1) before they visit a dentist. This is a mistake, because most problems of the teeth can be (2) if they are discovered early. A small hole that is easy to fill today may, if it is (3), become a serious infection tomorrow.\n\nDentists advise that we should (4) our teeth at least twice (5) day, especially before going to bed. We should also (6) down on sugary foods and drinks, which feed the germs that (7) tooth decay. Children should be taught these habits while they are still (8), since habits formed early are difficult to break.\n\nFinally, there is no reason to be (9) of the dentist. Modern equipment has made treatment almost painless, and a short visit twice a year is far (10) than a long treatment later.",
+      "questions": [
+        {
+          "question": "Choose the option that best fills gap (1).",
+          "options": {
+            "A": "anger",
+            "B": "pain",
+            "C": "joy",
+            "D": "hurry"
+          },
+          "correct_answer": "B",
+          "explanation": "People go to the dentist when it hurts, so 'in great pain' fits.",
+          "gap": 1
+        },
+        {
+          "question": "Choose the option that best fills gap (2).",
+          "options": {
+            "A": "provided",
+            "B": "permitted",
+            "C": "pretended",
+            "D": "prevented"
+          },
+          "correct_answer": "D",
+          "explanation": "A problem found early can be stopped from becoming serious.",
+          "gap": 2
+        },
+        {
+          "question": "Choose the option that best fills gap (3).",
+          "options": {
+            "A": "ignored",
+            "B": "explained",
+            "C": "noticed",
+            "D": "repaired"
+          },
+          "correct_answer": "A",
+          "explanation": "A hole that nobody attends to gets worse.",
+          "gap": 3
+        },
+        {
+          "question": "Choose the option that best fills gap (4).",
+          "options": {
+            "A": "polish",
+            "B": "sweep",
+            "C": "scrape",
+            "D": "brush"
+          },
+          "correct_answer": "D",
+          "explanation": "The usual word for cleaning the teeth is 'brush'.",
+          "gap": 4
+        },
+        {
+          "question": "Choose the option that best fills gap (5).",
+          "options": {
+            "A": "per the",
+            "B": "the",
+            "C": "a",
+            "D": "one"
+          },
+          "correct_answer": "C",
+          "explanation": "'Twice a day' is the correct expression.",
+          "gap": 5
+        },
+        {
+          "question": "Choose the option that best fills gap (6).",
+          "options": {
+            "A": "cut",
+            "B": "turn",
+            "C": "break",
+            "D": "put"
+          },
+          "correct_answer": "A",
+          "explanation": "To 'cut down on' something means to take less of it.",
+          "gap": 6
+        },
+        {
+          "question": "Choose the option that best fills gap (7).",
+          "options": {
+            "A": "cause",
+            "B": "collect",
+            "C": "carry",
+            "D": "cure"
+          },
+          "correct_answer": "A",
+          "explanation": "Germs bring about tooth decay.",
+          "gap": 7
+        },
+        {
+          "question": "Choose the option that best fills gap (8).",
+          "options": {
+            "A": "ripe",
+            "B": "young",
+            "C": "tall",
+            "D": "new"
+          },
+          "correct_answer": "B",
+          "explanation": "Children should learn good habits at an early age.",
+          "gap": 8
+        },
+        {
+          "question": "Choose the option that best fills gap (9).",
+          "options": {
+            "A": "fond",
+            "B": "proud",
+            "C": "ashamed",
+            "D": "afraid"
+          },
+          "correct_answer": "D",
+          "explanation": "'Afraid of' fits because the next sentence says that treatment is almost painless.",
+          "gap": 9
+        },
+        {
+          "question": "Choose the option that best fills gap (10).",
+          "options": {
+            "A": "good",
+            "B": "best",
+            "C": "well",
+            "D": "better"
+          },
+          "correct_answer": "D",
+          "explanation": "'Than' shows that a comparative is needed: 'far better than'.",
+          "gap": 10
+        }
+      ]
+    },
+    {
+      "id": "cloze2",
+      "title": "Market Day",
+      "text": "Market day in our town begins long before (1). By four o'clock in the morning, lorries loaded (2) yams, onions and tomatoes are already struggling through the narrow streets. The drivers sound their horns, the loaders shout, and nobody who lives nearby can (3) to sleep.\n\nBy nine o'clock the market is so crowded that it is difficult to (4) one's way through. Buyers and sellers (5) over prices, for nobody is expected to pay the first price that is mentioned. A skilful buyer pretends not to be (6) and begins to walk away. Very (7) the seller calls her back and accepts a lower price.\n\nIn the evening the crowd becomes (8). Traders who still have fresh vegetables sell them (9) rather than carry them home. When the last lorry has gone, the sweepers arrive, and by midnight the square is quiet and (10) again.",
+      "questions": [
+        {
+          "question": "Choose the option that best fills gap (1).",
+          "options": {
+            "A": "noon",
+            "B": "dawn",
+            "C": "dusk",
+            "D": "sunset"
+          },
+          "correct_answer": "B",
+          "explanation": "The lorries arrive by four in the morning, so the day begins before dawn.",
+          "gap": 1
+        },
+        {
+          "question": "Choose the option that best fills gap (2).",
+          "options": {
+            "A": "with",
+            "B": "of",
+            "C": "by",
+            "D": "from"
+          },
+          "correct_answer": "A",
+          "explanation": "The correct expression is 'loaded with'.",
+          "gap": 2
+        },
+        {
+          "question": "Choose the option that best fills gap (3).",
+          "options": {
+            "A": "avoid",
+            "B": "succeed",
+            "C": "manage",
+            "D": "enjoy"
+          },
+          "correct_answer": "C",
+          "explanation": "Only 'manage' can be followed by 'to sleep' and fits the sense.",
+          "gap": 3
+        },
+        {
+          "question": "Choose the option that best fills gap (4).",
+          "options": {
+            "A": "miss",
+            "B": "follow",
+            "C": "find",
+            "D": "lose"
+          },
+          "correct_answer": "C",
+          "explanation": "To 'find one's way' means to discover how to get through.",
+          "gap": 4
+        },
+        {
+          "question": "Choose the option that best fills gap (5).",
+          "options": {
+            "A": "borrow",
+            "B": "gamble",
+            "C": "agree",
+            "D": "bargain"
+          },
+          "correct_answer": "D",
+          "explanation": "Buyers and sellers discuss the price until they agree.",
+          "gap": 5
+        },
+        {
+          "question": "Choose the option that best fills gap (6).",
+          "options": {
+            "A": "interest",
+            "B": "interested",
+            "C": "interesting",
+            "D": "interests"
+          },
+          "correct_answer": "B",
+          "explanation": "'Interested' describes how a person feels, while 'interesting' describes a thing.",
+          "gap": 6
+        },
+        {
+          "question": "Choose the option that best fills gap (7).",
+          "options": {
+            "A": "late",
+            "B": "far",
+            "C": "hard",
+            "D": "often"
+          },
+          "correct_answer": "D",
+          "explanation": "'Very often' means that it usually happens.",
+          "gap": 7
+        },
+        {
+          "question": "Choose the option that best fills gap (8).",
+          "options": {
+            "A": "louder",
+            "B": "thicker",
+            "C": "wider",
+            "D": "thinner"
+          },
+          "correct_answer": "D",
+          "explanation": "In the evening fewer people are left, so the crowd is thinner.",
+          "gap": 8
+        },
+        {
+          "question": "Choose the option that best fills gap (9).",
+          "options": {
+            "A": "dearly",
+            "B": "expensively",
+            "C": "greedily",
+            "D": "cheaply"
+          },
+          "correct_answer": "D",
+          "explanation": "Traders lower the price rather than carry vegetables home.",
+          "gap": 9
+        },
+        {
+          "question": "Choose the option that best fills gap (10).",
+          "options": {
+            "A": "crowded",
+            "B": "dirty",
+            "C": "clean",
+            "D": "noisy"
+          },
+          "correct_answer": "C",
+          "explanation": "The sweepers have just finished their work.",
+          "gap": 10
+        }
+      ]
+    },
+    {
+      "id": "cloze3",
+      "title": "Learning to Save",
+      "text": "Saving money is a habit, not a matter of how much a person (1). Some people with large salaries are always in (2), while others with small incomes (3) to build houses. The difference lies (4) planning.\n\nThe first step is to write down everything that you (5) in a month. Most people are (6) to discover how much goes on small things that they hardly remember buying. The second step is to save first and spend what is (7), instead of spending first and hoping that something will remain.\n\nIt is also wise to keep some money (8) for emergencies. Illness and accidents do not (9) a warning before they come. A person who has even a small amount in the bank can face such troubles without having to (10) from friends or sell his property.",
+      "questions": [
+        {
+          "question": "Choose the option that best fills gap (1).",
+          "options": {
+            "A": "owes",
+            "B": "earns",
+            "C": "wins",
+            "D": "gains"
+          },
+          "correct_answer": "B",
+          "explanation": "Money received for work is 'earned'.",
+          "gap": 1
+        },
+        {
+          "question": "Choose the option that best fills gap (2).",
+          "options": {
+            "A": "power",
+            "B": "doubt",
+            "C": "debt",
+            "D": "wealth"
+          },
+          "correct_answer": "C",
+          "explanation": "People with large salaries who do not plan end up owing money.",
+          "gap": 2
+        },
+        {
+          "question": "Choose the option that best fills gap (3).",
+          "options": {
+            "A": "fail",
+            "B": "refuse",
+            "C": "manage",
+            "D": "forget"
+          },
+          "correct_answer": "C",
+          "explanation": "In spite of small incomes, they are able to build houses.",
+          "gap": 3
+        },
+        {
+          "question": "Choose the option that best fills gap (4).",
+          "options": {
+            "A": "in",
+            "B": "of",
+            "C": "at",
+            "D": "on"
+          },
+          "correct_answer": "A",
+          "explanation": "The correct expression is 'lies in'.",
+          "gap": 4
+        },
+        {
+          "question": "Choose the option that best fills gap (5).",
+          "options": {
+            "A": "find",
+            "B": "lend",
+            "C": "spend",
+            "D": "save"
+          },
+          "correct_answer": "C",
+          "explanation": "The next sentence speaks of money that goes on small things.",
+          "gap": 5
+        },
+        {
+          "question": "Choose the option that best fills gap (6).",
+          "options": {
+            "A": "surprised",
+            "B": "surprising",
+            "C": "surprise",
+            "D": "surprisingly"
+          },
+          "correct_answer": "A",
+          "explanation": "'Surprised' describes how people feel.",
+          "gap": 6
+        },
+        {
+          "question": "Choose the option that best fills gap (7).",
+          "options": {
+            "A": "left",
+            "B": "lost",
+            "C": "kept",
+            "D": "gone"
+          },
+          "correct_answer": "A",
+          "explanation": "'What is left' means what remains.",
+          "gap": 7
+        },
+        {
+          "question": "Choose the option that best fills gap (8).",
+          "options": {
+            "A": "apart from",
+            "B": "aside",
+            "C": "along",
+            "D": "away from"
+          },
+          "correct_answer": "B",
+          "explanation": "To keep money 'aside' means to reserve it.",
+          "gap": 8
+        },
+        {
+          "question": "Choose the option that best fills gap (9).",
+          "options": {
+            "A": "give",
+            "B": "take",
+            "C": "hold",
+            "D": "make"
+          },
+          "correct_answer": "A",
+          "explanation": "The correct expression is 'give a warning'.",
+          "gap": 9
+        },
+        {
+          "question": "Choose the option that best fills gap (10).",
+          "options": {
+            "A": "give",
+            "B": "hire",
+            "C": "borrow",
+            "D": "lend"
+          },
+          "correct_answer": "C",
+          "explanation": "A person without savings may have to borrow from friends.",
+          "gap": 10
+        }
+      ]
+    },
+    {
+      "id": "cloze4",
+      "title": "The Football Final",
+      "text": "The final match was played (1) a wet Saturday afternoon. Our team had never won the cup (2), and few people believed that we had any (3) against the champions. Even our own supporters had come more out of loyalty than out of (4).\n\nThe champions scored in the fifth minute, and we (5) the worst. Our goalkeeper, however, had made (6) his mind that nothing else would pass him. He saved one shot after (7), and slowly our players began to gain confidence.\n\nTen minutes before the end, our captain equalised with a header. The noise was so great that the referee's whistle could hardly be (8). Then, in the last minute, our youngest player ran past three defenders and (9) the ball into the net. When the whistle blew, strangers were embracing one another. It was a day that none of us will ever (10).",
+      "questions": [
+        {
+          "question": "Choose the option that best fills gap (1).",
+          "options": {
+            "A": "on",
+            "B": "by",
+            "C": "at",
+            "D": "in"
+          },
+          "correct_answer": "A",
+          "explanation": "'On' is used with a particular day or part of a day.",
+          "gap": 1
+        },
+        {
+          "question": "Choose the option that best fills gap (2).",
+          "options": {
+            "A": "before",
+            "B": "yet again",
+            "C": "ago",
+            "D": "since"
+          },
+          "correct_answer": "A",
+          "explanation": "'Had never won the cup before' refers to all the time up to then.",
+          "gap": 2
+        },
+        {
+          "question": "Choose the option that best fills gap (3).",
+          "options": {
+            "A": "choice",
+            "B": "chance",
+            "C": "change",
+            "D": "charge"
+          },
+          "correct_answer": "B",
+          "explanation": "'Any chance against' means any possibility of winning.",
+          "gap": 3
+        },
+        {
+          "question": "Choose the option that best fills gap (4).",
+          "options": {
+            "A": "fear",
+            "B": "anger",
+            "C": "habit",
+            "D": "hope"
+          },
+          "correct_answer": "D",
+          "explanation": "They came because they were loyal, not because they expected to win.",
+          "gap": 4
+        },
+        {
+          "question": "Choose the option that best fills gap (5).",
+          "options": {
+            "A": "forgot",
+            "B": "feared",
+            "C": "deserved",
+            "D": "enjoyed"
+          },
+          "correct_answer": "B",
+          "explanation": "To 'fear the worst' means to expect something very bad.",
+          "gap": 5
+        },
+        {
+          "question": "Choose the option that best fills gap (6).",
+          "options": {
+            "A": "off",
+            "B": "over",
+            "C": "up",
+            "D": "out"
+          },
+          "correct_answer": "C",
+          "explanation": "To 'make up one's mind' means to decide.",
+          "gap": 6
+        },
+        {
+          "question": "Choose the option that best fills gap (7).",
+          "options": {
+            "A": "another",
+            "B": "other",
+            "C": "others",
+            "D": "the other"
+          },
+          "correct_answer": "A",
+          "explanation": "The correct expression is 'one after another'.",
+          "gap": 7
+        },
+        {
+          "question": "Choose the option that best fills gap (8).",
+          "options": {
+            "A": "sounded",
+            "B": "hear",
+            "C": "listened",
+            "D": "heard"
+          },
+          "correct_answer": "D",
+          "explanation": "After 'could be' the past participle 'heard' is needed.",
+          "gap": 8
+        },
+        {
+          "question": "Choose the option that best fills gap (9).",
+          "options": {
+            "A": "pulled",
+            "B": "poured",
+            "C": "kicked",
+            "D": "threw"
+          },
+          "correct_answer": "C",
+          "explanation": "In football an outfield player kicks the ball.",
+          "gap": 9
+        },
+        {
+          "question": "Choose the option that best fills gap (10).",
+          "options": {
+            "A": "remember",
+            "B": "regret",
+            "C": "forgive",
+            "D": "forget"
+          },
+          "correct_answer": "D",
+          "explanation": "A day so exciting stays in the memory.",
+          "gap": 10
+        }
+      ]
+    },
+    {
+      "id": "cloze5",
+      "title": "Fire Safety at Home",
+      "text": "Most fires in the home are caused by (1). A pot left on the cooker, a candle placed too near a curtain or a phone charging (2) night can destroy in minutes what a family has taken years to (3).\n\nThe simplest protection is to form good habits. (4) off all electrical appliances before you go out. Never store petrol in the house, (5) how scarce it may be. Keep matches out of the (6) of children, and do not overload a socket (7) too many plugs.\n\nIf a fire breaks (8), do not stop to collect your belongings. Leave the building at once and call for help (9) you are safely outside. Property can be replaced, (10) a life cannot.",
+      "questions": [
+        {
+          "question": "Choose the option that best fills gap (1).",
+          "options": {
+            "A": "darkness",
+            "B": "carelessness",
+            "C": "kindness",
+            "D": "tiredness"
+          },
+          "correct_answer": "B",
+          "explanation": "The examples that follow are all careless acts.",
+          "gap": 1
+        },
+        {
+          "question": "Choose the option that best fills gap (2).",
+          "options": {
+            "A": "each",
+            "B": "all",
+            "C": "whole",
+            "D": "every"
+          },
+          "correct_answer": "B",
+          "explanation": "'All night' means throughout the night.",
+          "gap": 2
+        },
+        {
+          "question": "Choose the option that best fills gap (3).",
+          "options": {
+            "A": "build",
+            "B": "waste",
+            "C": "borrow",
+            "D": "burn"
+          },
+          "correct_answer": "A",
+          "explanation": "The fire destroys what the family worked for years to acquire.",
+          "gap": 3
+        },
+        {
+          "question": "Choose the option that best fills gap (4).",
+          "options": {
+            "A": "Keep",
+            "B": "Take",
+            "C": "Switch",
+            "D": "Set"
+          },
+          "correct_answer": "C",
+          "explanation": "Electrical appliances are 'switched off'.",
+          "gap": 4
+        },
+        {
+          "question": "Choose the option that best fills gap (5).",
+          "options": {
+            "A": "as well as",
+            "B": "even though",
+            "C": "no matter",
+            "D": "in spite"
+          },
+          "correct_answer": "C",
+          "explanation": "'No matter how scarce it may be' means whatever the scarcity.",
+          "gap": 5
+        },
+        {
+          "question": "Choose the option that best fills gap (6).",
+          "options": {
+            "A": "hands",
+            "B": "reach",
+            "C": "touch",
+            "D": "sight of"
+          },
+          "correct_answer": "B",
+          "explanation": "'Out of the reach of' means where someone cannot get at something.",
+          "gap": 6
+        },
+        {
+          "question": "Choose the option that best fills gap (7).",
+          "options": {
+            "A": "with",
+            "B": "from",
+            "C": "of",
+            "D": "by"
+          },
+          "correct_answer": "A",
+          "explanation": "The correct expression is 'overload with'.",
+          "gap": 7
+        },
+        {
+          "question": "Choose the option that best fills gap (8).",
+          "options": {
+            "A": "down",
+            "B": "out",
+            "C": "in",
+            "D": "up"
+          },
+          "correct_answer": "B",
+          "explanation": "When a fire starts suddenly, it 'breaks out'.",
+          "gap": 8
+        },
+        {
+          "question": "Choose the option that best fills gap (9).",
+          "options": {
+            "A": "until",
+            "B": "before",
+            "C": "unless",
+            "D": "once"
+          },
+          "correct_answer": "D",
+          "explanation": "'Once' here means as soon as.",
+          "gap": 9
+        },
+        {
+          "question": "Choose the option that best fills gap (10).",
+          "options": {
+            "A": "or",
+            "B": "but",
+            "C": "because",
+            "D": "so"
+          },
+          "correct_answer": "B",
+          "explanation": "'But' shows the contrast between property and life.",
+          "gap": 10
+        }
+      ]
+    }
+  ]
+}

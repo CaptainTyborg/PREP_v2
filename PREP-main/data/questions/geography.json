@@ -1,0 +1,2806 @@
+{
+  "subject": "Geography",
+  "total_questions": 200,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Introduction to Geography",
+      "difficulty": "medium",
+      "question": "Geography is best defined as the study of:",
+      "options": {
+        "A": "the history of ancient human civilizations",
+        "B": "the earth's surface, its features and people",
+        "C": "the movement of celestial bodies",
+        "D": "economic systems and trade routes"
+      },
+      "correct_answer": "B",
+      "explanation": "Geography is the study of the Earth's physical features, environment, and the relationship between people and their environments."
+    },
+    {
+      "id": 2,
+      "topic": "Introduction to Geography",
+      "difficulty": "medium",
+      "question": "The two main branches of Geography are:",
+      "options": {
+        "A": "Historical Geography and Urban Geography",
+        "B": "Physical Geography and Human Geography",
+        "C": "Political Geography and Economic Geography",
+        "D": "Geomorphology and Climatology"
+      },
+      "correct_answer": "B",
+      "explanation": "Geography is broadly divided into Physical Geography (natural environment: landforms, climate, soils) and Human Geography (people, culture, economy, settlement)."
+    },
+    {
+      "id": 3,
+      "topic": "The Earth",
+      "difficulty": "medium",
+      "question": "The Earth's shape is best described as:",
+      "options": {
+        "A": "a perfect cylinder with flat, open ends",
+        "B": "a perfect sphere",
+        "C": "a sphere slightly flattened at the poles",
+        "D": "a prolate spheroid"
+      },
+      "correct_answer": "C",
+      "explanation": "The Earth is an oblate spheroid — it bulges slightly at the equator and is flattened at the poles due to its rotation."
+    },
+    {
+      "id": 4,
+      "topic": "The Earth",
+      "difficulty": "medium",
+      "question": "The Earth's internal structure from the surface inward consists of:",
+      "options": {
+        "A": "Crust, Core, Mantle, Lithosphere",
+        "B": "Crust, Mantle, Outer Core, Inner Core",
+        "C": "Lithosphere, Asthenosphere, Core",
+        "D": "Outer Core, Mantle, Crust, Inner Core"
+      },
+      "correct_answer": "B",
+      "explanation": "From surface to center: Crust (outermost), Mantle (largest layer), Outer Core (liquid iron and nickel), Inner Core (solid iron and nickel)."
+    },
+    {
+      "id": 5,
+      "topic": "The Earth",
+      "difficulty": "medium",
+      "question": "The layer of the atmosphere closest to the Earth's surface where weather occurs is the:",
+      "options": {
+        "A": "Thermosphere",
+        "B": "Mesosphere",
+        "C": "Stratosphere",
+        "D": "Troposphere"
+      },
+      "correct_answer": "D",
+      "explanation": "The Troposphere is the lowest layer of the atmosphere (0–12 km) where all weather phenomena occur and where most of the atmosphere's mass is concentrated."
+    },
+    {
+      "id": 6,
+      "topic": "The Earth",
+      "difficulty": "medium",
+      "question": "The ozone layer that protects the Earth from harmful UV radiation is found in the:",
+      "options": {
+        "A": "Troposphere",
+        "B": "Thermosphere",
+        "C": "Stratosphere",
+        "D": "Mesosphere"
+      },
+      "correct_answer": "C",
+      "explanation": "The ozone layer is concentrated in the Stratosphere (15–50 km above Earth's surface), absorbing most of the Sun's ultraviolet (UV) radiation."
+    },
+    {
+      "id": 7,
+      "topic": "Map Reading and Interpretation",
+      "difficulty": "medium",
+      "question": "A map scale of 1:50,000 means that 1 cm on the map represents:",
+      "options": {
+        "A": "500 metres on the ground",
+        "B": "50 metres on the ground",
+        "C": "5 kilometres on the ground",
+        "D": "50 kilometres on the ground"
+      },
+      "correct_answer": "A",
+      "explanation": "1:50,000 means 1 unit on the map = 50,000 units on the ground. So 1 cm = 50,000 cm = 500 m = 0.5 km on the ground."
+    },
+    {
+      "id": 8,
+      "topic": "Map Reading and Interpretation",
+      "difficulty": "medium",
+      "question": "Lines on a map joining places of equal height above sea level are called:",
+      "options": {
+        "A": "Contour lines",
+        "B": "Isotherms",
+        "C": "Isobars",
+        "D": "Isohyets"
+      },
+      "correct_answer": "A",
+      "explanation": "Contour lines connect points of equal altitude (elevation) above sea level on a topographic map. Closely spaced contours indicate steep slopes."
+    },
+    {
+      "id": 9,
+      "topic": "Map Reading and Interpretation",
+      "difficulty": "medium",
+      "question": "The vertical distance between consecutive contour lines on a map is called:",
+      "options": {
+        "A": "Relief",
+        "B": "Map scale",
+        "C": "Gradient",
+        "D": "Contour interval"
+      },
+      "correct_answer": "D",
+      "explanation": "The contour interval is the difference in elevation between successive contour lines. A small contour interval indicates a gentle slope; a large one indicates a steep slope."
+    },
+    {
+      "id": 10,
+      "topic": "Map Reading and Interpretation",
+      "difficulty": "medium",
+      "question": "Lines on a weather map joining places of equal atmospheric pressure are called:",
+      "options": {
+        "A": "Isobars",
+        "B": "Isohyets",
+        "C": "Isotherms",
+        "D": "Contours"
+      },
+      "correct_answer": "A",
+      "explanation": "Isobars are lines on a weather map connecting places with the same atmospheric pressure. Closely packed isobars indicate strong winds."
+    },
+    {
+      "id": 11,
+      "topic": "Map Reading and Interpretation",
+      "difficulty": "medium",
+      "question": "The cardinal points of a compass are:",
+      "options": {
+        "A": "Northeast, Northwest, Southeast, Southwest",
+        "B": "North, South, East, West",
+        "C": "North, East, South, West, Northeast",
+        "D": "Magnetic North, True North, South, East"
+      },
+      "correct_answer": "B",
+      "explanation": "The four cardinal points are North (N), South (S), East (E), and West (W). The intercardinal points are NE, NW, SE, and SW."
+    },
+    {
+      "id": 12,
+      "topic": "Map Reading and Interpretation",
+      "difficulty": "medium",
+      "question": "The grid reference system on topographic maps uses:",
+      "options": {
+        "A": "latitude and longitude only",
+        "B": "compass bearings",
+        "C": "eastings and northings",
+        "D": "contour lines and spot heights"
+      },
+      "correct_answer": "C",
+      "explanation": "Grid references use eastings (lines running north-south, numbered west to east) and northings (lines running east-west, numbered south to north) to pinpoint locations."
+    },
+    {
+      "id": 13,
+      "topic": "Latitude and Longitude",
+      "difficulty": "medium",
+      "question": "Lines of latitude run:",
+      "options": {
+        "A": "from east to west",
+        "B": "diagonally across the globe",
+        "C": "from north to south",
+        "D": "from pole to pole"
+      },
+      "correct_answer": "A",
+      "explanation": "Lines of latitude (parallels) run east-west, parallel to the equator. They measure the angular distance north or south of the equator (0° to 90°)."
+    },
+    {
+      "id": 14,
+      "topic": "Latitude and Longitude",
+      "difficulty": "medium",
+      "question": "The Prime Meridian (0° longitude) passes through:",
+      "options": {
+        "A": "Washington D.C., USA",
+        "B": "Cairo, Egypt",
+        "C": "Greenwich, London, England",
+        "D": "Paris, France"
+      },
+      "correct_answer": "C",
+      "explanation": "The Prime Meridian (0° longitude) passes through Greenwich, London, and divides the Earth into Eastern and Western Hemispheres."
+    },
+    {
+      "id": 15,
+      "topic": "Latitude and Longitude",
+      "difficulty": "medium",
+      "question": "The Tropic of Cancer is located at approximately:",
+      "options": {
+        "A": "66½°N latitude",
+        "B": "0° latitude",
+        "C": "23½°S latitude",
+        "D": "23½°N latitude"
+      },
+      "correct_answer": "D",
+      "explanation": "The Tropic of Cancer (23.5°N) is the northernmost latitude where the sun can be directly overhead (at the June solstice). The Tropic of Capricorn is at 23.5°S."
+    },
+    {
+      "id": 16,
+      "topic": "Latitude and Longitude",
+      "difficulty": "medium",
+      "question": "Nigeria lies approximately between latitudes:",
+      "options": {
+        "A": "4°N and 14°N",
+        "B": "5°S and 15°N",
+        "C": "10°N and 20°N",
+        "D": "0° and 10°N"
+      },
+      "correct_answer": "A",
+      "explanation": "Nigeria lies between approximately 4°N and 14°N latitude and 3°E and 15°E longitude, entirely within the tropics."
+    },
+    {
+      "id": 17,
+      "topic": "Latitude and Longitude",
+      "difficulty": "medium",
+      "question": "The International Date Line is located at approximately:",
+      "options": {
+        "A": "0° longitude",
+        "B": "90°E longitude",
+        "C": "90°W longitude",
+        "D": "180° longitude"
+      },
+      "correct_answer": "D",
+      "explanation": "The International Date Line runs roughly along the 180° meridian in the Pacific Ocean. Crossing it eastward means going back one calendar day; westward means gaining a day."
+    },
+    {
+      "id": 18,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "The process by which rocks are broken down into smaller pieces by physical, chemical, or biological means is called:",
+      "options": {
+        "A": "Transportation",
+        "B": "Weathering",
+        "C": "Deposition",
+        "D": "Erosion"
+      },
+      "correct_answer": "B",
+      "explanation": "Weathering is the in-situ breakdown of rocks by physical (mechanical), chemical, or biological processes. Erosion involves the removal and transport of weathered material."
+    },
+    {
+      "id": 19,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "A river meander is formed when:",
+      "options": {
+        "A": "a river flows in a straight line with high velocity",
+        "B": "a river erodes its banks sideways",
+        "C": "a river flows over a waterfall",
+        "D": "a river deposits material at its mouth"
+      },
+      "correct_answer": "B",
+      "explanation": "Meanders form as a river's lateral erosion creates sweeping bends. The outer bank is eroded while material is deposited on the inner bank (point bar), creating a sinuous channel."
+    },
+    {
+      "id": 20,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "An oxbow lake is formed when:",
+      "options": {
+        "A": "a river is dammed by a landslide",
+        "B": "a river delta forms at the mouth",
+        "C": "a waterfall moves back towards the source of the river",
+        "D": "a river meander is cut off from the main channel"
+      },
+      "correct_answer": "D",
+      "explanation": "An oxbow lake forms when a meander neck is cut through (neck cutoff), isolating the former meander loop as a crescent-shaped lake."
+    },
+    {
+      "id": 21,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "A delta is formed when:",
+      "options": {
+        "A": "a river cuts rapidly downwards into its bed near the sea",
+        "B": "a river drops its load faster than the sea removes it",
+        "C": "a river flows at its highest speed",
+        "D": "a river flows underground"
+      },
+      "correct_answer": "B",
+      "explanation": "A delta forms at a river's mouth when it slows down and deposits its sediment load faster than waves, tides, or currents can remove it, building up triangular landforms."
+    },
+    {
+      "id": 22,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "The Niger Delta in Nigeria is a good example of which type of delta?",
+      "options": {
+        "A": "Inland delta",
+        "B": "Cuspate delta",
+        "C": "Bird's foot delta",
+        "D": "Arcuate (fan-shaped) delta"
+      },
+      "correct_answer": "D",
+      "explanation": "The Niger Delta is one of the world's largest arcuate (fan-shaped) deltas, formed by the Niger and Benue rivers depositing sediment into the Gulf of Guinea."
+    },
+    {
+      "id": 23,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "A watershed (divide) is:",
+      "options": {
+        "A": "the high ground between two river basins",
+        "B": "a flat-floored river valley",
+        "C": "a large waterfall",
+        "D": "the area where a river meets the sea"
+      },
+      "correct_answer": "A",
+      "explanation": "A watershed (drainage divide) is the elevated boundary that separates two river basins — precipitation on either side flows into different river systems."
+    },
+    {
+      "id": 24,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "A rift valley is formed by:",
+      "options": {
+        "A": "the folding of rocks along the edge of a plate",
+        "B": "volcanic activity",
+        "C": "the sinking of land between two faults",
+        "D": "wind erosion"
+      },
+      "correct_answer": "C",
+      "explanation": "A rift valley (graben) forms when a block of the Earth's crust subsides between two parallel faults. The East African Rift Valley is a major example."
+    },
+    {
+      "id": 25,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "A horst is:",
+      "options": {
+        "A": "a volcanic mountain",
+        "B": "a coastal headland",
+        "C": "a raised block between two faults",
+        "D": "a sunken block between two faults"
+      },
+      "correct_answer": "C",
+      "explanation": "A horst is an uplifted fault block — the opposite of a graben (rift valley). The Jos Plateau in Nigeria is an example of a horst plateau."
+    },
+    {
+      "id": 26,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "The Jos Plateau in Nigeria is formed mainly by:",
+      "options": {
+        "A": "wind deposition",
+        "B": "volcanic activity",
+        "C": "coastal erosion",
+        "D": "river deposition"
+      },
+      "correct_answer": "B",
+      "explanation": "The Jos Plateau is a high plateau in central Nigeria formed by tectonic uplifting and volcanic activity. It is composed largely of igneous rocks (granite and basalt)."
+    },
+    {
+      "id": 27,
+      "topic": "Geomorphology - Landforms",
+      "difficulty": "medium",
+      "question": "Inselbergs are:",
+      "options": {
+        "A": "steep cliffs found along a sea coast",
+        "B": "isolated steep-sided hills on a plain",
+        "C": "islands in a large river",
+        "D": "ridges on the ocean floor"
+      },
+      "correct_answer": "B",
+      "explanation": "Inselbergs (German: 'island mountains') are isolated rocky outcrops that rise steeply from surrounding plains, common in the savanna regions of West Africa due to deep chemical weathering."
+    },
+    {
+      "id": 28,
+      "topic": "Coastal Landforms",
+      "difficulty": "medium",
+      "question": "A headland is formed when:",
+      "options": {
+        "A": "the level of the sea rises suddenly",
+        "B": "sediment is deposited along a sandy coast",
+        "C": "hard rocks are worn away faster than soft rocks",
+        "D": "soft rocks on either side of a hard rock are eroded"
+      },
+      "correct_answer": "D",
+      "explanation": "Headlands form where resistant rocks protrude into the sea between bays eroded from softer rocks. Differential erosion creates the alternating headland-bay pattern."
+    },
+    {
+      "id": 29,
+      "topic": "Coastal Landforms",
+      "difficulty": "medium",
+      "question": "A spit is a coastal feature formed by:",
+      "options": {
+        "A": "tectonic uplift of the coastline",
+        "B": "erosion of a headland",
+        "C": "volcanic activity beneath the sea",
+        "D": "longshore drift"
+      },
+      "correct_answer": "D",
+      "explanation": "A spit is an elongated depositional landform of sand or gravel extending into the sea or across a bay mouth, formed by longshore drift depositing material where the coastline changes direction."
+    },
+    {
+      "id": 30,
+      "topic": "Coastal Landforms",
+      "difficulty": "medium",
+      "question": "A lagoon is a body of water separated from the sea by:",
+      "options": {
+        "A": "a cliff",
+        "B": "a river delta",
+        "C": "a bar, spit, or reef",
+        "D": "a mangrove swamp"
+      },
+      "correct_answer": "C",
+      "explanation": "A lagoon is a shallow coastal water body separated from the open sea by a barrier (sandbar, spit, or coral reef). The Lagos Lagoon in Nigeria is a classic example."
+    },
+    {
+      "id": 31,
+      "topic": "Climate and Weather",
+      "difficulty": "medium",
+      "question": "The difference between weather and climate is that climate is:",
+      "options": {
+        "A": "the temperature of a place at noon",
+        "B": "the average weather of a place over many years",
+        "C": "the condition of the atmosphere at a given time",
+        "D": "the total rainfall of a place in a month"
+      },
+      "correct_answer": "B",
+      "explanation": "Weather is the short-term atmospheric conditions at a specific time and place. Climate is the average of weather conditions over a long period (typically 30 years) for a region."
+    },
+    {
+      "id": 32,
+      "topic": "Climate and Weather",
+      "difficulty": "medium",
+      "question": "The Inter-Tropical Convergence Zone (ITCZ) is:",
+      "options": {
+        "A": "a high pressure belt over the tropics",
+        "B": "the boundary between the troposphere and stratosphere",
+        "C": "a cold ocean current",
+        "D": "the meeting zone of the trade winds"
+      },
+      "correct_answer": "D",
+      "explanation": "The ITCZ (also called the equatorial trough or doldrums) is a low-pressure zone near the equator where the northeast and southeast trade winds converge, causing rising air, clouds, and heavy rainfall."
+    },
+    {
+      "id": 33,
+      "topic": "Climate and Weather",
+      "difficulty": "medium",
+      "question": "The movement of the ITCZ northward and southward with the apparent movement of the sun is responsible for:",
+      "options": {
+        "A": "desert formation",
+        "B": "ocean current circulation",
+        "C": "the seasonal rainfall of West Africa",
+        "D": "the occurrence of tropical cyclones"
+      },
+      "correct_answer": "C",
+      "explanation": "As the sun moves between the tropics, the ITCZ follows, bringing rain to different latitudes at different times. This explains Nigeria's two rainy seasons in the south and one in the north."
+    },
+    {
+      "id": 34,
+      "topic": "Climate and Weather",
+      "difficulty": "medium",
+      "question": "The Harmattan wind in West Africa is:",
+      "options": {
+        "A": "a sea breeze from the Atlantic Ocean",
+        "B": "a monsoon wind",
+        "C": "a dry, dusty wind from the Sahara",
+        "D": "a warm, moist wind from the southwest"
+      },
+      "correct_answer": "C",
+      "explanation": "The Harmattan is a dry, dusty, northeasterly wind that blows from the Sahara Desert across West Africa during the dry season (November-March), bringing dust haze and reduced visibility."
+    },
+    {
+      "id": 35,
+      "topic": "Climate and Weather",
+      "difficulty": "medium",
+      "question": "Rainfall resulting from the forced uplift of moist air over mountains is called:",
+      "options": {
+        "A": "Frontal (cyclonic) rainfall",
+        "B": "Advection rainfall",
+        "C": "Orographic (relief) rainfall",
+        "D": "Convectional rainfall"
+      },
+      "correct_answer": "C",
+      "explanation": "Orographic (relief) rainfall occurs when moist air is forced to rise over mountains, cools adiabatically, and condenses to form clouds and rain on the windward side."
+    },
+    {
+      "id": 36,
+      "topic": "Climate and Weather",
+      "difficulty": "medium",
+      "question": "Convectional rainfall is most common in:",
+      "options": {
+        "A": "temperate coastal regions",
+        "B": "desert areas",
+        "C": "hot tropical areas",
+        "D": "polar regions"
+      },
+      "correct_answer": "C",
+      "explanation": "Convectional rainfall occurs in tropical areas when intense solar heating warms the ground, causing moist air to rise rapidly, cool, and condense into towering cumulonimbus clouds with heavy rain and thunder."
+    },
+    {
+      "id": 37,
+      "topic": "Climate and Weather",
+      "difficulty": "medium",
+      "question": "The rain shadow effect refers to:",
+      "options": {
+        "A": "the area of heavy rainfall near the equator",
+        "B": "dry conditions on the leeward side of a mountain",
+        "C": "reduced rainfall in cities due to pollution",
+        "D": "the shadow cast by clouds on the Earth's surface"
+      },
+      "correct_answer": "B",
+      "explanation": "The rain shadow is the dry zone on the leeward (downwind) side of mountains. As air descends, it warms and its relative humidity decreases, so little or no rain falls."
+    },
+    {
+      "id": 38,
+      "topic": "Climatic Regions of West Africa",
+      "difficulty": "medium",
+      "question": "The Equatorial (Tropical Rainforest) climate is characterized by:",
+      "options": {
+        "A": "cool temperatures and moderate rainfall",
+        "B": "very low temperatures and minimal rainfall",
+        "C": "high temperatures and rain all the year round",
+        "D": "high temperatures throughout the year and a distinct dry season"
+      },
+      "correct_answer": "C",
+      "explanation": "The equatorial climate (found near the equator) has high temperatures (around 27°C) throughout the year, heavy rainfall (over 2000mm annually) with no true dry season, and high humidity."
+    },
+    {
+      "id": 39,
+      "topic": "Climatic Regions of West Africa",
+      "difficulty": "medium",
+      "question": "The Sudan (Tropical Continental) climate zone in Nigeria is characterized by:",
+      "options": {
+        "A": "heavy rainfall all year and dense forest",
+        "B": "one rainy season and a long dry season",
+        "C": "two rainy seasons and high humidity",
+        "D": "semi-desert conditions"
+      },
+      "correct_answer": "B",
+      "explanation": "The Sudan climate (north of the Guinea Savanna) has one rainy season (May-September), a long dry season, lower rainfall (750-1000mm), and is strongly influenced by the Harmattan."
+    },
+    {
+      "id": 40,
+      "topic": "Climatic Regions of West Africa",
+      "difficulty": "medium",
+      "question": "The Sahel region is characterized by:",
+      "options": {
+        "A": "equatorial climate",
+        "B": "tropical rainforest vegetation",
+        "C": "low rainfall and frequent drought",
+        "D": "Mediterranean climate"
+      },
+      "correct_answer": "C",
+      "explanation": "The Sahel is a semi-arid transitional zone between the Sahara Desert and the Sudan savanna, with very low and unreliable rainfall (250-500mm), prone to drought and desertification."
+    },
+    {
+      "id": 41,
+      "topic": "Vegetation Zones",
+      "difficulty": "medium",
+      "question": "The tropical rainforest vegetation in West Africa is found in:",
+      "options": {
+        "A": "the northern parts of Nigeria",
+        "B": "the wet southern areas",
+        "C": "semi-arid zones",
+        "D": "highland areas only"
+      },
+      "correct_answer": "B",
+      "explanation": "Tropical rainforest vegetation is found in the wetter southern coastal regions of West Africa (e.g., southern Nigeria, Ghana) where annual rainfall exceeds 1500-2000mm."
+    },
+    {
+      "id": 42,
+      "topic": "Vegetation Zones",
+      "difficulty": "medium",
+      "question": "The Guinea Savanna vegetation is characterized by:",
+      "options": {
+        "A": "tall grasses with scattered trees",
+        "B": "mangroves growing in salt water",
+        "C": "dense forest with very tall trees",
+        "D": "short thorny shrubs and bare ground"
+      },
+      "correct_answer": "A",
+      "explanation": "The Guinea savanna has tall grasses with scattered trees. It lies between the rainforest to the south and the Sudan savanna to the north."
+    },
+    {
+      "id": 43,
+      "topic": "Vegetation Zones",
+      "difficulty": "medium",
+      "question": "Mangrove vegetation is found in:",
+      "options": {
+        "A": "inland semi-arid zones",
+        "B": "muddy tidal coasts",
+        "C": "mountainous highland areas",
+        "D": "plateau areas"
+      },
+      "correct_answer": "B",
+      "explanation": "Mangroves are salt-tolerant trees that grow in tidal coastal zones, river deltas, and estuaries where fresh and salt water mix. The Niger Delta has extensive mangrove vegetation."
+    },
+    {
+      "id": 44,
+      "topic": "Vegetation Zones",
+      "difficulty": "medium",
+      "question": "Deforestation in tropical regions leads to all of the following EXCEPT:",
+      "options": {
+        "A": "soil erosion and land degradation",
+        "B": "increased rainfall",
+        "C": "loss of biodiversity",
+        "D": "disruption of the water cycle"
+      },
+      "correct_answer": "B",
+      "explanation": "Deforestation leads to soil erosion, biodiversity loss, reduced transpiration (which reduces rainfall), disrupted water cycles, and increased CO₂ in the atmosphere. It does NOT increase rainfall."
+    },
+    {
+      "id": 45,
+      "topic": "Soils",
+      "difficulty": "medium",
+      "question": "Laterite soils (laterisation) are formed in:",
+      "options": {
+        "A": "desert environments",
+        "B": "tundra regions",
+        "C": "hot and wet tropical regions",
+        "D": "cool temperate grassland regions"
+      },
+      "correct_answer": "C",
+      "explanation": "Laterite soils form in humid tropical regions where intense weathering and leaching remove silica and bases, leaving iron and aluminium oxides. They are hard, reddish, and infertile."
+    },
+    {
+      "id": 46,
+      "topic": "Soils",
+      "difficulty": "medium",
+      "question": "Humus in soil refers to:",
+      "options": {
+        "A": "mineral particles in the soil",
+        "B": "clay minerals",
+        "C": "decayed plant and animal matter",
+        "D": "the water in the soil"
+      },
+      "correct_answer": "C",
+      "explanation": "Humus is partially decomposed organic material (from dead plants and animals) in soil. It improves soil structure, water retention, nutrient supply, and microbial activity."
+    },
+    {
+      "id": 47,
+      "topic": "Soils",
+      "difficulty": "medium",
+      "question": "Soil erosion is worst when:",
+      "options": {
+        "A": "the soil is covered by dense vegetation",
+        "B": "soil moisture is high",
+        "C": "trees are planted on slopes",
+        "D": "slopes are steep and bare"
+      },
+      "correct_answer": "D",
+      "explanation": "Soil erosion is most severe when: (1) the soil surface is bare and unprotected, (2) slopes are steep, and (3) rainfall is intense. Vegetation cover is the best protection."
+    },
+    {
+      "id": 48,
+      "topic": "Population Geography",
+      "difficulty": "medium",
+      "question": "Population density is calculated as:",
+      "options": {
+        "A": "Total population ÷ Total land area",
+        "B": "Birth rate – Death rate",
+        "C": "Total population × Area",
+        "D": "Total population ÷ Total workforce"
+      },
+      "correct_answer": "A",
+      "explanation": "Population density = Total population ÷ Area (usually persons per km²). It measures how crowded a region is."
+    },
+    {
+      "id": 49,
+      "topic": "Population Geography",
+      "difficulty": "medium",
+      "question": "Natural population growth rate is determined by:",
+      "options": {
+        "A": "total births in a year",
+        "B": "immigration minus emigration",
+        "C": "birth rate minus death rate",
+        "D": "population density"
+      },
+      "correct_answer": "C",
+      "explanation": "Natural increase = Birth rate – Death rate. A positive rate means the population is growing naturally (ignoring migration). Natural increase + net migration = total population change."
+    },
+    {
+      "id": 50,
+      "topic": "Population Geography",
+      "difficulty": "medium",
+      "question": "Nigeria is one of the most populous countries in Africa. According to recent estimates, its population is approximately:",
+      "options": {
+        "A": "300 million",
+        "B": "220 million",
+        "C": "50 million",
+        "D": "100 million"
+      },
+      "correct_answer": "B",
+      "explanation": "Nigeria's population is estimated at approximately 200-230 million, making it the most populous country in Africa and the seventh most populous in the world."
+    },
+    {
+      "id": 51,
+      "topic": "Population Geography",
+      "difficulty": "medium",
+      "question": "The demographic transition model shows that as a country develops economically:",
+      "options": {
+        "A": "birth rates fall before death rates",
+        "B": "birth rates and death rates both rise",
+        "C": "both birth and death rates remain constant",
+        "D": "death rates fall before birth rates"
+      },
+      "correct_answer": "D",
+      "explanation": "The demographic transition model describes how countries move from high birth/death rates to low birth/death rates as they develop. Death rates typically fall first (due to better medicine) before birth rates decline."
+    },
+    {
+      "id": 52,
+      "topic": "Population Geography",
+      "difficulty": "medium",
+      "question": "Overpopulation occurs when a country's population:",
+      "options": {
+        "A": "is below the optimum level",
+        "B": "is growing at 2% per year",
+        "C": "has equal numbers of males and females",
+        "D": "is too large for its resources"
+      },
+      "correct_answer": "D",
+      "explanation": "Overpopulation occurs when population exceeds the carrying capacity — the available resources, land, and services are insufficient to sustain the population at an adequate living standard."
+    },
+    {
+      "id": 53,
+      "topic": "Population Geography",
+      "difficulty": "medium",
+      "question": "Rural-urban migration in developing countries like Nigeria is mainly driven by:",
+      "options": {
+        "A": "political instability in cities",
+        "B": "lack of jobs and services in rural areas",
+        "C": "better agricultural conditions in cities",
+        "D": "government relocation programs"
+      },
+      "correct_answer": "B",
+      "explanation": "Rural-urban migration is driven by push factors (rural poverty, unemployment, lack of services) and pull factors (urban employment opportunities, education, healthcare, better infrastructure)."
+    },
+    {
+      "id": 54,
+      "topic": "Population Geography",
+      "difficulty": "medium",
+      "question": "A population pyramid with a wide base and narrow top indicates a population that is:",
+      "options": {
+        "A": "stable with equal age groups",
+        "B": "young with a high birth rate",
+        "C": "declining",
+        "D": "aging with low birth rates"
+      },
+      "correct_answer": "B",
+      "explanation": "A pyramid-shaped age structure (wide base = many young people; narrow top = few elderly) indicates a young, rapidly growing population with high birth rates and high death rates. Typical of developing countries."
+    },
+    {
+      "id": 55,
+      "topic": "Settlement Geography",
+      "difficulty": "medium",
+      "question": "A conurbation is:",
+      "options": {
+        "A": "an industrial zone",
+        "B": "several towns that have grown into one",
+        "C": "a small rural settlement with few people",
+        "D": "a planned city"
+      },
+      "correct_answer": "B",
+      "explanation": "A conurbation is a continuous urban area formed when several formerly separate towns and cities merge through urban expansion. Lagos is a conurbation in Nigeria."
+    },
+    {
+      "id": 56,
+      "topic": "Settlement Geography",
+      "difficulty": "medium",
+      "question": "The site of a settlement refers to:",
+      "options": {
+        "A": "the location of a settlement relative to surrounding areas",
+        "B": "the economic function of a settlement",
+        "C": "the land on which it is built",
+        "D": "the route connecting a settlement to other areas"
+      },
+      "correct_answer": "C",
+      "explanation": "The site of a settlement is the specific land it occupies (local features: flat ground, near a river, hilltop for defense). Situation refers to the settlement's location relative to surrounding regions."
+    },
+    {
+      "id": 57,
+      "topic": "Settlement Geography",
+      "difficulty": "medium",
+      "question": "Urbanization refers to:",
+      "options": {
+        "A": "the improvement of roads and houses in towns",
+        "B": "the building of new cities",
+        "C": "the growth of rural settlements",
+        "D": "a rise in the share of people living in towns"
+      },
+      "correct_answer": "D",
+      "explanation": "Urbanization is the process by which an increasing proportion of the population lives in urban (city/town) areas, often resulting from rural-urban migration and natural increase."
+    },
+    {
+      "id": 58,
+      "topic": "Settlement Geography",
+      "difficulty": "medium",
+      "question": "A primate city is one that:",
+      "options": {
+        "A": "is the oldest city in the country",
+        "B": "is the official capital and seat of government",
+        "C": "is far larger than any other city in the country",
+        "D": "is the most industrialized city"
+      },
+      "correct_answer": "C",
+      "explanation": "A primate city is significantly larger (usually more than twice the size) of the second largest city. Lagos is Nigeria's primate city, dominating the urban hierarchy."
+    },
+    {
+      "id": 59,
+      "topic": "Agriculture",
+      "difficulty": "medium",
+      "question": "Shifting cultivation is an agricultural practice where:",
+      "options": {
+        "A": "crops are grown in permanent irrigated fields",
+        "B": "farmers move to new land when the soil loses fertility",
+        "C": "farmers grow the same crop year after year",
+        "D": "farmers use modern machinery to grow crops for export"
+      },
+      "correct_answer": "B",
+      "explanation": "Shifting cultivation (bush fallow) is a traditional practice where farmers clear land by burning, cultivate for 2-5 years until fertility declines, then move to a new area and allow the old one to regenerate."
+    },
+    {
+      "id": 60,
+      "topic": "Agriculture",
+      "difficulty": "medium",
+      "question": "Mixed farming involves:",
+      "options": {
+        "A": "growing crops in greenhouses",
+        "B": "farming done together by a group of people",
+        "C": "growing only cash crops",
+        "D": "growing crops and rearing animals together"
+      },
+      "correct_answer": "D",
+      "explanation": "Mixed farming combines arable (crop) farming with pastoral (livestock) farming on the same farm. Manure from animals fertilizes crops; crop residues feed animals."
+    },
+    {
+      "id": 61,
+      "topic": "Agriculture",
+      "difficulty": "medium",
+      "question": "Irrigation is most important in regions with:",
+      "options": {
+        "A": "temperate oceanic climate",
+        "B": "excessive rainfall",
+        "C": "low or unreliable rainfall",
+        "D": "tropical rainforest climate"
+      },
+      "correct_answer": "C",
+      "explanation": "Irrigation artificially supplies water to agricultural land where rainfall is insufficient, unreliable, or seasonal. It is essential in semi-arid and arid regions like northern Nigeria."
+    },
+    {
+      "id": 62,
+      "topic": "Agriculture",
+      "difficulty": "medium",
+      "question": "The main cash crop of southwestern Nigeria is:",
+      "options": {
+        "A": "Cocoa",
+        "B": "Sugarcane",
+        "C": "Groundnut",
+        "D": "Cotton"
+      },
+      "correct_answer": "A",
+      "explanation": "Cocoa is the dominant cash crop of southwestern Nigeria (states like Ondo, Ogun, Cross River). Groundnut is associated with the north; cotton with the middle belt."
+    },
+    {
+      "id": 63,
+      "topic": "Agriculture",
+      "difficulty": "medium",
+      "question": "The Green Revolution refers to:",
+      "options": {
+        "A": "higher food output from improved seeds and fertilizers",
+        "B": "the planting of trees to replace those that were cut down",
+        "C": "farming without the use of any chemicals",
+        "D": "the protection of the natural environment"
+      },
+      "correct_answer": "A",
+      "explanation": "The Green Revolution (1960s-70s) transformed agriculture in developing countries through high-yield crop varieties, chemical fertilizers, pesticides, and irrigation, dramatically increasing food production."
+    },
+    {
+      "id": 64,
+      "topic": "Agriculture",
+      "difficulty": "medium",
+      "question": "Crop rotation is the practice of:",
+      "options": {
+        "A": "growing different crops in turn on the same land",
+        "B": "rotating the direction of plowing",
+        "C": "using different farmers in different seasons",
+        "D": "growing the same crop repeatedly"
+      },
+      "correct_answer": "A",
+      "explanation": "Crop rotation grows different crops in sequence on the same land. It prevents nutrient depletion, controls pests and diseases, and maintains soil health. Including legumes fixes atmospheric nitrogen."
+    },
+    {
+      "id": 65,
+      "topic": "Natural Resources",
+      "difficulty": "medium",
+      "question": "Nigeria's most important mineral resource and main source of foreign exchange is:",
+      "options": {
+        "A": "Crude oil (petroleum)",
+        "B": "Coal",
+        "C": "Iron ore",
+        "D": "Limestone"
+      },
+      "correct_answer": "A",
+      "explanation": "Crude oil (petroleum) is Nigeria's most valuable mineral resource, accounting for about 90% of export earnings and a significant portion of government revenue."
+    },
+    {
+      "id": 66,
+      "topic": "Natural Resources",
+      "difficulty": "medium",
+      "question": "Nigeria's coal deposits are found mainly in:",
+      "options": {
+        "A": "Lagos State",
+        "B": "Kano State",
+        "C": "Rivers State",
+        "D": "Enugu and Kogi States"
+      },
+      "correct_answer": "D",
+      "explanation": "Nigeria's coal reserves are primarily located in Enugu State (Enugu coalfields) and Kogi State (Okaba coalfields). Enugu was historically Nigeria's coal capital."
+    },
+    {
+      "id": 67,
+      "topic": "Natural Resources",
+      "difficulty": "medium",
+      "question": "The largest producer of crude oil in Africa is:",
+      "options": {
+        "A": "Algeria",
+        "B": "Angola",
+        "C": "Nigeria",
+        "D": "Libya"
+      },
+      "correct_answer": "C",
+      "explanation": "Nigeria is Africa's largest oil producer and one of the world's top oil exporters. Nigeria's oil is found mainly in the Niger Delta region."
+    },
+    {
+      "id": 68,
+      "topic": "Natural Resources",
+      "difficulty": "medium",
+      "question": "Renewable energy sources include all of the following EXCEPT:",
+      "options": {
+        "A": "Natural gas",
+        "B": "Wind energy",
+        "C": "Solar energy",
+        "D": "Hydroelectric power"
+      },
+      "correct_answer": "A",
+      "explanation": "Natural gas is a fossil fuel and therefore non-renewable. Solar, wind, hydroelectric, geothermal, and tidal energy are all renewable energy sources."
+    },
+    {
+      "id": 69,
+      "topic": "Natural Resources",
+      "difficulty": "medium",
+      "question": "The Kainji Dam on the River Niger was built primarily for:",
+      "options": {
+        "A": "flood control",
+        "B": "irrigation",
+        "C": "hydroelectric power",
+        "D": "drinking water supply"
+      },
+      "correct_answer": "C",
+      "explanation": "The Kainji Dam (completed 1968) is Nigeria's first and largest hydroelectric dam, primarily built for electricity generation. It also facilitates navigation and controls flooding."
+    },
+    {
+      "id": 70,
+      "topic": "Natural Resources",
+      "difficulty": "medium",
+      "question": "Environmental problems associated with oil extraction in the Niger Delta include:",
+      "options": {
+        "A": "desertification",
+        "B": "deforestation and soil erosion only",
+        "C": "oil spills and gas flaring",
+        "D": "increased rainfall"
+      },
+      "correct_answer": "C",
+      "explanation": "Oil extraction in the Niger Delta has caused devastating environmental problems: oil spills contaminating water and farmland, gas flaring causing acid rain, air pollution, and destruction of mangroves and fisheries."
+    },
+    {
+      "id": 71,
+      "topic": "Industry",
+      "difficulty": "medium",
+      "question": "Heavy industries are characterized by:",
+      "options": {
+        "A": "labor-intensive small workshops",
+        "B": "service sector activities",
+        "C": "large-scale production of goods such as steel",
+        "D": "small-scale production of consumer goods"
+      },
+      "correct_answer": "C",
+      "explanation": "Heavy industries process large quantities of raw materials to produce basic goods (steel, cement, chemicals, petroleum products) using large capital investments and advanced technology."
+    },
+    {
+      "id": 72,
+      "topic": "Industry",
+      "difficulty": "medium",
+      "question": "The location of industries is influenced by all of the following EXCEPT:",
+      "options": {
+        "A": "the nationality of the factory owner",
+        "B": "access to markets",
+        "C": "availability of labor",
+        "D": "proximity to raw materials"
+      },
+      "correct_answer": "A",
+      "explanation": "Industrial location is determined by economic factors: raw material availability, energy, labor, transport, markets, government policy, and capital. The nationality of the owner is not a locational factor."
+    },
+    {
+      "id": 73,
+      "topic": "Industry",
+      "difficulty": "medium",
+      "question": "Ajaokuta Steel Mill in Kogi State was established to:",
+      "options": {
+        "A": "produce petroleum products",
+        "B": "produce steel",
+        "C": "manufacture textiles",
+        "D": "refine gold"
+      },
+      "correct_answer": "B",
+      "explanation": "The Ajaokuta Steel Mill was planned to use iron ore from Itakpe (Kogi State) and coal from Okaba to produce steel, but the project has faced persistent challenges and has not operated at full capacity."
+    },
+    {
+      "id": 74,
+      "topic": "Transport and Communication",
+      "difficulty": "medium",
+      "question": "The River Niger is navigable for much of its length and is important for:",
+      "options": {
+        "A": "generating electricity only",
+        "B": "deep-sea shipping",
+        "C": "transport of goods and people",
+        "D": "irrigation in the south only"
+      },
+      "correct_answer": "C",
+      "explanation": "The River Niger and its tributaries serve as important inland waterways for the transportation of goods and people in Nigeria and other West African countries."
+    },
+    {
+      "id": 75,
+      "topic": "Transport and Communication",
+      "difficulty": "medium",
+      "question": "The main advantage of air transport over other modes of transport is its:",
+      "options": {
+        "A": "ability to carry large volumes of heavy goods",
+        "B": "speed",
+        "C": "accessibility to all areas",
+        "D": "low cost"
+      },
+      "correct_answer": "B",
+      "explanation": "Air transport's main advantage is its speed — it is by far the fastest mode of transport, especially for long distances. Its main disadvantage is high cost and limited accessibility."
+    },
+    {
+      "id": 76,
+      "topic": "Rivers and Water Bodies",
+      "difficulty": "medium",
+      "question": "The River Niger originates from:",
+      "options": {
+        "A": "the Tibesti Mountains in Chad",
+        "B": "Mount Cameroon",
+        "C": "the Atlas Mountains in Morocco",
+        "D": "the Futa Jallon Highlands"
+      },
+      "correct_answer": "D",
+      "explanation": "The River Niger rises in the Futa Jallon Highlands of Guinea, flows northeast into Mali, then turns southeast through Niger and Nigeria before emptying into the Gulf of Guinea."
+    },
+    {
+      "id": 77,
+      "topic": "Rivers and Water Bodies",
+      "difficulty": "medium",
+      "question": "The River Niger enters the sea through the:",
+      "options": {
+        "A": "Gulf of Benin",
+        "B": "Niger Delta",
+        "C": "Atlantic Ocean at Liberia",
+        "D": "Bight of Benin at Lagos"
+      },
+      "correct_answer": "B",
+      "explanation": "The River Niger empties into the Atlantic Ocean through the vast Niger Delta (in the Gulf of Guinea) in southern Nigeria, forming one of the world's largest river deltas."
+    },
+    {
+      "id": 78,
+      "topic": "Rivers and Water Bodies",
+      "difficulty": "medium",
+      "question": "Lake Chad is important to West Africa because:",
+      "options": {
+        "A": "it supports fishing and farming",
+        "B": "it provides hydroelectric power",
+        "C": "it produces oil",
+        "D": "it is a major shipping route"
+      },
+      "correct_answer": "A",
+      "explanation": "Lake Chad (bordered by Nigeria, Niger, Chad, Cameroon) is vital for fresh water supply, fishing, and irrigation for tens of millions of people. Tragically, it has shrunk dramatically due to climate change and over-use."
+    },
+    {
+      "id": 79,
+      "topic": "Rivers and Water Bodies",
+      "difficulty": "medium",
+      "question": "The shrinking of Lake Chad is mainly caused by:",
+      "options": {
+        "A": "increasing rainfall",
+        "B": "pollution of the water by crude oil",
+        "C": "earthquakes",
+        "D": "low rainfall and overuse of its water"
+      },
+      "correct_answer": "D",
+      "explanation": "Lake Chad has shrunk to about 10% of its 1960s size due to reduced rainfall (climate change) and massive water withdrawals for irrigation. It is one of the world's worst environmental disasters."
+    },
+    {
+      "id": 80,
+      "topic": "Erosion and Degradation",
+      "difficulty": "medium",
+      "question": "Desertification is the process by which:",
+      "options": {
+        "A": "sand dunes form in coastal areas",
+        "B": "deserts expand naturally due to climate change alone",
+        "C": "fertile land gradually becomes desert",
+        "D": "rivers dry up in summer"
+      },
+      "correct_answer": "C",
+      "explanation": "Desertification is the degradation of land in semi-arid and dry sub-humid areas caused by climatic variations and human activities (overgrazing, deforestation, over-cultivation), turning productive land into desert."
+    },
+    {
+      "id": 81,
+      "topic": "Erosion and Degradation",
+      "difficulty": "medium",
+      "question": "Gully erosion is the most severe form of water erosion and is characterized by:",
+      "options": {
+        "A": "coastal erosion by waves",
+        "B": "wind removing fine particles from the surface",
+        "C": "deep channels cut by running water",
+        "D": "a thin layer of soil removed uniformly from the surface"
+      },
+      "correct_answer": "C",
+      "explanation": "Gully erosion involves the formation of deep, steep-sided channels cut by concentrated runoff. It is the most destructive form of water erosion and is widespread in southeastern Nigeria (Anambra, Enugu, Imo)."
+    },
+    {
+      "id": 82,
+      "topic": "Erosion and Degradation",
+      "difficulty": "medium",
+      "question": "Contour ploughing as a soil conservation method involves:",
+      "options": {
+        "A": "applying chemical fertilizers to prevent erosion",
+        "B": "ploughing straight down the slope",
+        "C": "ploughing across the slope",
+        "D": "leaving the land bare to dry out"
+      },
+      "correct_answer": "C",
+      "explanation": "Contour ploughing follows the natural contour lines across a slope, creating ridges that act as barriers to slow runoff and reduce soil erosion."
+    },
+    {
+      "id": 83,
+      "topic": "Geomorphology - Rocks",
+      "difficulty": "medium",
+      "question": "Igneous rocks are formed by:",
+      "options": {
+        "A": "the accumulation and compaction of sediment",
+        "B": "the chemical precipitation of minerals from water",
+        "C": "the transformation of existing rocks by heat and pressure",
+        "D": "cooling and hardening of magma"
+      },
+      "correct_answer": "D",
+      "explanation": "Igneous rocks (Latin: 'fire') form when molten magma cools and solidifies. Intrusive igneous rocks (e.g., granite) cool slowly underground; extrusive (e.g., basalt) cool quickly at the surface."
+    },
+    {
+      "id": 84,
+      "topic": "Geomorphology - Rocks",
+      "difficulty": "medium",
+      "question": "Sedimentary rocks are formed by:",
+      "options": {
+        "A": "cooling of molten magma",
+        "B": "compaction of layers of sediment",
+        "C": "volcanic eruption",
+        "D": "heat and pressure transformation of existing rocks"
+      },
+      "correct_answer": "B",
+      "explanation": "Sedimentary rocks form when layers of sediment (fragments, organic material, or chemical precipitates) are compacted and cemented over time. Examples: sandstone, limestone, shale."
+    },
+    {
+      "id": 85,
+      "topic": "Geomorphology - Rocks",
+      "difficulty": "medium",
+      "question": "Metamorphic rocks are formed by:",
+      "options": {
+        "A": "the action of heat and pressure on rocks",
+        "B": "erosion and deposition",
+        "C": "sedimentation and compaction",
+        "D": "cooling and solidification of magma"
+      },
+      "correct_answer": "A",
+      "explanation": "Metamorphic rocks form when existing rocks are transformed by extreme heat and/or pressure without melting. Examples: marble (from limestone), quartzite (from sandstone), schist (from shale)."
+    },
+    {
+      "id": 86,
+      "topic": "Plate Tectonics",
+      "difficulty": "medium",
+      "question": "The theory of plate tectonics states that the Earth's crust is divided into:",
+      "options": {
+        "A": "three fixed continental masses",
+        "B": "one large continuous plate",
+        "C": "two hemispheres",
+        "D": "several large moving plates"
+      },
+      "correct_answer": "D",
+      "explanation": "The theory of plate tectonics holds that the Earth's lithosphere is divided into rigid plates that move due to convection currents in the mantle, causing earthquakes, volcanoes, and mountain building."
+    },
+    {
+      "id": 87,
+      "topic": "Plate Tectonics",
+      "difficulty": "medium",
+      "question": "When two continental plates collide, they typically form:",
+      "options": {
+        "A": "Volcanic islands",
+        "B": "Rift valleys",
+        "C": "Ocean trenches",
+        "D": "Fold mountains"
+      },
+      "correct_answer": "D",
+      "explanation": "When two continental plates converge and collide, neither can subduct, so the crust buckles upward to form fold mountain ranges. The Himalayas were formed by the collision of the Indian and Eurasian plates."
+    },
+    {
+      "id": 88,
+      "topic": "Plate Tectonics",
+      "difficulty": "medium",
+      "question": "The 'Ring of Fire' around the Pacific Ocean is an area known for:",
+      "options": {
+        "A": "extreme cold temperatures",
+        "B": "the highest rainfall in the world",
+        "C": "volcanoes and earthquakes",
+        "D": "major ocean currents"
+      },
+      "correct_answer": "C",
+      "explanation": "The 'Ring of Fire' is a zone of intense tectonic activity around the Pacific Ocean, accounting for about 75% of the world's volcanoes and 90% of earthquakes due to plate subduction and collisions."
+    },
+    {
+      "id": 89,
+      "topic": "Ocean Currents",
+      "difficulty": "medium",
+      "question": "The Benguela Current along the west coast of southern Africa is a:",
+      "options": {
+        "A": "warm current that brings heavy rainfall",
+        "B": "cold current that makes the coast dry",
+        "C": "warm ocean current",
+        "D": "neutral current with no climatic effect"
+      },
+      "correct_answer": "B",
+      "explanation": "The Benguela is a cold ocean current flowing northward along the west coast of southern Africa. It brings cool, dry conditions and is responsible for the Namib Desert's coastal location."
+    },
+    {
+      "id": 90,
+      "topic": "Ocean Currents",
+      "difficulty": "medium",
+      "question": "Cold ocean currents generally affect adjacent coastal climates by:",
+      "options": {
+        "A": "lowering temperature and reducing rainfall",
+        "B": "increasing temperature and rainfall",
+        "C": "causing tropical storms",
+        "D": "increasing the humidity and rainfall of the coast"
+      },
+      "correct_answer": "A",
+      "explanation": "Cold ocean currents cool adjacent coastal air, stabilizing it and reducing convection. This results in lower temperatures, fog, and dry conditions (as warm air holds more moisture than cold air)."
+    },
+    {
+      "id": 91,
+      "topic": "World Geography",
+      "difficulty": "medium",
+      "question": "The Amazon River Basin (Amazon Rainforest) is located primarily in:",
+      "options": {
+        "A": "Southeast Asia",
+        "B": "Central America",
+        "C": "Central Africa",
+        "D": "South America"
+      },
+      "correct_answer": "D",
+      "explanation": "The Amazon Rainforest is the world's largest tropical rainforest, located mainly in Brazil in South America. The Amazon River is the world's largest river by discharge."
+    },
+    {
+      "id": 92,
+      "topic": "World Geography",
+      "difficulty": "medium",
+      "question": "The Sahara Desert, the world's largest hot desert, is located in:",
+      "options": {
+        "A": "North Africa",
+        "B": "Central Asia",
+        "C": "Middle East",
+        "D": "Southern Africa"
+      },
+      "correct_answer": "A",
+      "explanation": "The Sahara Desert spans approximately 9.2 million km² across North Africa, covering countries including Algeria, Libya, Egypt, Sudan, Niger, Mali, and others."
+    },
+    {
+      "id": 93,
+      "topic": "World Geography",
+      "difficulty": "medium",
+      "question": "The highest mountain in Africa is:",
+      "options": {
+        "A": "Mount Kenya",
+        "B": "Drakensberg",
+        "C": "Ruwenzori",
+        "D": "Mount Kilimanjaro"
+      },
+      "correct_answer": "D",
+      "explanation": "Mount Kilimanjaro in Tanzania (5,895m) is the highest mountain in Africa. It is a dormant volcano and the world's highest free-standing mountain."
+    },
+    {
+      "id": 94,
+      "topic": "World Geography",
+      "difficulty": "medium",
+      "question": "The longest river in the world is the:",
+      "options": {
+        "A": "Mississippi",
+        "B": "Congo",
+        "C": "Amazon",
+        "D": "Nile"
+      },
+      "correct_answer": "D",
+      "explanation": "The Nile River (approximately 6,650 km) is generally considered the world's longest river, flowing northward through northeastern Africa into the Mediterranean Sea."
+    },
+    {
+      "id": 95,
+      "topic": "World Geography",
+      "difficulty": "medium",
+      "question": "The world's largest ocean is the:",
+      "options": {
+        "A": "Pacific Ocean",
+        "B": "Indian Ocean",
+        "C": "Arctic Ocean",
+        "D": "Atlantic Ocean"
+      },
+      "correct_answer": "A",
+      "explanation": "The Pacific Ocean is the world's largest and deepest ocean, covering approximately 165 million km² — larger than all the world's land area combined."
+    },
+    {
+      "id": 96,
+      "topic": "Environmental Issues",
+      "difficulty": "medium",
+      "question": "The greenhouse effect refers to:",
+      "options": {
+        "A": "the trapping of heat by gases in the atmosphere",
+        "B": "the destruction of the ozone layer by gases",
+        "C": "growing plants in glass houses",
+        "D": "the cooling of the Earth's surface"
+      },
+      "correct_answer": "A",
+      "explanation": "The greenhouse effect occurs when greenhouse gases (CO₂, methane, water vapour) in the atmosphere absorb and re-radiate heat, warming the Earth's surface — like glass in a greenhouse."
+    },
+    {
+      "id": 97,
+      "topic": "Environmental Issues",
+      "difficulty": "medium",
+      "question": "Global warming is primarily caused by increased concentrations of:",
+      "options": {
+        "A": "Nitrogen and Oxygen",
+        "B": "Water vapor from oceans",
+        "C": "carbon dioxide from burning fuels",
+        "D": "Ozone in the troposphere"
+      },
+      "correct_answer": "C",
+      "explanation": "Global warming is primarily caused by the burning of fossil fuels (coal, oil, gas) which releases CO₂ and other greenhouse gases, enhancing the greenhouse effect and raising global temperatures."
+    },
+    {
+      "id": 98,
+      "topic": "Environmental Issues",
+      "difficulty": "medium",
+      "question": "Acid rain is caused by:",
+      "options": {
+        "A": "increased CO₂ in the atmosphere",
+        "B": "deforestation",
+        "C": "sulphur dioxide and nitrogen oxides",
+        "D": "ozone depletion"
+      },
+      "correct_answer": "C",
+      "explanation": "Acid rain forms when sulfur dioxide (from burning coal and oil) and nitrogen oxides (from vehicle exhausts) react with water in the atmosphere to form sulfuric and nitric acids."
+    },
+    {
+      "id": 99,
+      "topic": "Environmental Issues",
+      "difficulty": "medium",
+      "question": "The main cause of ozone layer depletion is:",
+      "options": {
+        "A": "carbon dioxide emissions",
+        "B": "chlorofluorocarbons (CFCs)",
+        "C": "methane from livestock",
+        "D": "sulfur dioxide from factories"
+      },
+      "correct_answer": "B",
+      "explanation": "CFCs (chlorofluorocarbons) released from refrigerators, aerosol sprays, and industrial processes break down in the stratosphere, releasing chlorine atoms that catalytically destroy ozone molecules."
+    },
+    {
+      "id": 100,
+      "topic": "Environmental Issues",
+      "difficulty": "medium",
+      "question": "Sustainable development means:",
+      "options": {
+        "A": "preserving all natural resources untouched",
+        "B": "maximizing current resource use for economic growth",
+        "C": "using resources without harming future generations",
+        "D": "developing only renewable energy sources"
+      },
+      "correct_answer": "C",
+      "explanation": "Sustainable development (Brundtland, 1987) balances economic development, social equity, and environmental protection so that current use of resources does not compromise future generations' needs."
+    },
+    {
+      "id": 101,
+      "topic": "Wind Systems",
+      "difficulty": "medium",
+      "question": "The trade winds in the Northern Hemisphere blow from the:",
+      "options": {
+        "A": "northeast",
+        "B": "southeast",
+        "C": "northwest",
+        "D": "southwest"
+      },
+      "correct_answer": "A",
+      "explanation": "In the Northern Hemisphere, trade winds blow from the northeast (northeast trade winds) toward the equatorial low pressure belt. In the Southern Hemisphere, they blow from the southeast."
+    },
+    {
+      "id": 102,
+      "topic": "Wind Systems",
+      "difficulty": "medium",
+      "question": "Monsoon winds in West Africa are characterized by:",
+      "options": {
+        "A": "moist south-westerly winds that bring rain",
+        "B": "equatorial calms",
+        "C": "westerly winds all year",
+        "D": "cold dry winds blowing from the northeast all year"
+      },
+      "correct_answer": "A",
+      "explanation": "West Africa experiences a monsoon pattern: moisture-laden southwest winds (from the Atlantic) during the wet season, and dry northeast Harmattan winds during the dry season."
+    },
+    {
+      "id": 103,
+      "topic": "Wind Systems",
+      "difficulty": "medium",
+      "question": "A land breeze blows:",
+      "options": {
+        "A": "from the land to the sea at night",
+        "B": "from the sea to the land during the day",
+        "C": "from the sea to the land at night",
+        "D": "from the land to the sea during the day"
+      },
+      "correct_answer": "A",
+      "explanation": "At night, land cools faster than the sea, creating high pressure over land. Air flows from this high pressure (land) to the low pressure over the warmer sea — a land breeze."
+    },
+    {
+      "id": 104,
+      "topic": "Wind Systems",
+      "difficulty": "medium",
+      "question": "A sea breeze blows:",
+      "options": {
+        "A": "from the land to the sea at night",
+        "B": "from the sea to the land during the day",
+        "C": "from the land to the sea during the day",
+        "D": "from the sea to the land at night"
+      },
+      "correct_answer": "B",
+      "explanation": "During the day, land heats up faster than the sea, creating low pressure over land. Cooler sea air flows toward this low pressure — a sea breeze blowing from sea to land."
+    },
+    {
+      "id": 105,
+      "topic": "Humidity and Precipitation",
+      "difficulty": "medium",
+      "question": "Relative humidity is defined as:",
+      "options": {
+        "A": "water vapour in the air as a percentage of the maximum possible",
+        "B": "the total amount of rain that falls in one year",
+        "C": "the temperature at which the water vapour in the air begins to condense",
+        "D": "the actual mass of water vapour in a cubic metre of air"
+      },
+      "correct_answer": "A",
+      "explanation": "Relative humidity (RH) = (Actual water vapour content ÷ Maximum water vapour capacity at same temperature) × 100%. 100% RH means the air is saturated."
+    },
+    {
+      "id": 106,
+      "topic": "Humidity and Precipitation",
+      "difficulty": "medium",
+      "question": "The dew point is:",
+      "options": {
+        "A": "the maximum temperature of a day",
+        "B": "the minimum humidity level",
+        "C": "the temperature at which air becomes saturated",
+        "D": "the temperature at which rain begins to fall"
+      },
+      "correct_answer": "C",
+      "explanation": "The dew point is the temperature at which air is cooled to 100% relative humidity, causing water vapour to condense into dew, fog, or clouds."
+    },
+    {
+      "id": 107,
+      "topic": "Humidity and Precipitation",
+      "difficulty": "medium",
+      "question": "Precipitation occurs when:",
+      "options": {
+        "A": "wind speed exceeds 100 km/h",
+        "B": "air pressure increases suddenly",
+        "C": "water droplets in clouds become too heavy",
+        "D": "the temperature of the air rises above 35°C"
+      },
+      "correct_answer": "C",
+      "explanation": "Precipitation (rain, snow, hail) occurs when water droplets or ice crystals in clouds grow large enough (through condensation and coalescence) to overcome air resistance and fall to the ground."
+    },
+    {
+      "id": 108,
+      "topic": "River Systems",
+      "difficulty": "medium",
+      "question": "The upper course of a river is characterized by:",
+      "options": {
+        "A": "delta formation and deposition",
+        "B": "steep slopes and V-shaped valleys",
+        "C": "braiding and low velocity",
+        "D": "wide, flat valley with meandering channels"
+      },
+      "correct_answer": "B",
+      "explanation": "In the upper course, steep gradients give rivers high velocity and erosive power, cutting narrow, V-shaped valleys through vertical (downward) erosion. Features include rapids, waterfalls, and gorges."
+    },
+    {
+      "id": 109,
+      "topic": "River Systems",
+      "difficulty": "medium",
+      "question": "In the lower course of a river, the dominant process is:",
+      "options": {
+        "A": "deposition",
+        "B": "waterfall formation",
+        "C": "downcutting",
+        "D": "vertical erosion"
+      },
+      "correct_answer": "A",
+      "explanation": "In the lower course, the gradient is gentle, velocity is reduced, and the river deposits its load. Features include meanders, floodplains, oxbow lakes, and deltas."
+    },
+    {
+      "id": 110,
+      "topic": "River Systems",
+      "difficulty": "medium",
+      "question": "A flood plain is:",
+      "options": {
+        "A": "the area of land where two or more rivers join",
+        "B": "a waterfall",
+        "C": "a steep-sided river valley",
+        "D": "the flat land beside a river in its lower course"
+      },
+      "correct_answer": "D",
+      "explanation": "A floodplain is the flat, low-lying area alongside a river, formed by sediment deposited during periodic flooding. Floodplains have fertile soils but are susceptible to regular flooding."
+    },
+    {
+      "id": 111,
+      "topic": "Glaciation",
+      "difficulty": "medium",
+      "question": "A glacier is:",
+      "options": {
+        "A": "a frozen lake",
+        "B": "a river that freezes in winter",
+        "C": "a slowly moving mass of ice",
+        "D": "a fast-moving tropical river"
+      },
+      "correct_answer": "C",
+      "explanation": "A glacier is a large, slowly moving mass of ice that forms over many years as compacted snow accumulates. Glaciers can erode and transport vast quantities of rock."
+    },
+    {
+      "id": 112,
+      "topic": "Glaciation",
+      "difficulty": "medium",
+      "question": "A U-shaped valley is formed by:",
+      "options": {
+        "A": "coastal erosion",
+        "B": "river erosion in the upper course",
+        "C": "wind erosion",
+        "D": "glacial erosion"
+      },
+      "correct_answer": "D",
+      "explanation": "Glaciers erode V-shaped river valleys into U-shaped (glacial trough) valleys through abrasion and plucking. The glacier widens and deepens the valley floor."
+    },
+    {
+      "id": 113,
+      "topic": "Desert Landforms",
+      "difficulty": "medium",
+      "question": "A sand dune in a desert is formed by:",
+      "options": {
+        "A": "chemical weathering of sandstone",
+        "B": "wind depositing sand",
+        "C": "water deposition in dry riverbeds",
+        "D": "erosion of soft rocks by wind"
+      },
+      "correct_answer": "B",
+      "explanation": "Sand dunes are depositional landforms created when wind transports sand and deposits it where wind velocity is reduced, typically on the lee side of obstacles."
+    },
+    {
+      "id": 114,
+      "topic": "Desert Landforms",
+      "difficulty": "medium",
+      "question": "An oasis in a desert is:",
+      "options": {
+        "A": "a place where water is found in a desert",
+        "B": "a sand dune",
+        "C": "a rocky outcrop",
+        "D": "the bed of a river that has dried up"
+      },
+      "correct_answer": "A",
+      "explanation": "An oasis is a fertile area in a desert where underground water (artesian basin) naturally reaches or is accessible at the surface, allowing vegetation and human settlement."
+    },
+    {
+      "id": 115,
+      "topic": "Nigeria - Physical Geography",
+      "difficulty": "medium",
+      "question": "The highest point in Nigeria is:",
+      "options": {
+        "A": "Idanre Hills",
+        "B": "Ado Ekiti Hills",
+        "C": "Chappal Waddi",
+        "D": "Obudu Plateau"
+      },
+      "correct_answer": "C",
+      "explanation": "Chappal Waddi (2,419m) in the Gotel Mountains of Taraba State is Nigeria's highest point. It is sometimes called 'Mountain of Death' by local communities."
+    },
+    {
+      "id": 116,
+      "topic": "Nigeria - Physical Geography",
+      "difficulty": "medium",
+      "question": "The largest river entirely within Nigeria is the:",
+      "options": {
+        "A": "River Niger",
+        "B": "River Gongola",
+        "C": "River Benue",
+        "D": "River Kaduna"
+      },
+      "correct_answer": "D",
+      "explanation": "The River Kaduna is entirely within Nigeria, flowing through Kaduna State before joining the Niger. The Niger and Benue enter Nigeria from neighbouring countries."
+    },
+    {
+      "id": 117,
+      "topic": "Nigeria - Physical Geography",
+      "difficulty": "medium",
+      "question": "Nigeria shares its longest border with which country?",
+      "options": {
+        "A": "Cameroon",
+        "B": "Niger Republic",
+        "C": "Chad",
+        "D": "Benin Republic"
+      },
+      "correct_answer": "A",
+      "explanation": "Nigeria shares its longest land border with Cameroon to the east (about 1,975 km), followed by Niger to the north (about 1,608 km), Benin to the west and Chad to the northeast."
+    },
+    {
+      "id": 118,
+      "topic": "Nigeria - Physical Geography",
+      "difficulty": "medium",
+      "question": "The Benue Trough is a major geographical feature in Nigeria formed by:",
+      "options": {
+        "A": "the sinking of land along faults",
+        "B": "glacial action",
+        "C": "wind erosion",
+        "D": "volcanic activity near the coast"
+      },
+      "correct_answer": "A",
+      "explanation": "The Benue Trough is a rift valley formed by tectonic faulting, occupied by the River Benue. It is an important agricultural zone and separates southern Nigeria from the north."
+    },
+    {
+      "id": 119,
+      "topic": "Nigeria - Human Geography",
+      "difficulty": "medium",
+      "question": "The most densely populated city in Nigeria and one of the largest in Africa is:",
+      "options": {
+        "A": "Lagos",
+        "B": "Kano",
+        "C": "Port Harcourt",
+        "D": "Abuja"
+      },
+      "correct_answer": "A",
+      "explanation": "Lagos is Nigeria's largest city and economic capital, with an estimated population of 15-20 million in the metropolitan area, making it one of Africa's largest megacities."
+    },
+    {
+      "id": 120,
+      "topic": "Nigeria - Human Geography",
+      "difficulty": "medium",
+      "question": "Abuja became Nigeria's federal capital city (FCT) in:",
+      "options": {
+        "A": "1960",
+        "B": "1991",
+        "C": "1970",
+        "D": "1999"
+      },
+      "correct_answer": "B",
+      "explanation": "The capital was officially moved from Lagos to Abuja in December 1991, though Abuja had been designated as the future capital since 1976. It was chosen for its central location and neutrality."
+    },
+    {
+      "id": 121,
+      "topic": "Africa - Physical and Human Geography",
+      "difficulty": "medium",
+      "question": "The Congo Basin in Central Africa is notable for:",
+      "options": {
+        "A": "its extensive grasslands",
+        "B": "being the highest plateau in Africa",
+        "C": "being a large desert",
+        "D": "its large tropical rainforest"
+      },
+      "correct_answer": "D",
+      "explanation": "The Congo Basin (in DRC) contains Africa's largest tropical rainforest — second only to the Amazon globally — and the Congo River, Africa's deepest and second longest river."
+    },
+    {
+      "id": 122,
+      "topic": "Africa - Physical and Human Geography",
+      "difficulty": "medium",
+      "question": "The Great Rift Valley in East Africa stretches from:",
+      "options": {
+        "A": "Somalia to Madagascar",
+        "B": "Ethiopia to Mozambique",
+        "C": "Morocco to Nigeria",
+        "D": "Egypt to South Africa"
+      },
+      "correct_answer": "B",
+      "explanation": "The Great Rift Valley runs from the Afar Triangle (Ethiopia/Eritrea) through Kenya, Tanzania, and Malawi to Mozambique. It contains numerous lakes (Tanganyika, Malawi, Victoria) and is tectonically active."
+    },
+    {
+      "id": 123,
+      "topic": "Hydrology",
+      "difficulty": "medium",
+      "question": "The water table refers to:",
+      "options": {
+        "A": "the surface of a lake or river",
+        "B": "the amount of annual rainfall",
+        "C": "the upper level of water in the ground",
+        "D": "the depth of water in a river channel"
+      },
+      "correct_answer": "C",
+      "explanation": "The water table is the upper boundary of the zone of saturation in the ground where all pore spaces are filled with groundwater. Wells must be dug below the water table."
+    },
+    {
+      "id": 124,
+      "topic": "Hydrology",
+      "difficulty": "medium",
+      "question": "The hydrological cycle (water cycle) is driven primarily by:",
+      "options": {
+        "A": "ocean currents",
+        "B": "Earth's rotation",
+        "C": "wind",
+        "D": "energy from the sun"
+      },
+      "correct_answer": "D",
+      "explanation": "The water cycle is driven by solar energy (evaporating water) and gravity (causing condensation, precipitation, and runoff). It continuously circulates water through the atmosphere, land, and oceans."
+    },
+    {
+      "id": 125,
+      "topic": "Hydrology",
+      "difficulty": "medium",
+      "question": "Infiltration in the hydrological cycle refers to:",
+      "options": {
+        "A": "rainfall running off the surface into streams",
+        "B": "water being taken up by plant roots",
+        "C": "water evaporating from the soil",
+        "D": "water soaking into the ground"
+      },
+      "correct_answer": "D",
+      "explanation": "Infiltration is the process by which water on the ground surface enters the soil. Infiltration rate depends on soil type, vegetation cover, and soil moisture content."
+    },
+    {
+      "id": 126,
+      "topic": "Climate Classification",
+      "difficulty": "medium",
+      "question": "The Mediterranean climate is characterized by:",
+      "options": {
+        "A": "hot, wet summers and cold, dry winters",
+        "B": "uniform rainfall throughout the year",
+        "C": "extreme cold and drought",
+        "D": "hot, dry summers and cool, wet winters"
+      },
+      "correct_answer": "D",
+      "explanation": "The Mediterranean climate (found around the Mediterranean Sea, California, South Africa) has hot, dry summers when the subtropical high dominates, and mild, wet winters when westerlies bring rain."
+    },
+    {
+      "id": 127,
+      "topic": "Climate Classification",
+      "difficulty": "medium",
+      "question": "The Savanna (Tropical wet-dry) climate has:",
+      "options": {
+        "A": "rainfall throughout the year",
+        "B": "cold winters and hot summers",
+        "C": "permanent drought conditions",
+        "D": "a wet season and a dry season"
+      },
+      "correct_answer": "D",
+      "explanation": "The Savanna climate has two distinct seasons: a wet season (when the ITCZ brings rainfall) and a long dry season. Temperatures remain high (25-35°C) throughout the year."
+    },
+    {
+      "id": 128,
+      "topic": "Climate Classification",
+      "difficulty": "medium",
+      "question": "The Tundra climate is found in:",
+      "options": {
+        "A": "tropical lowlands",
+        "B": "very cold Arctic regions",
+        "C": "Mediterranean coastal areas",
+        "D": "tropical highlands"
+      },
+      "correct_answer": "B",
+      "explanation": "The Tundra climate occurs in Arctic and Antarctic regions with long, extremely cold winters, very short summers (temperatures briefly exceeding 0°C), minimal precipitation, and permafrost."
+    },
+    {
+      "id": 129,
+      "topic": "Geomorphology - Karst",
+      "difficulty": "medium",
+      "question": "Karst topography is associated with:",
+      "options": {
+        "A": "glacial deposits",
+        "B": "coastal erosion",
+        "C": "volcanic rocks",
+        "D": "limestone"
+      },
+      "correct_answer": "D",
+      "explanation": "Karst is the landscape formed by the dissolution of soluble rocks (mainly limestone/carboniferous limestone) by slightly acidic rainwater (carbonic acid), creating sinkholes, caves, and underground drainage."
+    },
+    {
+      "id": 130,
+      "topic": "Geomorphology - Karst",
+      "difficulty": "medium",
+      "question": "A stalactite is a feature formed in caves by:",
+      "options": {
+        "A": "ice forming on cave walls",
+        "B": "calcium carbonate from dripping water",
+        "C": "wind depositing dust on cave floors",
+        "D": "water erosion carving downward"
+      },
+      "correct_answer": "B",
+      "explanation": "Stalactites (hanging from the ceiling, mnemonic: hold 'tight') form as calcium carbonate is deposited by dripping groundwater in limestone caves. Stalagmites grow upward from the floor."
+    },
+    {
+      "id": 131,
+      "topic": "Fisheries",
+      "difficulty": "medium",
+      "question": "Nigeria's fishing industry is most developed in the:",
+      "options": {
+        "A": "desert fringe of the north",
+        "B": "inland lakes of the north",
+        "C": "forests of the southeast",
+        "D": "coastal waters of the south"
+      },
+      "correct_answer": "D",
+      "explanation": "Nigeria's fishing industry operates in coastal and offshore Atlantic waters, Niger Delta creeks, and inland waters (Niger-Benue system, Lake Chad, Kainji Lake)."
+    },
+    {
+      "id": 132,
+      "topic": "Forestry",
+      "difficulty": "medium",
+      "question": "Nigeria's forest reserves are important for all of the following EXCEPT:",
+      "options": {
+        "A": "providing habitat for wildlife",
+        "B": "supplying timber and wood products",
+        "C": "generating electricity",
+        "D": "protecting watersheds and preventing soil erosion"
+      },
+      "correct_answer": "C",
+      "explanation": "Forests provide timber, fuelwood, watershed protection, biodiversity habitat, and carbon storage. They do not directly generate electricity (though wood can be burned for energy)."
+    },
+    {
+      "id": 133,
+      "topic": "Land Use",
+      "difficulty": "medium",
+      "question": "Urban land use refers to the way in which:",
+      "options": {
+        "A": "rural agricultural land is used",
+        "B": "land in towns is used for different purposes",
+        "C": "farmland is shared among farmers in a village",
+        "D": "governments allocate forest reserves"
+      },
+      "correct_answer": "B",
+      "explanation": "Urban land use describes how different zones within cities are used: residential, commercial, industrial, recreational, transportation, and administrative zones."
+    },
+    {
+      "id": 134,
+      "topic": "Statistical Methods",
+      "difficulty": "medium",
+      "question": "A choropleth map shows:",
+      "options": {
+        "A": "differences in data by shades of colour",
+        "B": "transport routes",
+        "C": "the direction and speed of the wind",
+        "D": "elevation using contour lines"
+      },
+      "correct_answer": "A",
+      "explanation": "A choropleth map uses varying shades or colors to represent statistical data for defined areas (countries, states, counties). Darker shades typically represent higher values."
+    },
+    {
+      "id": 135,
+      "topic": "Statistical Methods",
+      "difficulty": "medium",
+      "question": "An isoline map uses:",
+      "options": {
+        "A": "arrows to show movement",
+        "B": "dots to represent quantities",
+        "C": "lines joining places of equal value",
+        "D": "proportional circles to show data"
+      },
+      "correct_answer": "C",
+      "explanation": "Isoline (isopleth) maps use lines connecting points of equal value. Examples: contour lines (equal elevation), isobars (equal pressure), isotherms (equal temperature), isohyets (equal rainfall)."
+    },
+    {
+      "id": 136,
+      "topic": "Trade and Commerce",
+      "difficulty": "medium",
+      "question": "Nigeria's main trading partners for oil exports include:",
+      "options": {
+        "A": "India, Spain and the United States",
+        "B": "Only African countries",
+        "C": "Russia and China only",
+        "D": "Brazil and Argentina"
+      },
+      "correct_answer": "A",
+      "explanation": "Nigeria exports crude oil mainly to the United States, India, and European countries. China has also become an increasingly important market for Nigerian oil."
+    },
+    {
+      "id": 137,
+      "topic": "Economic Geography",
+      "difficulty": "medium",
+      "question": "A free trade zone (export processing zone) is an area where:",
+      "options": {
+        "A": "goods are produced only for sale within the country",
+        "B": "firms pay reduced taxes and duties to encourage exports",
+        "C": "all goods are sold at fixed government prices",
+        "D": "only agricultural products are traded"
+      },
+      "correct_answer": "B",
+      "explanation": "Free trade zones (FTZs/EPZs) offer special tax concessions and relaxed regulations to attract foreign investment and manufacturing for export. Nigeria has established several FTZs."
+    },
+    {
+      "id": 138,
+      "topic": "Economic Geography",
+      "difficulty": "medium",
+      "question": "Tourism as an economic activity is important because it:",
+      "options": {
+        "A": "increases agricultural production",
+        "B": "earns foreign exchange and creates jobs",
+        "C": "reduces natural resource extraction",
+        "D": "reduces population growth"
+      },
+      "correct_answer": "B",
+      "explanation": "Tourism generates foreign exchange earnings, creates employment (hotels, transport, guides), stimulates infrastructure development, and can fund conservation of natural and cultural heritage."
+    },
+    {
+      "id": 139,
+      "topic": "Tropical Cyclones",
+      "difficulty": "medium",
+      "question": "Tropical cyclones (hurricanes/typhoons) are characterized by:",
+      "options": {
+        "A": "high pressure at the centre",
+        "B": "cold temperatures and slow winds",
+        "C": "anticyclonic rotation",
+        "D": "very strong winds and heavy rain"
+      },
+      "correct_answer": "D",
+      "explanation": "Tropical cyclones are intense rotating low-pressure systems forming over warm tropical oceans. They have a calm central eye surrounded by extremely strong rotating winds, heavy rainfall, and storm surges."
+    },
+    {
+      "id": 140,
+      "topic": "Plate Tectonics",
+      "difficulty": "medium",
+      "question": "The Richter scale is used to measure:",
+      "options": {
+        "A": "volcanic eruption intensity",
+        "B": "wind speed",
+        "C": "the magnitude of earthquakes",
+        "D": "tsunami height"
+      },
+      "correct_answer": "C",
+      "explanation": "The Richter scale measures the magnitude (energy released) of earthquakes. Each unit increase represents approximately 31.6 times more energy released."
+    },
+    {
+      "id": 141,
+      "topic": "Climate Change",
+      "difficulty": "medium",
+      "question": "The main consequence of global warming for coastal areas is:",
+      "options": {
+        "A": "increased snowfall",
+        "B": "increased crop yields",
+        "C": "decreased storm frequency",
+        "D": "a rise in sea level"
+      },
+      "correct_answer": "D",
+      "explanation": "Global warming causes sea levels to rise through: (1) thermal expansion of seawater as it warms, and (2) melting of glaciers and ice caps. This threatens low-lying coastal areas including parts of Nigeria's Niger Delta."
+    },
+    {
+      "id": 142,
+      "topic": "Climate Change",
+      "difficulty": "medium",
+      "question": "The Paris Agreement (2015) on climate change aimed to:",
+      "options": {
+        "A": "ban deforestation globally",
+        "B": "limit the rise in global temperature",
+        "C": "create a global carbon tax",
+        "D": "eliminate all fossil fuels by 2020"
+      },
+      "correct_answer": "B",
+      "explanation": "The Paris Agreement (2015) is an international treaty binding countries to limit global average temperature rise to well below 2°C above pre-industrial levels, with efforts to limit it to 1.5°C."
+    },
+    {
+      "id": 143,
+      "topic": "Pollution",
+      "difficulty": "medium",
+      "question": "Water pollution from industrial effluents causes all of the following EXCEPT:",
+      "options": {
+        "A": "increased rainfall",
+        "B": "contamination of drinking water",
+        "C": "death of aquatic life",
+        "D": "bioaccumulation of toxins in food chains"
+      },
+      "correct_answer": "A",
+      "explanation": "Water pollution causes aquatic biodiversity loss, contaminated drinking water, and bioaccumulation of toxins. It does not cause increased rainfall."
+    },
+    {
+      "id": 144,
+      "topic": "Pollution",
+      "difficulty": "medium",
+      "question": "Air pollution in urban areas is mainly caused by:",
+      "options": {
+        "A": "smoke from vehicles and factories",
+        "B": "ocean breezes",
+        "C": "dust from natural vegetation",
+        "D": "rainfall and humidity"
+      },
+      "correct_answer": "A",
+      "explanation": "Urban air pollution comes mainly from vehicle exhaust emissions (CO, NOₓ, particulates), industrial smoke stacks, and burning of solid waste, causing respiratory diseases and smog."
+    },
+    {
+      "id": 145,
+      "topic": "Time Zones",
+      "difficulty": "medium",
+      "question": "For every 15° of longitude, the time difference is:",
+      "options": {
+        "A": "1 hour",
+        "B": "15 minutes",
+        "C": "30 minutes",
+        "D": "2 hours"
+      },
+      "correct_answer": "A",
+      "explanation": "The Earth rotates 360° in 24 hours = 15° per hour. Therefore, every 15° of longitude corresponds to 1 hour time difference. Nigeria is in GMT+1 (1° east of Prime Meridian = 1 hour ahead)."
+    },
+    {
+      "id": 146,
+      "topic": "Time Zones",
+      "difficulty": "medium",
+      "question": "Nigeria's standard time is:",
+      "options": {
+        "A": "GMT + 2",
+        "B": "GMT + 1",
+        "C": "GMT (Greenwich Mean Time)",
+        "D": "GMT - 1"
+      },
+      "correct_answer": "B",
+      "explanation": "Nigeria operates on West Africa Time (WAT), which is GMT+1 (one hour ahead of Greenwich Mean Time), corresponding to its longitude around 3°E to 15°E."
+    },
+    {
+      "id": 147,
+      "topic": "World Trade",
+      "difficulty": "medium",
+      "question": "The WTO (World Trade Organization) is primarily responsible for:",
+      "options": {
+        "A": "settling trade disputes between nations",
+        "B": "providing aid to developing countries",
+        "C": "controlling oil prices",
+        "D": "managing global currency exchange rates"
+      },
+      "correct_answer": "A",
+      "explanation": "The WTO (est. 1995) sets and enforces rules for international trade, provides a forum for trade negotiations, and resolves disputes between member countries."
+    },
+    {
+      "id": 148,
+      "topic": "West Africa",
+      "difficulty": "medium",
+      "question": "ECOWAS (Economic Community of West African States) was established to promote:",
+      "options": {
+        "A": "economic integration in West Africa",
+        "B": "religious unity",
+        "C": "military cooperation only",
+        "D": "political union under one government"
+      },
+      "correct_answer": "A",
+      "explanation": "ECOWAS (founded 1975) promotes economic integration, free trade, free movement of peoples, and development cooperation among 15 West African member states."
+    },
+    {
+      "id": 149,
+      "topic": "West Africa",
+      "difficulty": "medium",
+      "question": "The Sahara Desert encroaches southward into the Sahel through a process called:",
+      "options": {
+        "A": "Desertification",
+        "B": "Laterisation",
+        "C": "Weathering",
+        "D": "Salinization"
+      },
+      "correct_answer": "A",
+      "explanation": "Desertification is the encroachment of desert-like conditions into formerly productive semi-arid land, driven by drought, overgrazing, deforestation, and unsustainable farming practices."
+    },
+    {
+      "id": 150,
+      "topic": "West Africa",
+      "difficulty": "medium",
+      "question": "The River Senegal and River Gambia both originate from:",
+      "options": {
+        "A": "the Futa Jallon Highlands",
+        "B": "The Atlas Mountains",
+        "C": "The Sahara Desert",
+        "D": "The Congo Basin"
+      },
+      "correct_answer": "A",
+      "explanation": "The Futa Jallon Highlands (Guinea) are often called the 'Water Tower of West Africa' as they are the source of several major rivers including the Niger, Senegal, and Gambia."
+    },
+    {
+      "id": 151,
+      "topic": "Geomorphology - Volcanoes",
+      "difficulty": "medium",
+      "question": "A composite (stratovolcano) is built up of:",
+      "options": {
+        "A": "underwater sediments",
+        "B": "only ash deposits",
+        "C": "only fluid lava flows",
+        "D": "layers of lava and ash"
+      },
+      "correct_answer": "D",
+      "explanation": "Composite (strato) volcanoes are built of alternating layers of hardened lava and pyroclastic material (ash, rocks). They are steep-sided and potentially explosive. Mount Cameroon is an example."
+    },
+    {
+      "id": 152,
+      "topic": "Geomorphology - Volcanoes",
+      "difficulty": "medium",
+      "question": "Mount Cameroon, the highest peak in West Africa (4,095m), is significant because it:",
+      "options": {
+        "A": "is a fold mountain",
+        "B": "is a glaciated mountain",
+        "C": "is an active volcano",
+        "D": "is an extinct volcano"
+      },
+      "correct_answer": "C",
+      "explanation": "Mount Cameroon (Fako) is an active stratovolcano and the highest mountain in West Africa (4,095m), located in Cameroon near the Gulf of Guinea."
+    },
+    {
+      "id": 153,
+      "topic": "Soils",
+      "difficulty": "medium",
+      "question": "Alluvial soils (alluvium) are formed by:",
+      "options": {
+        "A": "wind deposition",
+        "B": "deposits left by rivers",
+        "C": "chemical weathering of limestone",
+        "D": "volcanic ash deposits"
+      },
+      "correct_answer": "B",
+      "explanation": "Alluvial soils are deposited by rivers during floods. They are typically very fertile, fine-textured, and contain rich mineral content, making floodplains and river valleys ideal for agriculture."
+    },
+    {
+      "id": 154,
+      "topic": "Soils",
+      "difficulty": "medium",
+      "question": "Salinization of soils in irrigated areas occurs when:",
+      "options": {
+        "A": "water evaporates and leaves salt in the soil",
+        "B": "deforestation exposes soil to sunlight",
+        "C": "acid rain destroys soil structure",
+        "D": "too much rainfall washes nutrients out of the soil"
+      },
+      "correct_answer": "A",
+      "explanation": "Salinization occurs when irrigation water evaporates, leaving dissolved salts in the soil. Over time, salt accumulation makes the soil toxic to plants, a major problem in dry irrigated regions."
+    },
+    {
+      "id": 155,
+      "topic": "Africa",
+      "difficulty": "medium",
+      "question": "Which of these pairs of countries does the River Nile flow through before it reaches the Mediterranean Sea?",
+      "options": {
+        "A": "Kenya, Tanzania and Chad",
+        "B": "Sudan and Egypt",
+        "C": "Ethiopia, Somalia and Egypt",
+        "D": "Egypt and Libya"
+      },
+      "correct_answer": "B",
+      "explanation": "The White Nile and the Blue Nile meet at Khartoum in Sudan, and the river then flows through Egypt to the Mediterranean Sea."
+    },
+    {
+      "id": 156,
+      "topic": "Africa",
+      "difficulty": "medium",
+      "question": "The Aswan High Dam on the River Nile in Egypt was built primarily to:",
+      "options": {
+        "A": "provide fish farming",
+        "B": "create a naval base",
+        "C": "serve as a tourist attraction",
+        "D": "control floods and supply power"
+      },
+      "correct_answer": "D",
+      "explanation": "The Aswan High Dam (completed 1970) controls the Nile's annual floods, generates hydroelectric power (about 25% of Egypt's electricity at the time), and provides irrigation water. It created Lake Nasser."
+    },
+    {
+      "id": 157,
+      "topic": "Population Distribution",
+      "difficulty": "medium",
+      "question": "Areas of sparse population are typically found where:",
+      "options": {
+        "A": "climate and land make living difficult",
+        "B": "rivers are navigable",
+        "C": "major transportation routes exist",
+        "D": "soils are very fertile"
+      },
+      "correct_answer": "A",
+      "explanation": "Population is sparse in areas with hostile conditions: extreme cold (Arctic), extreme heat and drought (Sahara), dense rainforest, high mountains, and islands far from main centers."
+    },
+    {
+      "id": 158,
+      "topic": "Population Distribution",
+      "difficulty": "medium",
+      "question": "In Nigeria, population is most dense in:",
+      "options": {
+        "A": "only the federal capital Abuja",
+        "B": "the middle belt savanna",
+        "C": "the northeastern arid zone",
+        "D": "the Lagos area and the south-east"
+      },
+      "correct_answer": "D",
+      "explanation": "The most densely populated parts of Nigeria include the Lagos area, the south-east and the area around Kano. The north-east and much of the Middle Belt are less crowded."
+    },
+    {
+      "id": 159,
+      "topic": "Atmosphere",
+      "difficulty": "medium",
+      "question": "The Coriolis effect causes winds to be deflected to the:",
+      "options": {
+        "A": "south in both hemispheres",
+        "B": "right in the Northern Hemisphere and left in the Southern Hemisphere",
+        "C": "upward in both hemispheres",
+        "D": "right in the Southern Hemisphere and left in the Northern Hemisphere"
+      },
+      "correct_answer": "B",
+      "explanation": "The Coriolis effect (caused by Earth's rotation) deflects moving objects (winds, ocean currents) to the right in the Northern Hemisphere and to the left in the Southern Hemisphere."
+    },
+    {
+      "id": 160,
+      "topic": "Atmosphere",
+      "difficulty": "medium",
+      "question": "A high pressure system (anticyclone) is associated with:",
+      "options": {
+        "A": "calm, settled, dry weather",
+        "B": "strong gusty winds",
+        "C": "cloudy, rainy weather",
+        "D": "tropical cyclones"
+      },
+      "correct_answer": "A",
+      "explanation": "Anticyclones (high pressure systems) are associated with descending, stable air that prevents cloud formation, leading to dry, settled weather. In summer this brings heatwaves; in winter, frost and fog."
+    },
+    {
+      "id": 161,
+      "topic": "Atmosphere",
+      "difficulty": "medium",
+      "question": "A depression (low pressure system) is associated with:",
+      "options": {
+        "A": "cold, dry conditions only",
+        "B": "descending air and calm conditions",
+        "C": "clouds and rain",
+        "D": "clear skies and dry weather"
+      },
+      "correct_answer": "C",
+      "explanation": "Depressions (cyclones/low pressure systems) have rising, moist air that cools and condenses, forming clouds and bringing rain, strong winds, and unsettled weather."
+    },
+    {
+      "id": 162,
+      "topic": "Remote Sensing",
+      "difficulty": "medium",
+      "question": "Remote sensing in geography involves:",
+      "options": {
+        "A": "underground geological surveys",
+        "B": "conducting surveys on foot in remote areas",
+        "C": "studying the earth from satellites or aircraft",
+        "D": "measuring ocean depths using sonar"
+      },
+      "correct_answer": "C",
+      "explanation": "Remote sensing uses sensors (on satellites or aircraft) to collect information about the Earth's surface from a distance, without physical contact. It is used for land use mapping, weather forecasting, and environmental monitoring."
+    },
+    {
+      "id": 163,
+      "topic": "Remote Sensing",
+      "difficulty": "medium",
+      "question": "Geographic Information Systems (GIS) are used to:",
+      "options": {
+        "A": "measure atmospheric gases",
+        "B": "store and display data about places",
+        "C": "predict where earthquakes will occur",
+        "D": "collect census data"
+      },
+      "correct_answer": "B",
+      "explanation": "GIS is a powerful tool for capturing, storing, managing, analyzing, and visualizing geographically referenced data. It is used in planning, environmental management, disaster response, and transportation."
+    },
+    {
+      "id": 164,
+      "topic": "Geomorphology - Erosion",
+      "difficulty": "medium",
+      "question": "Hydraulic action as a form of river erosion refers to:",
+      "options": {
+        "A": "the force of moving water",
+        "B": "chemical dissolution of rocks by river water",
+        "C": "boulders colliding and wearing each other down",
+        "D": "the wearing of the riverbed by sediment carried by the river"
+      },
+      "correct_answer": "A",
+      "explanation": "Hydraulic action is the direct force of flowing water eroding the riverbed and banks. Water is forced into cracks, compressing air and causing pressure that breaks off rock fragments."
+    },
+    {
+      "id": 165,
+      "topic": "Geomorphology - Erosion",
+      "difficulty": "medium",
+      "question": "Abrasion (corrasion) in river erosion refers to:",
+      "options": {
+        "A": "the chemical weathering of riverbed rocks",
+        "B": "the dissolving of limestone by river water",
+        "C": "the force of water alone",
+        "D": "wearing away of the bed by the river's load"
+      },
+      "correct_answer": "D",
+      "explanation": "Abrasion is the sandpaper effect — the river's sediment load (sand, gravel, boulders) scrapes and grinds the riverbed and banks, eroding them. It is often the most effective form of erosion."
+    },
+    {
+      "id": 166,
+      "topic": "World Biomes",
+      "difficulty": "medium",
+      "question": "The temperate deciduous forest biome is found in:",
+      "options": {
+        "A": "polar regions",
+        "B": "semi-arid regions",
+        "C": "tropical regions close to the equator",
+        "D": "areas with warm summers and cold winters"
+      },
+      "correct_answer": "D",
+      "explanation": "Temperate deciduous forests occur in mid-latitudes (western Europe, eastern USA, China) with four distinct seasons — warm humid summers and cold winters. Trees shed leaves in autumn."
+    },
+    {
+      "id": 167,
+      "topic": "World Biomes",
+      "difficulty": "medium",
+      "question": "The Boreal (Taiga) forest is characterized by:",
+      "options": {
+        "A": "evergreen trees with needle-like leaves",
+        "B": "tropical trees with broad leaves",
+        "C": "grasslands and scattered trees",
+        "D": "mangrove trees growing in salt water"
+      },
+      "correct_answer": "A",
+      "explanation": "The Taiga (Boreal forest) is the world's largest terrestrial biome, stretching across Canada, Russia, and Scandinavia. It is dominated by coniferous trees (pine, spruce, fir) adapted to harsh subarctic conditions."
+    },
+    {
+      "id": 168,
+      "topic": "Nigeria - Economic Geography",
+      "difficulty": "medium",
+      "question": "The main agricultural zone for groundnut production in Nigeria is:",
+      "options": {
+        "A": "The western forest belt",
+        "B": "The Niger Delta",
+        "C": "The southeastern rainforest",
+        "D": "the northern savanna"
+      },
+      "correct_answer": "D",
+      "explanation": "Groundnut (peanut) cultivation is concentrated in the northern Sudan savanna states — Kano, Katsina, Sokoto, Jigawa, and Zamfara — Nigeria was once the world's leading groundnut exporter."
+    },
+    {
+      "id": 169,
+      "topic": "Nigeria - Economic Geography",
+      "difficulty": "medium",
+      "question": "The tin and columbite deposits in Nigeria are located mainly on the:",
+      "options": {
+        "A": "Yoruba Uplands",
+        "B": "Jos Plateau",
+        "C": "Cameroon Highlands",
+        "D": "Niger Delta"
+      },
+      "correct_answer": "B",
+      "explanation": "Nigeria's tin (cassiterite) and columbite (niobium ore) deposits are concentrated on the Jos Plateau (Plateau State, central Nigeria). Tin mining was once a major economic activity there."
+    },
+    {
+      "id": 170,
+      "topic": "Population Dynamics",
+      "difficulty": "medium",
+      "question": "The crude birth rate is defined as the number of live births per:",
+      "options": {
+        "A": "1,000 of the total population per year",
+        "B": "100 women of childbearing age per year",
+        "C": "100 married couples per year",
+        "D": "10,000 of the total population per year"
+      },
+      "correct_answer": "A",
+      "explanation": "Crude Birth Rate (CBR) = (Number of live births in a year ÷ Mid-year population) × 1,000. It is expressed as births per 1,000 of the total population."
+    },
+    {
+      "id": 171,
+      "topic": "Population Dynamics",
+      "difficulty": "medium",
+      "question": "The Infant Mortality Rate (IMR) measures:",
+      "options": {
+        "A": "deaths of mothers per 1,000 births",
+        "B": "deaths of children under five years per 1,000 births",
+        "C": "deaths of infants under one year per 1,000 live births",
+        "D": "deaths of people of all ages per 1,000 population"
+      },
+      "correct_answer": "C",
+      "explanation": "IMR = (Deaths of infants under 1 year ÷ Live births) × 1,000. It is an important indicator of healthcare quality and living standards in a country."
+    },
+    {
+      "id": 172,
+      "topic": "Population Dynamics",
+      "difficulty": "medium",
+      "question": "Life expectancy at birth refers to:",
+      "options": {
+        "A": "the average number of years a person is expected to live",
+        "B": "the percentage of people who live to age 100",
+        "C": "the maximum age reached by the oldest person in a country",
+        "D": "the age at which most people retire"
+      },
+      "correct_answer": "A",
+      "explanation": "Life expectancy at birth is the statistical average number of years a newborn is expected to live, given current age-specific mortality rates. It is a key development indicator."
+    },
+    {
+      "id": 173,
+      "topic": "Agricultural Systems",
+      "difficulty": "medium",
+      "question": "Plantation agriculture is characterized by:",
+      "options": {
+        "A": "nomadic herding of livestock",
+        "B": "small subsistence farms growing food crops",
+        "C": "traditional shifting cultivation",
+        "D": "large-scale growing of a single cash crop"
+      },
+      "correct_answer": "D",
+      "explanation": "Plantation agriculture grows a single cash crop (monoculture) on a large scale for export, using hired labor, modern technology, and capital investment. Examples: rubber, cocoa, oil palm plantations."
+    },
+    {
+      "id": 174,
+      "topic": "Agricultural Systems",
+      "difficulty": "medium",
+      "question": "Nomadic pastoralism in Nigeria's northern regions involves:",
+      "options": {
+        "A": "growing fodder crops for animals",
+        "B": "intensive dairy farming",
+        "C": "keeping animals in one place all the year round",
+        "D": "moving animals in search of water and pasture"
+      },
+      "correct_answer": "D",
+      "explanation": "Nomadic pastoralists (e.g., Fulani herders) migrate seasonally with their cattle, following rainfall and fresh pasture. They move north in the wet season and south during the dry season."
+    },
+    {
+      "id": 175,
+      "topic": "Economic Geography",
+      "difficulty": "medium",
+      "question": "A Special Economic Zone (SEZ) in the context of Nigerian development is an area where:",
+      "options": {
+        "A": "only agricultural production is allowed",
+        "B": "government controls all production",
+        "C": "foreign companies are not allowed to buy land or operate",
+        "D": "special laws and tax rules are used to attract investment"
+      },
+      "correct_answer": "D",
+      "explanation": "SEZs (and Export Processing Zones, EPZs in Nigeria) offer special economic incentives (tax holidays, simplified regulations) to attract both domestic and foreign investment and promote industrialization."
+    },
+    {
+      "id": 176,
+      "topic": "Geomorphology",
+      "difficulty": "medium",
+      "question": "Escarpments are formed by:",
+      "options": {
+        "A": "coastal erosion",
+        "B": "deposition of mud by rivers",
+        "C": "the erosion of tilted rock layers",
+        "D": "volcanic eruptions"
+      },
+      "correct_answer": "C",
+      "explanation": "An escarpment (cuesta) is a landform with a steep cliff (scarp) on one side and a gentle slope (dip slope) on the other, formed by differential erosion of tilted sedimentary rock layers."
+    },
+    {
+      "id": 177,
+      "topic": "Geomorphology",
+      "difficulty": "medium",
+      "question": "Pediplains are extensive flat plains formed in arid and semi-arid areas by:",
+      "options": {
+        "A": "glacial deposits",
+        "B": "the joining together of pediments",
+        "C": "coastal deposition",
+        "D": "deposition of mud by rivers"
+      },
+      "correct_answer": "B",
+      "explanation": "Pediplains are vast, gently undulating plains typical of arid Africa, formed when pediments coalesce after hill slopes retreat. Isolated rock hills (inselbergs) may protrude from the plain."
+    },
+    {
+      "id": 178,
+      "topic": "Hydrology",
+      "difficulty": "medium",
+      "question": "Evapotranspiration refers to the combined processes of:",
+      "options": {
+        "A": "infiltration and percolation",
+        "B": "rainfall and runoff",
+        "C": "condensation in clouds and precipitation over land",
+        "D": "evaporation from surfaces and transpiration from plants"
+      },
+      "correct_answer": "D",
+      "explanation": "Evapotranspiration is the combined loss of water from the Earth's surface through evaporation from water bodies/soil and transpiration (water released by plants through leaves)."
+    },
+    {
+      "id": 179,
+      "topic": "Nigeria's Geography",
+      "difficulty": "medium",
+      "question": "The Cross River State in Nigeria is significant for its:",
+      "options": {
+        "A": "large-scale groundnut farming",
+        "B": "tropical rainforest",
+        "C": "major oil reserves",
+        "D": "major steel industry"
+      },
+      "correct_answer": "B",
+      "explanation": "Cross River State contains the Cross River National Park, one of the most biodiverse areas in Nigeria and West Africa, hosting gorillas, chimpanzees, and an exceptional diversity of plant species."
+    },
+    {
+      "id": 180,
+      "topic": "Nigeria's Geography",
+      "difficulty": "medium",
+      "question": "The River Benue joins the River Niger at:",
+      "options": {
+        "A": "Calabar",
+        "B": "Onitsha",
+        "C": "Lokoja",
+        "D": "Kainji"
+      },
+      "correct_answer": "C",
+      "explanation": "The River Benue (Nigeria's second largest river) meets the River Niger at Lokoja in Kogi State, forming the famous 'confluence of rivers.' Lokoja is called the 'Confluence City.'"
+    },
+    {
+      "id": 181,
+      "topic": "World Geography",
+      "difficulty": "medium",
+      "question": "The world's most populous country is:",
+      "options": {
+        "A": "United States",
+        "B": "Indonesia",
+        "C": "China",
+        "D": "India"
+      },
+      "correct_answer": "D",
+      "explanation": "India surpassed China in 2023 to become the world's most populous country, with a population exceeding 1.4 billion. China's population has begun declining due to its previous one-child policy."
+    },
+    {
+      "id": 182,
+      "topic": "World Geography",
+      "difficulty": "medium",
+      "question": "The largest country by land area in the world is:",
+      "options": {
+        "A": "Canada",
+        "B": "Russia",
+        "C": "United States",
+        "D": "China"
+      },
+      "correct_answer": "B",
+      "explanation": "Russia is the world's largest country by land area (approximately 17.1 million km²), spanning 11 time zones across Eastern Europe and northern Asia."
+    },
+    {
+      "id": 183,
+      "topic": "World Geography",
+      "difficulty": "medium",
+      "question": "The largest country in Africa by area is:",
+      "options": {
+        "A": "Nigeria",
+        "B": "Algeria",
+        "C": "Democratic Republic of Congo",
+        "D": "Sudan"
+      },
+      "correct_answer": "B",
+      "explanation": "Algeria (2.38 million km²) is Africa's largest country by area since Sudan's split in 2011. It is also the 10th largest country in the world."
+    },
+    {
+      "id": 184,
+      "topic": "Nigeria's Geography",
+      "difficulty": "medium",
+      "question": "The Yankari National Park, famous for its wildlife and warm springs, is located in:",
+      "options": {
+        "A": "Taraba State",
+        "B": "Bauchi State",
+        "C": "Cross River State",
+        "D": "Ogun State"
+      },
+      "correct_answer": "B",
+      "explanation": "Yankari National Park, Nigeria's largest national park, is located in Bauchi State. It is home to elephants, hippos, baboons, and other wildlife, as well as the famous Wikki Warm Springs."
+    },
+    {
+      "id": 185,
+      "topic": "Nigeria's Geography",
+      "difficulty": "medium",
+      "question": "Nigeria's main seaports are located at:",
+      "options": {
+        "A": "Kano and Abuja",
+        "B": "Lagos and Port Harcourt",
+        "C": "Calabar and Warri only",
+        "D": "Enugu and Jos"
+      },
+      "correct_answer": "B",
+      "explanation": "Nigeria's major seaports are Apapa Port (Lagos) and Onne Port (Port Harcourt/Rivers State). Tin Can Island Port (Lagos), Warri, and Calabar ports also handle significant cargo."
+    },
+    {
+      "id": 186,
+      "topic": "Transport",
+      "difficulty": "medium",
+      "question": "Pipeline transport is most suitable for carrying:",
+      "options": {
+        "A": "oil and gas",
+        "B": "heavy industrial machinery",
+        "C": "agricultural produce",
+        "D": "passengers and manufactured goods"
+      },
+      "correct_answer": "A",
+      "explanation": "Pipelines efficiently transport fluids (crude oil, natural gas, water, refined products) over long distances with minimal handling, low operating costs, and reduced risk of theft compared to road transport."
+    },
+    {
+      "id": 187,
+      "topic": "Urban Problems",
+      "difficulty": "medium",
+      "question": "Urban sprawl refers to:",
+      "options": {
+        "A": "the uncontrolled spread of towns into rural land",
+        "B": "the abandonment of city centres",
+        "C": "industrial pollution in cities",
+        "D": "the growth of population within the city centre"
+      },
+      "correct_answer": "A",
+      "explanation": "Urban sprawl is the unplanned, low-density expansion of cities into surrounding rural areas. It leads to loss of farmland, traffic congestion, increased car dependency, and strained infrastructure."
+    },
+    {
+      "id": 188,
+      "topic": "Urban Problems",
+      "difficulty": "medium",
+      "question": "Slums and informal settlements in cities like Lagos are characterized by:",
+      "options": {
+        "A": "mostly industrial activities",
+        "B": "high-quality housing and good services",
+        "C": "high income residents",
+        "D": "overcrowding and poor sanitation"
+      },
+      "correct_answer": "D",
+      "explanation": "Slums (informal settlements) are characterized by overcrowded, poorly constructed housing lacking clean water, sanitation, electricity, and secure land tenure. Examples in Nigeria include Ajegunle (Lagos) and Sabon Gari."
+    },
+    {
+      "id": 189,
+      "topic": "Energy Resources",
+      "difficulty": "medium",
+      "question": "Photovoltaic (solar) cells convert:",
+      "options": {
+        "A": "light energy into electricity",
+        "B": "heat energy into electricity",
+        "C": "chemical energy into electricity",
+        "D": "wind energy into electricity"
+      },
+      "correct_answer": "A",
+      "explanation": "Photovoltaic (PV) solar cells convert sunlight (photons) directly into electricity through the photoelectric effect. Nigeria has high solar potential given its location in the tropical sun belt."
+    },
+    {
+      "id": 190,
+      "topic": "Energy Resources",
+      "difficulty": "medium",
+      "question": "Biomass energy is energy derived from:",
+      "options": {
+        "A": "plant and animal materials",
+        "B": "ocean tides",
+        "C": "nuclear reactions",
+        "D": "hot rocks underground"
+      },
+      "correct_answer": "A",
+      "explanation": "Biomass energy is obtained from organic materials (wood, agricultural waste, animal dung, energy crops). It is the most widely used energy source in rural Nigeria (fuelwood for cooking)."
+    },
+    {
+      "id": 191,
+      "topic": "Tides",
+      "difficulty": "medium",
+      "question": "Tides are caused primarily by:",
+      "options": {
+        "A": "Earth's rotation",
+        "B": "wind blowing over ocean surfaces",
+        "C": "the gravitational pull of the moon",
+        "D": "ocean temperature differences"
+      },
+      "correct_answer": "C",
+      "explanation": "Tides are primarily caused by the gravitational force of the Moon pulling on Earth's oceans. The Sun also contributes. Spring tides occur when Moon, Sun, and Earth align; neap tides when they are at right angles."
+    },
+    {
+      "id": 192,
+      "topic": "Coastal Processes",
+      "difficulty": "medium",
+      "question": "Longshore drift is the movement of sediment along the coast caused by:",
+      "options": {
+        "A": "submarine landslides",
+        "B": "waves breaking at an angle to the shore",
+        "C": "tidal currents moving parallel to the shore",
+        "D": "river sediment entering the sea"
+      },
+      "correct_answer": "B",
+      "explanation": "Longshore drift occurs when waves approach the shore at an angle — sediment is carried diagonally up the beach (swash) and straight back down (backwash), gradually moving material along the coast."
+    },
+    {
+      "id": 193,
+      "topic": "Social Geography",
+      "difficulty": "medium",
+      "question": "The Human Development Index (HDI) was developed to measure development beyond GDP alone. Which organization publishes the HDI annually?",
+      "options": {
+        "A": "World Health Organization",
+        "B": "World Bank",
+        "C": "United Nations Development Programme (UNDP)",
+        "D": "International Monetary Fund"
+      },
+      "correct_answer": "C",
+      "explanation": "The HDI is published annually by the United Nations Development Programme (UNDP) in its Human Development Report. It combines life expectancy, education, and income per capita."
+    },
+    {
+      "id": 194,
+      "topic": "Agricultural Problems",
+      "difficulty": "medium",
+      "question": "The main problem limiting agricultural productivity in Nigeria is:",
+      "options": {
+        "A": "overabundance of labor",
+        "B": "excess rainfall throughout the country",
+        "C": "too much mechanization",
+        "D": "traditional methods and lack of farm inputs"
+      },
+      "correct_answer": "D",
+      "explanation": "Nigerian agriculture is constrained by: poor/degraded soils, traditional/subsistence farming methods, limited access to improved seeds/fertilizers/credit, inadequate irrigation, poor storage, and land fragmentation."
+    },
+    {
+      "id": 195,
+      "topic": "Nigeria - States and Capitals",
+      "difficulty": "medium",
+      "question": "The capital of Lagos State is:",
+      "options": {
+        "A": "Badagry",
+        "B": "Epe",
+        "C": "Lagos City",
+        "D": "Ikeja"
+      },
+      "correct_answer": "D",
+      "explanation": "Ikeja is the capital of Lagos State, though the city of Lagos (comprising several local government areas) is the largest and most prominent urban center in the state."
+    },
+    {
+      "id": 196,
+      "topic": "Nigeria - States and Capitals",
+      "difficulty": "medium",
+      "question": "The capital of Kano State is:",
+      "options": {
+        "A": "Katsina",
+        "B": "Kaduna",
+        "C": "Kano",
+        "D": "Dutse"
+      },
+      "correct_answer": "C",
+      "explanation": "Kano is the capital city of Kano State and the commercial center of northern Nigeria. It is one of the oldest cities in West Africa and a major textile and trade center."
+    },
+    {
+      "id": 197,
+      "topic": "Physical Geography",
+      "difficulty": "medium",
+      "question": "When moist air is forced to rise over a mountain, it:",
+      "options": {
+        "A": "cools and forms clouds",
+        "B": "loses all its water to the sea",
+        "C": "sinks and becomes warmer",
+        "D": "moves only in a horizontal direction"
+      },
+      "correct_answer": "A",
+      "explanation": "Air expands and cools as it rises. When it cools to its dew point, water vapour condenses to form clouds and may fall as relief rainfall."
+    },
+    {
+      "id": 198,
+      "topic": "Map Interpretation",
+      "difficulty": "medium",
+      "question": "On a topographic map, closely spaced contour lines indicate:",
+      "options": {
+        "A": "a gently sloping surface",
+        "B": "a valley floor",
+        "C": "a steep slope",
+        "D": "a flat plateau"
+      },
+      "correct_answer": "C",
+      "explanation": "Closely spaced contour lines indicate a steep slope because a large change in elevation occurs over a short horizontal distance. Widely spaced contours indicate a gentle gradient."
+    },
+    {
+      "id": 199,
+      "topic": "Environmental Conservation",
+      "difficulty": "medium",
+      "question": "National parks and game reserves in Nigeria are established to:",
+      "options": {
+        "A": "provide land for farming",
+        "B": "provide land for housing",
+        "C": "protect wildlife and its habitats",
+        "D": "generate revenue from oil exploration"
+      },
+      "correct_answer": "C",
+      "explanation": "National parks (Yankari, Cross River, Gashaka-Gumti, Kainji Lake, Okomu) protect Nigeria's wildlife and habitats from hunting and land conversion, conserving biodiversity for future generations."
+    },
+    {
+      "id": 200,
+      "topic": "Glaciation",
+      "difficulty": "medium",
+      "question": "A fjord is a:",
+      "options": {
+        "A": "ridge of sand near the coast",
+        "B": "wide mouth of a river with low banks",
+        "C": "lake in the crater of a volcano",
+        "D": "deep inlet of the sea formed by a glacier"
+      },
+      "correct_answer": "D",
+      "explanation": "A fjord is a long, narrow, deep inlet formed when a glaciated U-shaped valley (glacial trough) is flooded by the sea after glaciers retreat. Famous examples are in Norway, New Zealand, and Greenland."
+    }
+  ]
+}

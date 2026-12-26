@@ -1,0 +1,39 @@
+# Paid plans: the site does not sleep and the database does not expire.
+# To try it for free first, set both plans to "free", remove diskSizeGB, and
+# change startCommand to: npm run db:push && npm start
+services:
+  - type: web
+    name: prep-ng
+    runtime: node
+    plan: 0.5c-512mb
+    region: frankfurt # closest Render region to Nigeria. Cannot be changed later.
+    buildCommand: npm install --include=dev && npm run build
+    preDeployCommand: npm run db:push
+    startCommand: npm start
+    healthCheckPath: /healthz
+    # Render also adds www.prepcbt.com.ng and redirects it here.
+    domains:
+      - prepcbt.com.ng
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: prep-ng-db
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: OPENAI_API_KEY
+        sync: false
+
+databases:
+  - name: prep-ng-db
+    plan: 0.1c-256mb
+    diskSizeGB: 1 # the default is 15, which costs more. It can grow but not shrink.
+    region: frankfurt
+    databaseName: prep
+    user: prep_user

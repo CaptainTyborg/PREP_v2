@@ -1,0 +1,2806 @@
+{
+  "subject": "Christian Religious Studies",
+  "total_questions": 200,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Creation",
+      "difficulty": "medium",
+      "question": "According to Genesis 1, what did God create on the first day?",
+      "options": {
+        "A": "Plants and trees",
+        "B": "Light",
+        "C": "Sky and water",
+        "D": "Sun, moon, and stars"
+      },
+      "correct_answer": "B",
+      "explanation": "On the first day, God said 'Let there be light' and there was light (Genesis 1:3). The sun, moon, and stars were created on the fourth day."
+    },
+    {
+      "id": 2,
+      "topic": "Creation",
+      "difficulty": "medium",
+      "question": "On which day did God create man according to the Genesis 1 account?",
+      "options": {
+        "A": "Seventh day",
+        "B": "Fourth day",
+        "C": "Fifth day",
+        "D": "Sixth day"
+      },
+      "correct_answer": "D",
+      "explanation": "God created man on the sixth day (Genesis 1:26-31), after creating animals. On the seventh day, God rested."
+    },
+    {
+      "id": 3,
+      "topic": "Creation",
+      "difficulty": "medium",
+      "question": "According to Genesis 2, what did God use to create the first woman?",
+      "options": {
+        "A": "A rib from Adam",
+        "B": "Clay from the garden",
+        "C": "The dust of the ground",
+        "D": "Water from the river"
+      },
+      "correct_answer": "A",
+      "explanation": "God caused a deep sleep to fall on Adam, took one of his ribs, and made a woman (Genesis 2:21-22)."
+    },
+    {
+      "id": 4,
+      "topic": "The Fall",
+      "difficulty": "medium",
+      "question": "What command did God give Adam about the trees in the Garden of Eden?",
+      "options": {
+        "A": "Not to eat from any tree in the garden without permission",
+        "B": "Not to eat from the tree of the knowledge of good and evil",
+        "C": "Not to eat from the tree that stood beside the river",
+        "D": "Not to eat from the tree of life before the seventh day"
+      },
+      "correct_answer": "B",
+      "explanation": "God commanded Adam not to eat from the Tree of the Knowledge of Good and Evil, warning that he would die (Genesis 2:17)."
+    },
+    {
+      "id": 5,
+      "topic": "The Fall",
+      "difficulty": "medium",
+      "question": "Who tempted Eve in the Garden of Eden according to Genesis 3?",
+      "options": {
+        "A": "Adam",
+        "B": "The serpent",
+        "C": "Satan in human form",
+        "D": "An angel"
+      },
+      "correct_answer": "B",
+      "explanation": "The serpent, described as more crafty than any wild animal, tempted Eve to eat the forbidden fruit (Genesis 3:1)."
+    },
+    {
+      "id": 6,
+      "topic": "The Fall",
+      "difficulty": "medium",
+      "question": "What was the punishment given to the serpent after the fall of man in Genesis 3?",
+      "options": {
+        "A": "It was made to fear all animals",
+        "B": "It was destroyed immediately",
+        "C": "It was cast out of the garden",
+        "D": "To crawl on its belly"
+      },
+      "correct_answer": "D",
+      "explanation": "God cursed the serpent to crawl on its belly and eat dust all the days of its life (Genesis 3:14)."
+    },
+    {
+      "id": 7,
+      "topic": "Cain and Abel",
+      "difficulty": "medium",
+      "question": "What was Cain's occupation as stated in Genesis 4?",
+      "options": {
+        "A": "A hunter",
+        "B": "A farmer",
+        "C": "A shepherd",
+        "D": "A fisherman"
+      },
+      "correct_answer": "B",
+      "explanation": "Genesis 4:2 states that Cain worked the soil (a farmer), while his brother Abel kept flocks."
+    },
+    {
+      "id": 8,
+      "topic": "Cain and Abel",
+      "difficulty": "medium",
+      "question": "After Cain killed Abel, what mark did God put on Cain?",
+      "options": {
+        "A": "A mark to protect him from being killed",
+        "B": "A mark of shame on his forehead",
+        "C": "A mark showing God's curse on him",
+        "D": "A mark so that he would be recognized as a murderer"
+      },
+      "correct_answer": "A",
+      "explanation": "God put a mark on Cain so that no one who found him would kill him (Genesis 4:15). It was a mark of protection, not punishment."
+    },
+    {
+      "id": 9,
+      "topic": "Noah and the Flood",
+      "difficulty": "medium",
+      "question": "How many days and nights did it rain during Noah's flood?",
+      "options": {
+        "A": "30 days and 30 nights",
+        "B": "7 days and 7 nights",
+        "C": "60 days and 60 nights",
+        "D": "40 days and 40 nights"
+      },
+      "correct_answer": "D",
+      "explanation": "Genesis 7:12 states that rain fell on the earth forty days and forty nights."
+    },
+    {
+      "id": 10,
+      "topic": "Noah and the Flood",
+      "difficulty": "medium",
+      "question": "What was the sign of God's covenant with Noah after the flood?",
+      "options": {
+        "A": "A bright star",
+        "B": "A dove with an olive branch",
+        "C": "A rainbow",
+        "D": "A burning bush"
+      },
+      "correct_answer": "C",
+      "explanation": "God set a rainbow in the clouds as a sign of the covenant never to destroy the earth by flood again (Genesis 9:13)."
+    },
+    {
+      "id": 11,
+      "topic": "Noah and the Flood",
+      "difficulty": "medium",
+      "question": "How many people were saved in Noah's ark?",
+      "options": {
+        "A": "Ten",
+        "B": "Eight",
+        "C": "Twelve",
+        "D": "Six"
+      },
+      "correct_answer": "B",
+      "explanation": "Noah, his wife, his three sons (Shem, Ham, and Japheth), and their wives — eight people in total — were saved (Genesis 7:7, 1 Peter 3:20)."
+    },
+    {
+      "id": 12,
+      "topic": "Abraham",
+      "difficulty": "medium",
+      "question": "What was Abraham's original name before God changed it?",
+      "options": {
+        "A": "Abiram",
+        "B": "Abram",
+        "C": "Abimelech",
+        "D": "Abner"
+      },
+      "correct_answer": "B",
+      "explanation": "God changed Abram's name to Abraham, meaning 'father of many nations' (Genesis 17:5)."
+    },
+    {
+      "id": 13,
+      "topic": "Abraham",
+      "difficulty": "medium",
+      "question": "What did God command Abraham to do as a test of his faith in Genesis 22?",
+      "options": {
+        "A": "Sacrifice his son Isaac on a mountain",
+        "B": "Leave his homeland and all his possessions",
+        "C": "Fast for forty days",
+        "D": "Circumcise all the males in his household"
+      },
+      "correct_answer": "A",
+      "explanation": "God tested Abraham by commanding him to offer his son Isaac as a burnt offering on Mount Moriah (Genesis 22:2)."
+    },
+    {
+      "id": 14,
+      "topic": "Abraham",
+      "difficulty": "medium",
+      "question": "What was the sign of the covenant between God and Abraham?",
+      "options": {
+        "A": "The Sabbath",
+        "B": "Animal sacrifice",
+        "C": "Circumcision",
+        "D": "Baptism"
+      },
+      "correct_answer": "C",
+      "explanation": "God commanded that every male among Abraham's descendants be circumcised as a sign of the covenant (Genesis 17:11)."
+    },
+    {
+      "id": 15,
+      "topic": "Abraham",
+      "difficulty": "medium",
+      "question": "From which city did Abraham originally come before God called him?",
+      "options": {
+        "A": "Ur of the Chaldeans",
+        "B": "Haran",
+        "C": "Nineveh",
+        "D": "Babylon"
+      },
+      "correct_answer": "A",
+      "explanation": "Abraham originally came from Ur of the Chaldeans (Genesis 11:31, Acts 7:2-4), though he later lived in Haran before God called him."
+    },
+    {
+      "id": 16,
+      "topic": "Joseph",
+      "difficulty": "medium",
+      "question": "What gift did Jacob give to Joseph that caused jealousy among his brothers?",
+      "options": {
+        "A": "A golden crown",
+        "B": "A special weapon",
+        "C": "A silver ring",
+        "D": "An ornate robe"
+      },
+      "correct_answer": "D",
+      "explanation": "Jacob gave Joseph a richly ornamented robe (coat of many colours), which made his brothers jealous (Genesis 37:3)."
+    },
+    {
+      "id": 17,
+      "topic": "Joseph",
+      "difficulty": "medium",
+      "question": "Who was the Egyptian officer who bought Joseph as a slave?",
+      "options": {
+        "A": "Potiphar",
+        "B": "Abimelech",
+        "C": "Nebuchadnezzar",
+        "D": "Pharaoh"
+      },
+      "correct_answer": "A",
+      "explanation": "Potiphar, one of Pharaoh's officials and captain of the guard, bought Joseph from the Ishmaelites (Genesis 39:1)."
+    },
+    {
+      "id": 18,
+      "topic": "Joseph",
+      "difficulty": "medium",
+      "question": "What was the content of Pharaoh's dream that Joseph interpreted in Genesis 41?",
+      "options": {
+        "A": "Seven thin cows eating seven fat cows",
+        "B": "A tree growing in Egypt and reaching heaven",
+        "C": "Seven stars bowing before one great star",
+        "D": "An army from the north conquering Egypt"
+      },
+      "correct_answer": "A",
+      "explanation": "Pharaoh dreamed of seven fat cows eaten by seven thin cows, and seven full heads of grain swallowed by seven thin heads — both symbolising seven years of plenty followed by seven years of famine (Genesis 41)."
+    },
+    {
+      "id": 19,
+      "topic": "Moses",
+      "difficulty": "medium",
+      "question": "Why did Moses flee from Egypt the first time?",
+      "options": {
+        "A": "He had killed an Egyptian",
+        "B": "He led a failed uprising against Pharaoh",
+        "C": "He stole from Pharaoh's palace",
+        "D": "He refused to worship the Egyptian gods"
+      },
+      "correct_answer": "A",
+      "explanation": "Moses killed an Egyptian he saw beating a Hebrew slave. When Pharaoh heard of it, Moses fled to Midian (Exodus 2:11-15)."
+    },
+    {
+      "id": 20,
+      "topic": "Moses",
+      "difficulty": "medium",
+      "question": "Where did God appear to Moses in a burning bush?",
+      "options": {
+        "A": "Mount Zion",
+        "B": "Mount Carmel",
+        "C": "Mount Horeb",
+        "D": "Mount Nebo"
+      },
+      "correct_answer": "C",
+      "explanation": "God appeared to Moses in flames of fire from within a burning bush at Horeb, the mountain of God (Exodus 3:1-2)."
+    },
+    {
+      "id": 21,
+      "topic": "Moses",
+      "difficulty": "medium",
+      "question": "What was the last (tenth) plague God sent on Egypt to compel Pharaoh to release the Israelites?",
+      "options": {
+        "A": "Turning of rivers to blood",
+        "B": "Death of the firstborn",
+        "C": "Darkness over the land",
+        "D": "Swarms of locusts"
+      },
+      "correct_answer": "B",
+      "explanation": "The tenth and final plague was the death of all firstborn sons in Egypt, from Pharaoh's son to the firstborn of cattle (Exodus 11-12)."
+    },
+    {
+      "id": 22,
+      "topic": "The Ten Commandments",
+      "difficulty": "medium",
+      "question": "On which mountain did God give Moses the Ten Commandments?",
+      "options": {
+        "A": "Mount Sinai",
+        "B": "Mount Carmel",
+        "C": "Mount Zion",
+        "D": "Mount Nebo"
+      },
+      "correct_answer": "A",
+      "explanation": "God gave Moses the Ten Commandments on Mount Sinai (Exodus 19-20). Though Horeb is sometimes used as another name for the same mountain, Sinai is the primary name used in the Exodus account."
+    },
+    {
+      "id": 23,
+      "topic": "The Ten Commandments",
+      "difficulty": "medium",
+      "question": "Which of the following is the fourth commandment in Exodus 20?",
+      "options": {
+        "A": "You shall have no other gods before Me",
+        "B": "Honour your father and mother",
+        "C": "Remember the Sabbath day and keep it holy",
+        "D": "You shall not commit adultery"
+      },
+      "correct_answer": "C",
+      "explanation": "The fourth commandment instructs Israel to remember the Sabbath day and keep it holy, resting on the seventh day as God did (Exodus 20:8-11)."
+    },
+    {
+      "id": 24,
+      "topic": "The Ten Commandments",
+      "difficulty": "medium",
+      "question": "What does the fifth commandment specifically require of people?",
+      "options": {
+        "A": "Not to steal",
+        "B": "To honour their father and mother",
+        "C": "To keep the Sabbath day holy",
+        "D": "Not to worship idols"
+      },
+      "correct_answer": "B",
+      "explanation": "The fifth commandment states: 'Honour your father and your mother, so that you may live long in the land the Lord your God is giving you' (Exodus 20:12)."
+    },
+    {
+      "id": 25,
+      "topic": "Joshua",
+      "difficulty": "medium",
+      "question": "How did the walls of Jericho fall according to Joshua 6?",
+      "options": {
+        "A": "Fire fell from heaven and destroyed them",
+        "B": "God sent an earthquake",
+        "C": "The Israelites marched round and shouted",
+        "D": "They were broken down by soldiers with battering rams"
+      },
+      "correct_answer": "C",
+      "explanation": "God commanded the Israelites to march around Jericho once daily for six days, and on the seventh day seven times. When they shouted and blew trumpets, the walls collapsed (Joshua 6:20)."
+    },
+    {
+      "id": 26,
+      "topic": "Joshua",
+      "difficulty": "medium",
+      "question": "Who hid the two spies sent by Joshua to Jericho?",
+      "options": {
+        "A": "Rahab",
+        "B": "Miriam",
+        "C": "Ruth",
+        "D": "Deborah"
+      },
+      "correct_answer": "A",
+      "explanation": "Rahab, a prostitute who lived in Jericho, hid the two spies on her roof under stalks of flax (Joshua 2:4-6)."
+    },
+    {
+      "id": 27,
+      "topic": "The Judges",
+      "difficulty": "medium",
+      "question": "Which judge of Israel was known for his great physical strength?",
+      "options": {
+        "A": "Deborah",
+        "B": "Gideon",
+        "C": "Jephthah",
+        "D": "Samson"
+      },
+      "correct_answer": "D",
+      "explanation": "Samson was endowed with extraordinary physical strength by God as long as he kept his Nazirite vow of not cutting his hair (Judges 13-16)."
+    },
+    {
+      "id": 28,
+      "topic": "The Judges",
+      "difficulty": "medium",
+      "question": "Which woman served as both a judge and prophetess in Israel?",
+      "options": {
+        "A": "Miriam",
+        "B": "Huldah",
+        "C": "Hannah",
+        "D": "Deborah"
+      },
+      "correct_answer": "D",
+      "explanation": "Deborah was a prophetess and judge who led Israel. She summoned Barak to fight against Sisera and accompanied the army to battle (Judges 4-5)."
+    },
+    {
+      "id": 29,
+      "topic": "The Judges",
+      "difficulty": "medium",
+      "question": "Gideon defeated the Midianites with an army reduced to how many men?",
+      "options": {
+        "A": "300",
+        "B": "600",
+        "C": "1000",
+        "D": "100"
+      },
+      "correct_answer": "A",
+      "explanation": "God reduced Gideon's army from 32,000 to 300 men to ensure Israel could not boast that their own strength saved them (Judges 7:7)."
+    },
+    {
+      "id": 30,
+      "topic": "Samuel",
+      "difficulty": "medium",
+      "question": "Who was the mother of Samuel and how did she acquire him?",
+      "options": {
+        "A": "Ruth, who followed Naomi",
+        "B": "Hannah, who prayed for a child",
+        "C": "Peninnah, who was blessed by Eli",
+        "D": "Naomi, who prayed for a son"
+      },
+      "correct_answer": "B",
+      "explanation": "Hannah, a barren woman, prayed earnestly at Shiloh. God remembered her, and she conceived and gave birth to Samuel (1 Samuel 1)."
+    },
+    {
+      "id": 31,
+      "topic": "Samuel",
+      "difficulty": "medium",
+      "question": "Who trained Samuel as a young boy in the service of the Lord?",
+      "options": {
+        "A": "Eli the priest",
+        "B": "Nathan the prophet",
+        "C": "Moses",
+        "D": "Samuel's father Elkanah"
+      },
+      "correct_answer": "A",
+      "explanation": "Hannah dedicated Samuel to God and brought him to Eli the priest at Shiloh, where Samuel served and grew under Eli's supervision (1 Samuel 1:28, 2:11)."
+    },
+    {
+      "id": 32,
+      "topic": "King Saul",
+      "difficulty": "medium",
+      "question": "Why did God reject Saul as king of Israel?",
+      "options": {
+        "A": "He disobeyed God's command about the Amalekites",
+        "B": "He married a foreign woman against God's will",
+        "C": "He set up idols in the temple in Jerusalem",
+        "D": "He murdered an innocent man for his vineyard"
+      },
+      "correct_answer": "A",
+      "explanation": "Saul was rejected because he disobeyed God by offering an unlawful sacrifice (1 Samuel 13) and by failing to completely destroy the Amalekites and their king Agag as commanded (1 Samuel 15)."
+    },
+    {
+      "id": 33,
+      "topic": "King David",
+      "difficulty": "medium",
+      "question": "David was from which tribe of Israel?",
+      "options": {
+        "A": "Judah",
+        "B": "Levi",
+        "C": "Benjamin",
+        "D": "Ephraim"
+      },
+      "correct_answer": "A",
+      "explanation": "David was from the tribe of Judah and from the city of Bethlehem. He was the son of Jesse of Bethlehem (1 Samuel 16:1)."
+    },
+    {
+      "id": 34,
+      "topic": "King David",
+      "difficulty": "medium",
+      "question": "What weapon did David use to kill Goliath?",
+      "options": {
+        "A": "A bow and arrow",
+        "B": "A spear",
+        "C": "A sling and a stone",
+        "D": "A sword"
+      },
+      "correct_answer": "C",
+      "explanation": "David killed Goliath with a sling and a stone from a brook, striking the Philistine on the forehead (1 Samuel 17:49-50)."
+    },
+    {
+      "id": 35,
+      "topic": "King David",
+      "difficulty": "medium",
+      "question": "What great sin did David commit that was rebuked by the prophet Nathan?",
+      "options": {
+        "A": "Building high places for the worship of idols",
+        "B": "Stealing from the treasury of the temple",
+        "C": "Adultery with Bathsheba and the death of Uriah",
+        "D": "Refusing to offer sacrifices to God"
+      },
+      "correct_answer": "C",
+      "explanation": "David committed adultery with Bathsheba and then arranged for her husband Uriah to be placed at the front of battle to be killed (2 Samuel 11). Nathan confronted him with the parable of a rich man and a poor man's lamb (2 Samuel 12)."
+    },
+    {
+      "id": 36,
+      "topic": "King Solomon",
+      "difficulty": "medium",
+      "question": "What did Solomon ask God for when given the opportunity to request anything?",
+      "options": {
+        "A": "The ability to build the temple",
+        "B": "Victory over his enemies",
+        "C": "Wisdom to govern the people",
+        "D": "Long life and riches"
+      },
+      "correct_answer": "C",
+      "explanation": "When God appeared to Solomon at Gibeon in a dream and told him to ask for whatever he wanted, Solomon asked for a discerning heart to govern God's people (1 Kings 3:9)."
+    },
+    {
+      "id": 37,
+      "topic": "King Solomon",
+      "difficulty": "medium",
+      "question": "What led to the downfall of Solomon according to 1 Kings 11?",
+      "options": {
+        "A": "He became proud and neglected the poor",
+        "B": "He refused to maintain the temple he built",
+        "C": "He went to war against the nations around him",
+        "D": "His foreign wives led him to worship other gods"
+      },
+      "correct_answer": "D",
+      "explanation": "Solomon's foreign wives turned his heart after other gods. He built high places for the gods of his wives and worshipped them, which angered the Lord (1 Kings 11:1-8)."
+    },
+    {
+      "id": 38,
+      "topic": "Elijah",
+      "difficulty": "medium",
+      "question": "On which mountain did Elijah challenge the prophets of Baal?",
+      "options": {
+        "A": "Mount Zion",
+        "B": "Mount Carmel",
+        "C": "Mount Tabor",
+        "D": "Mount Sinai"
+      },
+      "correct_answer": "B",
+      "explanation": "Elijah challenged the 450 prophets of Baal and 400 prophets of Asherah to a contest on Mount Carmel to prove which God was the true God (1 Kings 18:19-20)."
+    },
+    {
+      "id": 39,
+      "topic": "Elijah",
+      "difficulty": "medium",
+      "question": "How did Elijah leave the earth according to 2 Kings 2?",
+      "options": {
+        "A": "He died peacefully and was buried by Elisha",
+        "B": "He was taken up in a whirlwind",
+        "C": "An angel carried him to heaven",
+        "D": "He was swallowed by the earth"
+      },
+      "correct_answer": "B",
+      "explanation": "As Elijah and Elisha were walking together, a chariot of fire and horses of fire appeared and Elijah went up to heaven in a whirlwind (2 Kings 2:11)."
+    },
+    {
+      "id": 40,
+      "topic": "Isaiah",
+      "difficulty": "medium",
+      "question": "Isaiah's call to prophecy in chapter 6 took place in the year which king of Judah died?",
+      "options": {
+        "A": "Ahaz",
+        "B": "Jotham",
+        "C": "Uzziah",
+        "D": "Hezekiah"
+      },
+      "correct_answer": "C",
+      "explanation": "Isaiah 6:1 states: 'In the year that King Uzziah died, I saw the Lord seated on a throne, high and exalted.' This was when Isaiah received his call."
+    },
+    {
+      "id": 41,
+      "topic": "Isaiah",
+      "difficulty": "medium",
+      "question": "What did the seraph use to touch Isaiah's lips during his vision in Isaiah 6?",
+      "options": {
+        "A": "A burning coal",
+        "B": "A golden rod",
+        "C": "Oil from the altar",
+        "D": "Holy water"
+      },
+      "correct_answer": "A",
+      "explanation": "One of the seraphim flew to Isaiah with a live coal taken from the altar with tongs and touched his mouth, purifying him (Isaiah 6:6-7)."
+    },
+    {
+      "id": 42,
+      "topic": "Jeremiah",
+      "difficulty": "medium",
+      "question": "What excuse did Jeremiah give when God called him to be a prophet?",
+      "options": {
+        "A": "He was too young to speak",
+        "B": "He said he was too old",
+        "C": "He said he was a sinner and unworthy",
+        "D": "He said the people would not listen to him"
+      },
+      "correct_answer": "A",
+      "explanation": "Jeremiah protested that he did not know how to speak, saying 'I am only a child' (Jeremiah 1:6). God assured him that He would put His words in Jeremiah's mouth."
+    },
+    {
+      "id": 43,
+      "topic": "Jeremiah",
+      "difficulty": "medium",
+      "question": "What is the central theme of Jeremiah's prophecy about the new covenant in Jeremiah 31?",
+      "options": {
+        "A": "God would give Israel a new king from David's line",
+        "B": "God would forgive only those who offer sacrifices",
+        "C": "God would write His law on people's hearts",
+        "D": "God would restore the temple in Jerusalem"
+      },
+      "correct_answer": "C",
+      "explanation": "In Jeremiah 31:33, God promises: 'I will put my law in their minds and write it on their hearts.' This new covenant would be internalised rather than written on stone tablets."
+    },
+    {
+      "id": 44,
+      "topic": "Amos",
+      "difficulty": "medium",
+      "question": "What was Amos's occupation before God called him to prophesy?",
+      "options": {
+        "A": "A shepherd and a dresser of sycamore trees",
+        "B": "A scribe in the royal court",
+        "C": "A priest at Bethel",
+        "D": "A soldier in Israel's army"
+      },
+      "correct_answer": "A",
+      "explanation": "Amos declared that he was not a prophet nor the son of a prophet, but a shepherd and a tender of sycamore trees when God called him (Amos 7:14-15)."
+    },
+    {
+      "id": 45,
+      "topic": "Amos",
+      "difficulty": "medium",
+      "question": "What is the central message of the prophet Amos?",
+      "options": {
+        "A": "Israel should return to worshipping at Jerusalem",
+        "B": "God demands justice for the poor",
+        "C": "Israel should remain loyal to the Assyrian empire",
+        "D": "The Messiah would come from the line of David"
+      },
+      "correct_answer": "B",
+      "explanation": "Amos's primary message was a call for social justice. He condemned the wealthy for oppressing the poor, corruption in the courts, and empty religious rituals without righteousness (Amos 5:24)."
+    },
+    {
+      "id": 46,
+      "topic": "Hosea",
+      "difficulty": "medium",
+      "question": "How did God use Hosea's marriage to illustrate His relationship with Israel?",
+      "options": {
+        "A": "His many wives stood for the many nations",
+        "B": "His faithful wife stood for God's faithfulness",
+        "C": "His unfaithful wife stood for unfaithful Israel",
+        "D": "His divorce showed that God had rejected Israel"
+      },
+      "correct_answer": "C",
+      "explanation": "God commanded Hosea to marry an unfaithful woman (Gomer) as a living illustration of how Israel had been unfaithful to God through idol worship, yet God still loved Israel and would restore her (Hosea 1-3)."
+    },
+    {
+      "id": 47,
+      "topic": "Ezekiel",
+      "difficulty": "medium",
+      "question": "What vision of dry bones did Ezekiel receive in Ezekiel 37 and what did it represent?",
+      "options": {
+        "A": "The restoration of Israel",
+        "B": "The physical resurrection of all the dead at the end of time",
+        "C": "The defeat of Israel's enemies in battle",
+        "D": "The building of a new temple in Jerusalem"
+      },
+      "correct_answer": "A",
+      "explanation": "The valley of dry bones vision (Ezekiel 37:1-14) symbolised the restoration of the nation of Israel from exile. God told Ezekiel: 'These bones are the whole house of Israel' and He would bring them back to their land."
+    },
+    {
+      "id": 48,
+      "topic": "The Birth of Jesus",
+      "difficulty": "medium",
+      "question": "To whom did the angel Gabriel first appear to announce the birth of Jesus?",
+      "options": {
+        "A": "Joseph",
+        "B": "Mary",
+        "C": "Zechariah",
+        "D": "Elizabeth"
+      },
+      "correct_answer": "B",
+      "explanation": "The angel Gabriel was sent by God to Mary in Nazareth to announce that she would conceive and give birth to the Son of God (Luke 1:26-31)."
+    },
+    {
+      "id": 49,
+      "topic": "The Birth of Jesus",
+      "difficulty": "medium",
+      "question": "Where was Jesus born according to the Gospel accounts?",
+      "options": {
+        "A": "Capernaum",
+        "B": "Jerusalem",
+        "C": "Bethlehem",
+        "D": "Nazareth"
+      },
+      "correct_answer": "C",
+      "explanation": "Jesus was born in Bethlehem of Judea during the reign of King Herod (Matthew 2:1, Luke 2:4-7)."
+    },
+    {
+      "id": 50,
+      "topic": "The Birth of Jesus",
+      "difficulty": "medium",
+      "question": "Who was the Roman Emperor during whose reign a census was taken that brought Joseph and Mary to Bethlehem?",
+      "options": {
+        "A": "Caesar Tiberius",
+        "B": "Herod the Great",
+        "C": "Pontius Pilate",
+        "D": "Caesar Augustus"
+      },
+      "correct_answer": "D",
+      "explanation": "Luke 2:1 records that Caesar Augustus issued a decree that a census should be taken of the entire Roman world, which brought Joseph and Mary to Bethlehem."
+    },
+    {
+      "id": 51,
+      "topic": "The Baptism and Temptation of Jesus",
+      "difficulty": "medium",
+      "question": "In which river was Jesus baptised by John the Baptist?",
+      "options": {
+        "A": "River Tigris",
+        "B": "River Euphrates",
+        "C": "River Jordan",
+        "D": "River Nile"
+      },
+      "correct_answer": "C",
+      "explanation": "Jesus came from Galilee to the River Jordan to be baptised by John the Baptist (Matthew 3:13). After His baptism, the Holy Spirit descended on Him like a dove."
+    },
+    {
+      "id": 52,
+      "topic": "The Baptism and Temptation of Jesus",
+      "difficulty": "medium",
+      "question": "How long did Jesus fast in the wilderness before being tempted by the devil?",
+      "options": {
+        "A": "Seven days and seven nights",
+        "B": "Three days and three nights",
+        "C": "Forty days and forty nights",
+        "D": "Thirty days and thirty nights"
+      },
+      "correct_answer": "C",
+      "explanation": "After His baptism, Jesus was led by the Spirit into the wilderness, where He fasted for forty days and forty nights before being tempted by the devil (Matthew 4:2)."
+    },
+    {
+      "id": 53,
+      "topic": "The Baptism and Temptation of Jesus",
+      "difficulty": "medium",
+      "question": "What was the first temptation the devil presented to Jesus in the wilderness?",
+      "options": {
+        "A": "To throw Himself from the pinnacle of the temple",
+        "B": "To turn stones into bread",
+        "C": "To bow down and worship the devil in exchange for all the kingdoms of the world",
+        "D": "To call angels to protect Him"
+      },
+      "correct_answer": "B",
+      "explanation": "The first temptation was when the devil said 'If you are the Son of God, tell these stones to become bread' (Matthew 4:3). Jesus responded by quoting Deuteronomy 8:3."
+    },
+    {
+      "id": 54,
+      "topic": "The Sermon on the Mount",
+      "difficulty": "medium",
+      "question": "How many Beatitudes are listed in Matthew 5?",
+      "options": {
+        "A": "Seven",
+        "B": "Eight",
+        "C": "Ten",
+        "D": "Six"
+      },
+      "correct_answer": "B",
+      "explanation": "There are eight Beatitudes in Matthew 5:3-10, beginning with 'Blessed are the poor in spirit...' and ending with 'Blessed are those who are persecuted because of righteousness.'"
+    },
+    {
+      "id": 55,
+      "topic": "The Sermon on the Mount",
+      "difficulty": "medium",
+      "question": "In the Sermon on the Mount, Jesus described His followers as the salt of the earth and also as what?",
+      "options": {
+        "A": "The foundation of truth",
+        "B": "The bread of life",
+        "C": "The rock of the church",
+        "D": "The light of the world"
+      },
+      "correct_answer": "D",
+      "explanation": "In Matthew 5:13-14, Jesus called His disciples both the salt of the earth and the light of the world, urging them to let their light shine before others."
+    },
+    {
+      "id": 56,
+      "topic": "The Sermon on the Mount",
+      "difficulty": "medium",
+      "question": "In the Lord's Prayer as taught by Jesus in Matthew 6, what does Jesus teach about forgiveness?",
+      "options": {
+        "A": "We should ask God for forgiveness only in private",
+        "B": "God forgives us unconditionally regardless of our actions",
+        "C": "Forgiveness is only possible through regular fasting",
+        "D": "We should forgive others as we ask to be forgiven"
+      },
+      "correct_answer": "D",
+      "explanation": "In Matthew 6:12, Jesus teaches: 'And forgive us our debts, as we also have forgiven our debtors.' This links divine forgiveness with our willingness to forgive others."
+    },
+    {
+      "id": 57,
+      "topic": "The Sermon on the Mount",
+      "difficulty": "medium",
+      "question": "What is the Golden Rule as stated by Jesus in Matthew 7:12?",
+      "options": {
+        "A": "Do to others what you want them to do to you",
+        "B": "Love your neighbour as yourself",
+        "C": "Love the Lord your God with all your heart, soul, and mind",
+        "D": "Blessed are the merciful, for they will be shown mercy"
+      },
+      "correct_answer": "A",
+      "explanation": "Jesus stated: 'So in everything, do to others what you would have them do to you, for this sums up the Law and the Prophets' (Matthew 7:12)."
+    },
+    {
+      "id": 58,
+      "topic": "Parables of Jesus",
+      "difficulty": "medium",
+      "question": "In the Parable of the Prodigal Son (Luke 15), what did the younger son ask his father for before leaving?",
+      "options": {
+        "A": "Permission to marry a foreign woman",
+        "B": "His father's blessing",
+        "C": "His share of the inheritance",
+        "D": "Money to start a business"
+      },
+      "correct_answer": "C",
+      "explanation": "The younger son asked his father to give him his share of the estate (inheritance) before the father died. The father divided his property between the two sons (Luke 15:12)."
+    },
+    {
+      "id": 59,
+      "topic": "Parables of Jesus",
+      "difficulty": "medium",
+      "question": "In the Parable of the Good Samaritan (Luke 10), who passed by the wounded man without helping him first?",
+      "options": {
+        "A": "A scribe and a Pharisee",
+        "B": "A rabbi and a merchant",
+        "C": "A priest and a Levite",
+        "D": "A soldier and a tax collector"
+      },
+      "correct_answer": "C",
+      "explanation": "In Luke 10:31-32, a priest and then a Levite both saw the wounded man but passed by on the other side without helping him. A Samaritan was the one who showed mercy."
+    },
+    {
+      "id": 60,
+      "topic": "Parables of Jesus",
+      "difficulty": "medium",
+      "question": "What is the main lesson of the Parable of the Sower in Matthew 13?",
+      "options": {
+        "A": "Hard work and patience always produce great results",
+        "B": "The kingdom of God will have a great harvest at the end of time",
+        "C": "Farmers should plant their seeds on good soil only",
+        "D": "People respond to God's word in different ways"
+      },
+      "correct_answer": "D",
+      "explanation": "The four types of soil represent different responses to the word of God: the hardened heart, the shallow heart, the crowded heart, and the receptive heart. Only the good soil produces a harvest (Matthew 13:3-23)."
+    },
+    {
+      "id": 61,
+      "topic": "Miracles of Jesus",
+      "difficulty": "medium",
+      "question": "What was the first miracle Jesus performed according to the Gospel of John?",
+      "options": {
+        "A": "Healing a blind man",
+        "B": "Raising Lazarus from the dead",
+        "C": "Feeding five thousand people",
+        "D": "Turning water into wine at Cana"
+      },
+      "correct_answer": "D",
+      "explanation": "The first miraculous sign Jesus performed was turning water into wine at a wedding in Cana of Galilee. This was the beginning of His signs (John 2:1-11)."
+    },
+    {
+      "id": 62,
+      "topic": "Miracles of Jesus",
+      "difficulty": "medium",
+      "question": "How many days had Lazarus been in the tomb when Jesus arrived to raise him?",
+      "options": {
+        "A": "Four days",
+        "B": "Three days",
+        "C": "Two days",
+        "D": "One day"
+      },
+      "correct_answer": "A",
+      "explanation": "By the time Jesus arrived, Lazarus had been in the tomb for four days, making his resurrection even more miraculous (John 11:17, 39)."
+    },
+    {
+      "id": 63,
+      "topic": "Miracles of Jesus",
+      "difficulty": "medium",
+      "question": "When Jesus fed the five thousand, how many loaves of bread and fish did they start with?",
+      "options": {
+        "A": "Seven loaves and three fish",
+        "B": "Two loaves and five fish",
+        "C": "Ten loaves and two fish",
+        "D": "Five loaves and two fish"
+      },
+      "correct_answer": "D",
+      "explanation": "A boy had five small barley loaves and two small fish. Jesus took these, gave thanks, and distributed them to the five thousand, with twelve baskets left over (John 6:9-13)."
+    },
+    {
+      "id": 64,
+      "topic": "The Transfiguration",
+      "difficulty": "medium",
+      "question": "Who appeared with Jesus during the Transfiguration on the mountain?",
+      "options": {
+        "A": "Abraham and David",
+        "B": "Moses and Elijah",
+        "C": "Isaiah and Jeremiah",
+        "D": "Enoch and Elijah"
+      },
+      "correct_answer": "B",
+      "explanation": "During the Transfiguration, Moses and Elijah appeared and talked with Jesus. The three disciples — Peter, James, and John — witnessed this (Matthew 17:3)."
+    },
+    {
+      "id": 65,
+      "topic": "The Transfiguration",
+      "difficulty": "medium",
+      "question": "What did the voice from the cloud say during the Transfiguration of Jesus?",
+      "options": {
+        "A": "'Rise and do not be afraid of this vision'",
+        "B": "'This is my prophet; he will free my people'",
+        "C": "'Holy is my Son; let all nations worship him'",
+        "D": "'This is my beloved Son... listen to him'"
+      },
+      "correct_answer": "D",
+      "explanation": "A voice from the cloud said: 'This is my Son, whom I love; with him I am well pleased. Listen to him!' (Matthew 17:5)."
+    },
+    {
+      "id": 66,
+      "topic": "The Last Supper",
+      "difficulty": "medium",
+      "question": "What did Jesus say the cup represented at the Last Supper?",
+      "options": {
+        "A": "God's anger against sinners",
+        "B": "The joy of heaven",
+        "C": "His blood of the covenant",
+        "D": "His tears for the world"
+      },
+      "correct_answer": "C",
+      "explanation": "Jesus took the cup and said: 'This is my blood of the covenant, which is poured out for many for the forgiveness of sins' (Matthew 26:28)."
+    },
+    {
+      "id": 67,
+      "topic": "The Passion of Christ",
+      "difficulty": "medium",
+      "question": "In which garden did Jesus pray before His arrest?",
+      "options": {
+        "A": "Garden of Joseph of Arimathea",
+        "B": "Garden of Siloam",
+        "C": "Garden of Eden",
+        "D": "Garden of Gethsemane"
+      },
+      "correct_answer": "D",
+      "explanation": "Jesus went with His disciples to Gethsemane, where He prayed: 'Father, if it is possible, may this cup be taken from me. Yet not as I will, but as you will' (Matthew 26:36-39)."
+    },
+    {
+      "id": 68,
+      "topic": "The Passion of Christ",
+      "difficulty": "medium",
+      "question": "Who betrayed Jesus to the chief priests and elders?",
+      "options": {
+        "A": "James",
+        "B": "Thomas",
+        "C": "Judas Iscariot",
+        "D": "Peter"
+      },
+      "correct_answer": "C",
+      "explanation": "Judas Iscariot went to the chief priests and agreed to betray Jesus for thirty pieces of silver (Matthew 26:14-16)."
+    },
+    {
+      "id": 69,
+      "topic": "The Passion of Christ",
+      "difficulty": "medium",
+      "question": "Who was the Roman governor who sentenced Jesus to death by crucifixion?",
+      "options": {
+        "A": "Felix",
+        "B": "Herod Antipas",
+        "C": "Caesar Augustus",
+        "D": "Pontius Pilate"
+      },
+      "correct_answer": "D",
+      "explanation": "Pontius Pilate, the Roman governor of Judea, ultimately sentenced Jesus to be crucified, even though he found no basis for a charge against Him (Matthew 27:24-26)."
+    },
+    {
+      "id": 70,
+      "topic": "The Resurrection",
+      "difficulty": "medium",
+      "question": "Who was the first person to whom the risen Jesus appeared according to the Gospel of John?",
+      "options": {
+        "A": "Peter",
+        "B": "The eleven apostles",
+        "C": "The two disciples on the Emmaus road",
+        "D": "Mary Magdalene"
+      },
+      "correct_answer": "D",
+      "explanation": "According to John 20:14-16, the risen Jesus first appeared to Mary Magdalene at the empty tomb. He called her name and she recognised Him."
+    },
+    {
+      "id": 71,
+      "topic": "The Resurrection",
+      "difficulty": "medium",
+      "question": "What did the angel say to the women who came to Jesus' tomb on the first day of the week?",
+      "options": {
+        "A": "'He has gone to prepare a place for you'",
+        "B": "'Go and tell the disciples to meet Him in Galilee this evening'",
+        "C": "'He is not here; he has risen'",
+        "D": "'Do not weep; the Lord will return soon'"
+      },
+      "correct_answer": "C",
+      "explanation": "The angel told the women: 'He is not here; he has risen, just as he said. Come and see the place where he lay' (Matthew 28:6)."
+    },
+    {
+      "id": 72,
+      "topic": "The Ascension",
+      "difficulty": "medium",
+      "question": "From where did Jesus ascend into heaven after His resurrection?",
+      "options": {
+        "A": "Mount Zion",
+        "B": "The Mount of Olives",
+        "C": "Jerusalem",
+        "D": "Bethlehem"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus led His disciples out to the vicinity of Bethany/Mount of Olives, blessed them, and was taken up into heaven (Luke 24:50-51, Acts 1:9-12)."
+    },
+    {
+      "id": 73,
+      "topic": "Pentecost and the Early Church",
+      "difficulty": "medium",
+      "question": "How many days after the ascension of Jesus did the Holy Spirit descend on the disciples at Pentecost?",
+      "options": {
+        "A": "Seven days",
+        "B": "Ten days",
+        "C": "Three days",
+        "D": "Forty days"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus ascended forty days after His resurrection (Acts 1:3) and commanded the disciples to wait in Jerusalem. Pentecost came fifty days after Passover, which was ten days after the ascension."
+    },
+    {
+      "id": 74,
+      "topic": "Pentecost and the Early Church",
+      "difficulty": "medium",
+      "question": "What sign accompanied the coming of the Holy Spirit at Pentecost in Acts 2?",
+      "options": {
+        "A": "Tongues of fire",
+        "B": "The temple curtain was torn in two",
+        "C": "A bright star appeared in the sky",
+        "D": "A great earthquake shook the city"
+      },
+      "correct_answer": "A",
+      "explanation": "On the day of Pentecost, a sound like a violent wind filled the house, and tongues of fire appeared and settled on each of the disciples. They were all filled with the Holy Spirit and began to speak in other tongues (Acts 2:2-4)."
+    },
+    {
+      "id": 75,
+      "topic": "Pentecost and the Early Church",
+      "difficulty": "medium",
+      "question": "How many people were added to the church after Peter's sermon on the day of Pentecost?",
+      "options": {
+        "A": "About 3,000",
+        "B": "About 500",
+        "C": "About 120",
+        "D": "About 5,000"
+      },
+      "correct_answer": "A",
+      "explanation": "After Peter's sermon at Pentecost, about three thousand were added to the church that day (Acts 2:41)."
+    },
+    {
+      "id": 76,
+      "topic": "The Early Church",
+      "difficulty": "medium",
+      "question": "Who was the first Christian martyr, stoned to death for his faith in Acts 7?",
+      "options": {
+        "A": "James the apostle",
+        "B": "Barnabas",
+        "C": "Stephen",
+        "D": "Philip the evangelist"
+      },
+      "correct_answer": "C",
+      "explanation": "Stephen, a man full of faith and the Holy Spirit, became the first Christian martyr after delivering a bold speech before the Sanhedrin. He was stoned to death while Saul looked on approvingly (Acts 7:54-60)."
+    },
+    {
+      "id": 77,
+      "topic": "The Conversion of Paul",
+      "difficulty": "medium",
+      "question": "Where was Saul (Paul) going when he had his vision of the risen Christ?",
+      "options": {
+        "A": "Corinth",
+        "B": "Damascus",
+        "C": "Jerusalem",
+        "D": "Antioch"
+      },
+      "correct_answer": "B",
+      "explanation": "Saul was travelling to Damascus with letters authorising him to arrest Christians when a bright light from heaven flashed around him and he heard the voice of Jesus (Acts 9:3)."
+    },
+    {
+      "id": 78,
+      "topic": "The Conversion of Paul",
+      "difficulty": "medium",
+      "question": "Who was the disciple who prayed for Saul and restored his sight in Damascus?",
+      "options": {
+        "A": "Ananias",
+        "B": "Philip",
+        "C": "Peter",
+        "D": "Barnabas"
+      },
+      "correct_answer": "A",
+      "explanation": "The Lord appeared to Ananias in a vision and sent him to Saul. When Ananias placed his hands on Saul, something like scales fell from Saul's eyes and he could see again (Acts 9:17-18)."
+    },
+    {
+      "id": 79,
+      "topic": "Paul's Missionary Journeys",
+      "difficulty": "medium",
+      "question": "Who accompanied Paul on his first missionary journey?",
+      "options": {
+        "A": "Barnabas and John Mark",
+        "B": "Aquila and Priscilla",
+        "C": "Silas and Timothy",
+        "D": "Luke and Titus"
+      },
+      "correct_answer": "A",
+      "explanation": "Barnabas and John Mark (also called John) accompanied Paul on his first missionary journey (Acts 13:2-5)."
+    },
+    {
+      "id": 80,
+      "topic": "Paul's Letters",
+      "difficulty": "medium",
+      "question": "In which book of the New Testament does Paul list the fruit of the Spirit?",
+      "options": {
+        "A": "Galatians",
+        "B": "Ephesians",
+        "C": "Romans",
+        "D": "Colossians"
+      },
+      "correct_answer": "A",
+      "explanation": "Paul lists the nine fruit of the Spirit in Galatians 5:22-23: love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness, and self-control."
+    },
+    {
+      "id": 81,
+      "topic": "Paul's Letters",
+      "difficulty": "medium",
+      "question": "What is the theme of Paul's letter to the Romans?",
+      "options": {
+        "A": "The proper conduct of church services",
+        "B": "Instructions for the handling of spiritual gifts",
+        "C": "Righteousness through faith in Christ",
+        "D": "The second coming of Christ"
+      },
+      "correct_answer": "C",
+      "explanation": "The central theme of Romans is the righteousness of God revealed in the gospel — that salvation comes by grace through faith in Jesus Christ for both Jews and Gentiles (Romans 1:16-17)."
+    },
+    {
+      "id": 82,
+      "topic": "Paul's Letters",
+      "difficulty": "medium",
+      "question": "In 1 Corinthians 13, what does Paul say is the greatest of the three enduring virtues?",
+      "options": {
+        "A": "Love",
+        "B": "Hope",
+        "C": "Wisdom",
+        "D": "Faith"
+      },
+      "correct_answer": "A",
+      "explanation": "Paul concludes his 'love chapter' with: 'And now these three remain: faith, hope and love. But the greatest of these is love' (1 Corinthians 13:13)."
+    },
+    {
+      "id": 83,
+      "topic": "Paul's Letters",
+      "difficulty": "medium",
+      "question": "Which of these are part of the armour of God in Ephesians 6?",
+      "options": {
+        "A": "The lamp of prayer and the oil of fasting",
+        "B": "The robe of patience and the ring of love",
+        "C": "The cross of Christ and the crown of life",
+        "D": "The belt of truth and the shield of faith"
+      },
+      "correct_answer": "D",
+      "explanation": "Paul describes the full armour of God in Ephesians 6:14-17: the belt of truth, breastplate of righteousness, gospel of peace (shoes), shield of faith, helmet of salvation, and the sword of the Spirit (Word of God)."
+    },
+    {
+      "id": 84,
+      "topic": "Paul's Letters",
+      "difficulty": "medium",
+      "question": "In his letter to the Philippians, where was Paul when he wrote the epistle?",
+      "options": {
+        "A": "In Athens",
+        "B": "In Corinth",
+        "C": "In Jerusalem",
+        "D": "In Rome in prison"
+      },
+      "correct_answer": "D",
+      "explanation": "Philippians is one of Paul's 'Prison Epistles,' written while Paul was imprisoned in Rome. He refers to his chains multiple times (Philippians 1:7, 13-14)."
+    },
+    {
+      "id": 85,
+      "topic": "The Book of Acts",
+      "difficulty": "medium",
+      "question": "What was the central issue debated at the Jerusalem Council in Acts 15?",
+      "options": {
+        "A": "Whether Gentile believers must be circumcised",
+        "B": "How to deal with false prophets",
+        "C": "Who should lead the church after James",
+        "D": "Whether Paul's letters should be accepted"
+      },
+      "correct_answer": "A",
+      "explanation": "The Jerusalem Council was convened to address whether Gentile converts needed to be circumcised and observe the Law of Moses for salvation. The council decided they did not (Acts 15:1-29)."
+    },
+    {
+      "id": 86,
+      "topic": "The Great Commission",
+      "difficulty": "medium",
+      "question": "What are the instructions Jesus gave to His disciples in the Great Commission (Matthew 28:19-20)?",
+      "options": {
+        "A": "Love God and your neighbour as yourself",
+        "B": "Make disciples of all nations and baptise them",
+        "C": "Return to Galilee and wait for the Spirit",
+        "D": "Remain in Jerusalem and build a new temple"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus commanded: 'Go and make disciples of all nations, baptising them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey everything I have commanded you' (Matthew 28:19-20)."
+    },
+    {
+      "id": 87,
+      "topic": "Christian Ethics — Love",
+      "difficulty": "medium",
+      "question": "According to Jesus in Mark 12:30-31, what are the two greatest commandments?",
+      "options": {
+        "A": "Pray always and fast regularly",
+        "B": "Love God and love your neighbour",
+        "C": "Keep the Sabbath and do not kill",
+        "D": "Honour your parents and pay tithes"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus declared: 'Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength' and 'Love your neighbour as yourself.' All the Law and Prophets hang on these (Mark 12:30-31)."
+    },
+    {
+      "id": 88,
+      "topic": "Christian Ethics — Forgiveness",
+      "difficulty": "medium",
+      "question": "When Peter asked Jesus how many times he should forgive his brother — up to seven times — what did Jesus answer?",
+      "options": {
+        "A": "Three times, and then seek justice",
+        "B": "Seven times is enough",
+        "C": "As many times as he asks sincerely",
+        "D": "Seventy times seven"
+      },
+      "correct_answer": "D",
+      "explanation": "Jesus told Peter he should forgive not seven times but seventy-seven times (or seventy times seven), emphasising unlimited forgiveness (Matthew 18:22)."
+    },
+    {
+      "id": 89,
+      "topic": "Christian Ethics — Service",
+      "difficulty": "medium",
+      "question": "What lesson about service did Jesus teach by washing His disciples' feet in John 13?",
+      "options": {
+        "A": "The greatest should serve others",
+        "B": "Humility is only for leaders and teachers",
+        "C": "Cleanliness is essential for worship",
+        "D": "Physical cleansing is as important as spiritual cleansing"
+      },
+      "correct_answer": "A",
+      "explanation": "By washing His disciples' feet, Jesus demonstrated servant leadership. He told them: 'No servant is greater than his master...now that you know these things, you will be blessed if you do them' (John 13:16-17)."
+    },
+    {
+      "id": 90,
+      "topic": "Christian Ethics — Stewardship",
+      "difficulty": "medium",
+      "question": "In the Parable of the Talents (Matthew 25), what happened to the servant who buried his one talent?",
+      "options": {
+        "A": "He was given a second chance to invest it",
+        "B": "He was given more talents because of his caution",
+        "C": "His talent was taken from him",
+        "D": "He was praised for protecting the master's money"
+      },
+      "correct_answer": "C",
+      "explanation": "The master was furious with the servant who buried his talent, calling him wicked and lazy. The talent was taken from him and given to the one with ten, and he was thrown into outer darkness (Matthew 25:26-30)."
+    },
+    {
+      "id": 91,
+      "topic": "The Holy Spirit",
+      "difficulty": "medium",
+      "question": "What title did Jesus use for the Holy Spirit in John 14, describing the Spirit as one who helps and advocates for believers?",
+      "options": {
+        "A": "The Spirit of prophecy",
+        "B": "The Almighty Spirit",
+        "C": "The Comforter",
+        "D": "The Sanctifier"
+      },
+      "correct_answer": "C",
+      "explanation": "Jesus promised to send the Paraclete (translated as Comforter, Counsellor, or Advocate in various versions), the Holy Spirit, who would teach the disciples all things (John 14:16, 26)."
+    },
+    {
+      "id": 92,
+      "topic": "The Holy Spirit",
+      "difficulty": "medium",
+      "question": "What does Paul say about the fruit of the Spirit in Galatians 5:22-23?",
+      "options": {
+        "A": "It includes prophecy and healing",
+        "B": "It includes speaking in tongues",
+        "C": "It includes wisdom and knowledge",
+        "D": "It includes love, joy and peace"
+      },
+      "correct_answer": "D",
+      "explanation": "Paul lists nine qualities as the fruit of the Spirit in Galatians 5:22-23: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control."
+    },
+    {
+      "id": 93,
+      "topic": "Salvation and Grace",
+      "difficulty": "medium",
+      "question": "According to Ephesians 2:8-9, how is a person saved?",
+      "options": {
+        "A": "By doing good works and keeping the commandments",
+        "B": "By praying and fasting regularly",
+        "C": "By being baptised and confirmed in the church",
+        "D": "By grace through faith"
+      },
+      "correct_answer": "D",
+      "explanation": "Paul states: 'For it is by grace you have been saved, through faith — and this is not from yourselves, it is the gift of God — not by works, so that no one can boast' (Ephesians 2:8-9)."
+    },
+    {
+      "id": 94,
+      "topic": "The Church",
+      "difficulty": "medium",
+      "question": "What event is regarded as the birth of the Christian church?",
+      "options": {
+        "A": "The Last Supper of Jesus with His disciples",
+        "B": "The coming of the Holy Spirit at Pentecost",
+        "C": "The baptism of Jesus",
+        "D": "The resurrection of Jesus"
+      },
+      "correct_answer": "B",
+      "explanation": "The descent of the Holy Spirit at Pentecost (Acts 2) is widely regarded as the birthday of the Christian church, when believers were filled with the Spirit and the first converts were added."
+    },
+    {
+      "id": 95,
+      "topic": "The Church",
+      "difficulty": "medium",
+      "question": "According to Acts 2:42, which activities characterised the life of the early church?",
+      "options": {
+        "A": "Preaching, miracles, tongues and prophecy",
+        "B": "Teaching, fellowship, breaking of bread and prayer",
+        "C": "Singing, tithing, baptism and confirmation",
+        "D": "Evangelism, healing, fasting and almsgiving"
+      },
+      "correct_answer": "B",
+      "explanation": "Acts 2:42 says: 'They devoted themselves to the apostles' teaching and to fellowship, to the breaking of bread and to prayer.' These four activities defined the early church community."
+    },
+    {
+      "id": 96,
+      "topic": "Prayer",
+      "difficulty": "medium",
+      "question": "In what context did Jesus say: 'Ask and it will be given to you; seek and you will find; knock and the door will be opened to you'?",
+      "options": {
+        "A": "In the Sermon on the Mount",
+        "B": "While teaching in the temple courts",
+        "C": "During the Last Supper",
+        "D": "When healing the blind man"
+      },
+      "correct_answer": "A",
+      "explanation": "Jesus made this statement about persistent prayer during the Sermon on the Mount in Matthew 7:7-8, encouraging His disciples to ask, seek, and knock in prayer."
+    },
+    {
+      "id": 97,
+      "topic": "Faith",
+      "difficulty": "medium",
+      "question": "In Hebrews 11:1, how is faith defined?",
+      "options": {
+        "A": "The power to perform miracles",
+        "B": "The substance of things hoped for",
+        "C": "Believing something without a reason",
+        "D": "Trust in the promises of friends"
+      },
+      "correct_answer": "B",
+      "explanation": "Hebrews 11:1 defines faith as 'the substance of things hoped for, the evidence of things not seen' (KJV), or 'confidence in what we hope for and assurance about what we do not see' (NIV)."
+    },
+    {
+      "id": 98,
+      "topic": "The Kingdom of God",
+      "difficulty": "medium",
+      "question": "In the Parable of the Mustard Seed, Jesus compared the kingdom of God to a mustard seed to show what?",
+      "options": {
+        "A": "The kingdom of God belongs only to those who plant seeds of righteousness",
+        "B": "It grows from something very small",
+        "C": "The kingdom of God produces great fruit when planted in good soil",
+        "D": "The kingdom of God is hidden from those who do not seek it"
+      },
+      "correct_answer": "B",
+      "explanation": "The Parable of the Mustard Seed (Matthew 13:31-32) teaches that the kingdom of God, though it begins as the smallest of seeds, grows to become the largest of garden plants — illustrating its humble beginning and extraordinary growth."
+    },
+    {
+      "id": 99,
+      "topic": "John the Baptist",
+      "difficulty": "medium",
+      "question": "John the Baptist was the son of which priest?",
+      "options": {
+        "A": "Annas",
+        "B": "Simeon",
+        "C": "Zechariah",
+        "D": "Caiaphas"
+      },
+      "correct_answer": "C",
+      "explanation": "John the Baptist was the son of Zechariah (a priest) and Elizabeth. His birth was announced by the angel Gabriel to Zechariah in the temple (Luke 1:5-13)."
+    },
+    {
+      "id": 100,
+      "topic": "John the Baptist",
+      "difficulty": "medium",
+      "question": "John the Baptist was imprisoned and later beheaded because of whose request?",
+      "options": {
+        "A": "The Pharisees, who feared his growing influence",
+        "B": "The chief priests, who accused him of blasphemy",
+        "C": "Pontius Pilate, after a public trial",
+        "D": "Herodias's daughter"
+      },
+      "correct_answer": "D",
+      "explanation": "Herod arrested John because John rebuked him for marrying Herodias. Herodias's daughter pleased Herod with her dancing and, prompted by her mother, asked for John's head (Matthew 14:3-11)."
+    },
+    {
+      "id": 101,
+      "topic": "The Disciples",
+      "difficulty": "medium",
+      "question": "Which of Jesus' disciples was a tax collector before being called?",
+      "options": {
+        "A": "Bartholomew",
+        "B": "Matthew (Levi)",
+        "C": "Simon Peter",
+        "D": "Andrew"
+      },
+      "correct_answer": "B",
+      "explanation": "Matthew, also called Levi, was a tax collector sitting at his tax booth when Jesus called him to follow Him (Matthew 9:9, Mark 2:14)."
+    },
+    {
+      "id": 102,
+      "topic": "The Disciples",
+      "difficulty": "medium",
+      "question": "Which disciple doubted the resurrection of Jesus until he saw and touched Jesus' wounds?",
+      "options": {
+        "A": "James",
+        "B": "Thomas",
+        "C": "Philip",
+        "D": "Peter"
+      },
+      "correct_answer": "B",
+      "explanation": "Thomas (also called Didymus) declared he would not believe unless he saw and touched the nail marks in Jesus' hands and the wound in His side. When Jesus appeared to him, he confessed: 'My Lord and my God!' (John 20:24-28)."
+    },
+    {
+      "id": 103,
+      "topic": "Peter",
+      "difficulty": "medium",
+      "question": "What was Peter's original name before Jesus gave him a new one?",
+      "options": {
+        "A": "Simon",
+        "B": "James",
+        "C": "John",
+        "D": "Andrew"
+      },
+      "correct_answer": "A",
+      "explanation": "Peter's original name was Simon, son of Jonah. Jesus renamed him Peter (meaning 'rock'), declaring that on this rock He would build His church (Matthew 16:17-18)."
+    },
+    {
+      "id": 104,
+      "topic": "Peter",
+      "difficulty": "medium",
+      "question": "How many times did Peter deny knowing Jesus before the rooster crowed?",
+      "options": {
+        "A": "Once",
+        "B": "Three times",
+        "C": "Twice",
+        "D": "Four times"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus predicted that Peter would deny Him three times before the rooster crowed. This prediction was fulfilled on the night of Jesus' arrest (Matthew 26:69-75)."
+    },
+    {
+      "id": 105,
+      "topic": "Ruth and Naomi",
+      "difficulty": "medium",
+      "question": "What did Ruth say to Naomi when Naomi urged her to return to her own people?",
+      "options": {
+        "A": "'I cannot leave you because you have been so kind to me'",
+        "B": "'God has commanded me to follow you to your homeland'",
+        "C": "'Your people will be my people, and your God my God'",
+        "D": "'Let me return so that I may find a husband in Bethlehem'"
+      },
+      "correct_answer": "C",
+      "explanation": "Ruth's famous declaration of loyalty in Ruth 1:16: 'Where you go I will go, and where you stay I will stay. Your people will be my people and your God my God.'"
+    },
+    {
+      "id": 106,
+      "topic": "The Psalms",
+      "difficulty": "medium",
+      "question": "Who is traditionally credited as the author of most of the Psalms?",
+      "options": {
+        "A": "Asaph",
+        "B": "Solomon",
+        "C": "Moses",
+        "D": "David"
+      },
+      "correct_answer": "D",
+      "explanation": "King David is traditionally credited with composing a large number of the Psalms. Many Psalms bear superscriptions attributing them to David."
+    },
+    {
+      "id": 107,
+      "topic": "The Psalms",
+      "difficulty": "medium",
+      "question": "What is the main declaration of Psalm 23:1?",
+      "options": {
+        "A": "The Lord is my rock and my salvation",
+        "B": "God is our refuge and strength",
+        "C": "The Lord is my shepherd",
+        "D": "O Lord, you have searched me and known me"
+      },
+      "correct_answer": "C",
+      "explanation": "Psalm 23 begins with the famous words: 'The Lord is my shepherd, I lack nothing (I shall not want).' It is one of the most beloved Psalms, expressing trust and comfort in God's care."
+    },
+    {
+      "id": 108,
+      "topic": "The Proverbs",
+      "difficulty": "medium",
+      "question": "According to Proverbs 9:10, what is the beginning of wisdom?",
+      "options": {
+        "A": "Keeping silent and observing the world",
+        "B": "Listening to your parents",
+        "C": "Studying the scriptures diligently",
+        "D": "The fear of the Lord"
+      },
+      "correct_answer": "D",
+      "explanation": "Proverbs 9:10 states: 'The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding.'"
+    },
+    {
+      "id": 109,
+      "topic": "Daniel",
+      "difficulty": "medium",
+      "question": "Why were Daniel's three friends (Shadrach, Meshach, and Abednego) thrown into the fiery furnace?",
+      "options": {
+        "A": "They were found reading the Hebrew scriptures",
+        "B": "They planned to kill King Nebuchadnezzar",
+        "C": "They refused to worship the king's golden image",
+        "D": "They refused to interpret the king's dream"
+      },
+      "correct_answer": "C",
+      "explanation": "Shadrach, Meshach, and Abednego refused to bow down and worship the golden image King Nebuchadnezzar had erected. As punishment, he ordered them thrown into the blazing furnace (Daniel 3:12-20)."
+    },
+    {
+      "id": 110,
+      "topic": "Daniel",
+      "difficulty": "medium",
+      "question": "Why was Daniel thrown into the lions' den in Daniel 6?",
+      "options": {
+        "A": "He refused to serve in the government",
+        "B": "He refused to eat the food of the king",
+        "C": "He prayed to God against the king's decree",
+        "D": "He interpreted a dream that angered the king"
+      },
+      "correct_answer": "C",
+      "explanation": "Jealous officials tricked King Darius into signing a decree forbidding prayer to any god except the king. Daniel continued to pray to God three times a day and was thrown into the lions' den (Daniel 6:10-16)."
+    },
+    {
+      "id": 111,
+      "topic": "The Exile and Return",
+      "difficulty": "medium",
+      "question": "Which Babylonian king ordered the destruction of Jerusalem and the deportation of the Jews to Babylon?",
+      "options": {
+        "A": "Darius the Mede",
+        "B": "Cyrus the Great",
+        "C": "Belshazzar",
+        "D": "Nebuchadnezzar"
+      },
+      "correct_answer": "D",
+      "explanation": "King Nebuchadnezzar of Babylon destroyed Jerusalem and the temple, and deported the Jews to Babylon in multiple waves (2 Kings 24-25, Jeremiah 52)."
+    },
+    {
+      "id": 112,
+      "topic": "The Exile and Return",
+      "difficulty": "medium",
+      "question": "Which Persian king issued a decree allowing the Jews to return from exile and rebuild the temple in Jerusalem?",
+      "options": {
+        "A": "Darius",
+        "B": "Artaxerxes",
+        "C": "Cyrus",
+        "D": "Ahasuerus"
+      },
+      "correct_answer": "C",
+      "explanation": "King Cyrus of Persia issued a decree in 538 BC allowing the Jews to return to Jerusalem and rebuild the temple. This fulfilled the prophecy of Jeremiah (Ezra 1:1-4)."
+    },
+    {
+      "id": 113,
+      "topic": "Ezra and Nehemiah",
+      "difficulty": "medium",
+      "question": "Nehemiah's primary task when he returned to Jerusalem was to",
+      "options": {
+        "A": "Reform corrupt religious practices",
+        "B": "Rebuild the temple of God",
+        "C": "Rebuild the walls of Jerusalem",
+        "D": "Teach the people the Law of Moses"
+      },
+      "correct_answer": "C",
+      "explanation": "Nehemiah was the governor who led the effort to rebuild the broken-down walls of Jerusalem despite opposition from Sanballat and Tobiah. The walls were completed in 52 days (Nehemiah 6:15)."
+    },
+    {
+      "id": 114,
+      "topic": "Esther",
+      "difficulty": "medium",
+      "question": "What is Mordecai's famous statement to Esther that encouraged her to approach the king about Haman's plot?",
+      "options": {
+        "A": "'Go to the king at once and ask him to spare your own life and mine'",
+        "B": "'Who knows whether you have come to the kingdom for such a time as this?'",
+        "C": "'God has placed you here; do not be afraid of Haman or his sons'",
+        "D": "'Do not speak to the king until the days of fasting have ended'"
+      },
+      "correct_answer": "B",
+      "explanation": "Mordecai challenged Esther: '...who knows whether you have not come to the kingdom for such a time as this?' (Esther 4:14). This motivated Esther to act courageously despite the risk."
+    },
+    {
+      "id": 115,
+      "topic": "Job",
+      "difficulty": "medium",
+      "question": "What was Job's response when God allowed Satan to take away his wealth, children, and health?",
+      "options": {
+        "A": "He worshipped and praised the name of God",
+        "B": "He blamed his friends for his misfortune",
+        "C": "He asked God why He had forsaken him",
+        "D": "He cursed God and went into hiding"
+      },
+      "correct_answer": "A",
+      "explanation": "After losing his possessions and children, Job fell to the ground and worshipped, saying: 'The Lord gave and the Lord has taken away; may the name of the Lord be praised' (Job 1:20-21)."
+    },
+    {
+      "id": 116,
+      "topic": "The Beatitudes",
+      "difficulty": "medium",
+      "question": "According to Matthew 5:5, what is promised to the meek?",
+      "options": {
+        "A": "They will be called children of God",
+        "B": "They will be shown mercy",
+        "C": "They will see God",
+        "D": "They will inherit the earth"
+      },
+      "correct_answer": "D",
+      "explanation": "The third Beatitude states: 'Blessed are the meek, for they will inherit the earth' (Matthew 5:5)."
+    },
+    {
+      "id": 117,
+      "topic": "The Beatitudes",
+      "difficulty": "medium",
+      "question": "According to Matthew 5:8, what is promised to the pure in heart?",
+      "options": {
+        "A": "They will be filled",
+        "B": "They will be called children of God",
+        "C": "They will receive comfort",
+        "D": "They will see God"
+      },
+      "correct_answer": "D",
+      "explanation": "Matthew 5:8 states: 'Blessed are the pure in heart, for they will see God.'"
+    },
+    {
+      "id": 118,
+      "topic": "The Apostle John",
+      "difficulty": "medium",
+      "question": "On which island did the Apostle John receive the vision recorded in the book of Revelation?",
+      "options": {
+        "A": "Crete",
+        "B": "Patmos",
+        "C": "Malta",
+        "D": "Cyprus"
+      },
+      "correct_answer": "B",
+      "explanation": "John wrote: 'I, John, your brother and companion in the suffering and kingdom and patient endurance that are ours in Jesus, was on the island of Patmos' when he received the Revelation (Revelation 1:9)."
+    },
+    {
+      "id": 119,
+      "topic": "Revelation",
+      "difficulty": "medium",
+      "question": "To how many churches in Asia Minor was the Book of Revelation primarily addressed?",
+      "options": {
+        "A": "Five",
+        "B": "Three",
+        "C": "Seven",
+        "D": "Twelve"
+      },
+      "correct_answer": "C",
+      "explanation": "The Book of Revelation was addressed to seven churches in Asia Minor: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea (Revelation 1:11)."
+    },
+    {
+      "id": 120,
+      "topic": "Revelation",
+      "difficulty": "medium",
+      "question": "What is described as the 'river of life' in Revelation 22?",
+      "options": {
+        "A": "A river flowing from the throne of God",
+        "B": "A river of tears shed by the saints",
+        "C": "A river formed from the blood of martyrs",
+        "D": "A river of gold flowing through the city"
+      },
+      "correct_answer": "A",
+      "explanation": "Revelation 22:1 describes 'the river of the water of life, as clear as crystal, flowing from the throne of God and of the Lamb.' The tree of life stands on each side of the river."
+    },
+    {
+      "id": 121,
+      "topic": "Noah and the Flood",
+      "difficulty": "medium",
+      "question": "What was the name of the mountain range on which Noah's ark came to rest after the flood?",
+      "options": {
+        "A": "Mount Carmel",
+        "B": "Mount Sinai",
+        "C": "Mount Ararat",
+        "D": "Mount Zion"
+      },
+      "correct_answer": "C",
+      "explanation": "The ark came to rest on the mountains of Ararat on the seventeenth day of the seventh month (Genesis 8:4)."
+    },
+    {
+      "id": 122,
+      "topic": "The Tower of Babel",
+      "difficulty": "medium",
+      "question": "According to Genesis 11, why did the people at Babel build a city and a tower?",
+      "options": {
+        "A": "To worship the sun and the moon",
+        "B": "To escape from another flood",
+        "C": "To make a name for themselves",
+        "D": "To avoid paying taxes to the king"
+      },
+      "correct_answer": "C",
+      "explanation": "Genesis 11:4 says that they wanted to make a name for themselves so that they would not be scattered over the earth."
+    },
+    {
+      "id": 123,
+      "topic": "Abraham",
+      "difficulty": "medium",
+      "question": "How old was Abraham when God promised him a son through his wife Sarah?",
+      "options": {
+        "A": "110 years old",
+        "B": "99 years old",
+        "C": "70 years old",
+        "D": "80 years old"
+      },
+      "correct_answer": "B",
+      "explanation": "Abraham fell face-down and laughed when God promised him a son, for he was a hundred years old and Sarah was ninety. God made this promise when Abraham was 99 (Genesis 17:1, 17)."
+    },
+    {
+      "id": 124,
+      "topic": "Jacob",
+      "difficulty": "medium",
+      "question": "What new name did God give Jacob after he wrestled with the divine being at Peniel?",
+      "options": {
+        "A": "Benjamin",
+        "B": "Judah",
+        "C": "Israel",
+        "D": "Joseph"
+      },
+      "correct_answer": "C",
+      "explanation": "After wrestling through the night, the divine being changed Jacob's name to Israel, saying: 'because you have struggled with God and with humans and have overcome' (Genesis 32:28)."
+    },
+    {
+      "id": 125,
+      "topic": "Moses",
+      "difficulty": "medium",
+      "question": "What was the name of the father-in-law of Moses, a priest of Midian?",
+      "options": {
+        "A": "Jethro",
+        "B": "Aaron",
+        "C": "Hobab",
+        "D": "Caleb"
+      },
+      "correct_answer": "A",
+      "explanation": "Moses's father-in-law was Jethro (also called Reuel), the priest of Midian. Moses married his daughter Zipporah (Exodus 2:16-21, 18:1)."
+    },
+    {
+      "id": 126,
+      "topic": "The Passover",
+      "difficulty": "medium",
+      "question": "What were the Israelites commanded to put on their door frames during the first Passover?",
+      "options": {
+        "A": "A white cloth",
+        "B": "Oil from the temple",
+        "C": "The blood of a lamb",
+        "D": "A mark in charcoal"
+      },
+      "correct_answer": "C",
+      "explanation": "God commanded the Israelites to take some of the blood of the Passover lamb and put it on the sides and tops of their door frames. When the Lord passed through to strike down the firstborn, He would pass over the houses with blood on the door frames (Exodus 12:7, 13)."
+    },
+    {
+      "id": 127,
+      "topic": "The Wilderness Journey",
+      "difficulty": "medium",
+      "question": "What was the bread from heaven called that God provided for the Israelites in the wilderness?",
+      "options": {
+        "A": "Manna",
+        "B": "Shewbread",
+        "C": "The bread of life",
+        "D": "The bread of angels"
+      },
+      "correct_answer": "A",
+      "explanation": "God provided manna for the Israelites in the wilderness — a flake-like food that appeared on the ground each morning. They were to gather only what was needed for each day (Exodus 16:14-31)."
+    },
+    {
+      "id": 128,
+      "topic": "The Wilderness Journey",
+      "difficulty": "medium",
+      "question": "Why were the Israelites condemned to wander in the wilderness for forty years?",
+      "options": {
+        "A": "They intermarried with foreign peoples",
+        "B": "They repeatedly complained about Moses's leadership",
+        "C": "They built the golden calf and worshipped it",
+        "D": "They believed the report of the fearful spies"
+      },
+      "correct_answer": "D",
+      "explanation": "After the twelve spies returned from Canaan, ten gave a fearful report and the people refused to enter. God's punishment was forty years of wilderness wandering — one year for each day of the spying mission (Numbers 14:33-34)."
+    },
+    {
+      "id": 129,
+      "topic": "The Tabernacle",
+      "difficulty": "medium",
+      "question": "What was kept inside the Ark of the Covenant?",
+      "options": {
+        "A": "The tablets of the Ten Commandments",
+        "B": "The crown of King David",
+        "C": "The priestly garments of Aaron",
+        "D": "The golden lampstand and incense"
+      },
+      "correct_answer": "A",
+      "explanation": "The Ark of the Covenant contained: the gold jar of manna, Aaron's staff that had budded, and the stone tablets of the covenant (Hebrews 9:4)."
+    },
+    {
+      "id": 130,
+      "topic": "Saul and David",
+      "difficulty": "medium",
+      "question": "What was the name of Saul's son who was a close friend of David?",
+      "options": {
+        "A": "Ish-Bosheth",
+        "B": "Abishai",
+        "C": "Jonathan",
+        "D": "Abner"
+      },
+      "correct_answer": "C",
+      "explanation": "Jonathan, Saul's son, loved David as himself and made a covenant of friendship with him. Jonathan even protected David from Saul's wrath (1 Samuel 18:1-4, 19-20)."
+    },
+    {
+      "id": 131,
+      "topic": "Solomon and the Temple",
+      "difficulty": "medium",
+      "question": "How many years did Solomon take to build the temple in Jerusalem?",
+      "options": {
+        "A": "Twelve years",
+        "B": "Seven years",
+        "C": "Three years",
+        "D": "Five years"
+      },
+      "correct_answer": "B",
+      "explanation": "Solomon built the temple over seven years (1 Kings 6:38). It was begun in the fourth year of his reign and completed in the eleventh year."
+    },
+    {
+      "id": 132,
+      "topic": "The Divided Kingdom",
+      "difficulty": "medium",
+      "question": "After Solomon's death, the kingdom of Israel divided into two. What were the two kingdoms called?",
+      "options": {
+        "A": "Judah and Benjamin",
+        "B": "Samaria and Jerusalem",
+        "C": "Ephraim and Manasseh",
+        "D": "Israel and Judah"
+      },
+      "correct_answer": "D",
+      "explanation": "After Rehoboam refused to reduce the heavy taxes, the ten northern tribes split off to form the Northern Kingdom (Israel), while Judah and Benjamin remained as the Southern Kingdom (Judah) under Rehoboam (1 Kings 12)."
+    },
+    {
+      "id": 133,
+      "topic": "The Prophets",
+      "difficulty": "medium",
+      "question": "Which prophet was known as the 'weeping prophet' because of his grief over the sins of Israel?",
+      "options": {
+        "A": "Ezekiel",
+        "B": "Jeremiah",
+        "C": "Isaiah",
+        "D": "Hosea"
+      },
+      "correct_answer": "B",
+      "explanation": "Jeremiah is often called the 'weeping prophet' because of his deep emotional laments over the sins of Judah and the impending judgment. His writings are filled with grief and anguish."
+    },
+    {
+      "id": 134,
+      "topic": "Jonah",
+      "difficulty": "medium",
+      "question": "To which city was Jonah originally commanded to go and preach?",
+      "options": {
+        "A": "Damascus",
+        "B": "Tyre",
+        "C": "Nineveh",
+        "D": "Babylon"
+      },
+      "correct_answer": "C",
+      "explanation": "God commanded Jonah to go to Nineveh, the capital of Assyria, and preach against its wickedness. Instead, Jonah fled toward Tarshish (Jonah 1:1-3)."
+    },
+    {
+      "id": 135,
+      "topic": "Jonah",
+      "difficulty": "medium",
+      "question": "How long was Jonah inside the great fish?",
+      "options": {
+        "A": "Seven days and seven nights",
+        "B": "One day and night",
+        "C": "Two days and nights",
+        "D": "Three days and three nights"
+      },
+      "correct_answer": "D",
+      "explanation": "Jonah was in the belly of the huge fish three days and three nights. Jesus later used this as a sign of His own three days in the grave (Jonah 1:17, Matthew 12:40)."
+    },
+    {
+      "id": 136,
+      "topic": "Jesus and the Law",
+      "difficulty": "medium",
+      "question": "In the Sermon on the Mount, what did Jesus say He came to do with the Law and the Prophets?",
+      "options": {
+        "A": "To fulfil them",
+        "B": "Abolish them and replace them with a new set of rules",
+        "C": "Simplify them so everyone could understand",
+        "D": "Interpret them according to the traditions of the elders"
+      },
+      "correct_answer": "A",
+      "explanation": "Jesus stated: 'Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfil them' (Matthew 5:17)."
+    },
+    {
+      "id": 137,
+      "topic": "Jesus and the Pharisees",
+      "difficulty": "medium",
+      "question": "What did Jesus mean when He told His disciples to beware of the 'yeast of the Pharisees'?",
+      "options": {
+        "A": "The Pharisees were making false bread offerings",
+        "B": "The false teaching of the Pharisees",
+        "C": "The Pharisees were corrupting the food supply in Jerusalem",
+        "D": "They should not eat food prepared by Pharisees"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus warned His disciples to be on their guard against the yeast of the Pharisees and Sadducees. Matthew 16:12 explains this referred to their teaching — especially their hypocrisy and false doctrine."
+    },
+    {
+      "id": 138,
+      "topic": "Women in the Bible",
+      "difficulty": "medium",
+      "question": "According to John 12, which woman anointed Jesus' feet with perfume and wiped them with her hair?",
+      "options": {
+        "A": "Salome",
+        "B": "Mary of Bethany",
+        "C": "Mary the mother of Jesus",
+        "D": "Martha"
+      },
+      "correct_answer": "B",
+      "explanation": "In John 12:3, Mary of Bethany, the sister of Martha and Lazarus, anointed the feet of Jesus with costly perfume and wiped them with her hair."
+    },
+    {
+      "id": 139,
+      "topic": "The Rich Young Ruler",
+      "difficulty": "medium",
+      "question": "What did Jesus tell the rich young ruler to do in order to have eternal life (Mark 10:21)?",
+      "options": {
+        "A": "Fast and pray every day",
+        "B": "Sell all he had and give to the poor",
+        "C": "Love God and neighbour above everything else",
+        "D": "Keep all the commandments from his youth and attend the temple regularly"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus told the young man: 'Go, sell everything you have and give to the poor, and you will have treasure in heaven. Then come, follow me' (Mark 10:21). The man went away sad because he had great wealth."
+    },
+    {
+      "id": 140,
+      "topic": "Zacchaeus",
+      "difficulty": "medium",
+      "question": "Why did Zacchaeus climb a sycamore tree in Luke 19?",
+      "options": {
+        "A": "He was testing whether Jesus would notice him",
+        "B": "He was hiding from the crowd who wanted to kill him",
+        "C": "He was too short to see Jesus",
+        "D": "He was trying to drop a gift on Jesus as He passed"
+      },
+      "correct_answer": "C",
+      "explanation": "Zacchaeus was a chief tax collector who was short in stature. He ran ahead and climbed a sycamore-fig tree to see Jesus because he could not see over the crowd (Luke 19:3-4)."
+    },
+    {
+      "id": 141,
+      "topic": "Christian Stewardship",
+      "difficulty": "medium",
+      "question": "In 2 Corinthians 9:7, what kind of giver does God love?",
+      "options": {
+        "A": "A generous giver",
+        "B": "A cheerful giver",
+        "C": "A sacrificial giver",
+        "D": "A consistent giver"
+      },
+      "correct_answer": "B",
+      "explanation": "Paul writes: 'Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver' (2 Corinthians 9:7)."
+    },
+    {
+      "id": 142,
+      "topic": "Christian Living",
+      "difficulty": "medium",
+      "question": "According to Romans 12:2, what should Christians do with their minds?",
+      "options": {
+        "A": "Submit them entirely to church authority",
+        "B": "Focus only on heavenly things and not earthly concerns",
+        "C": "Fill them with the knowledge of the law",
+        "D": "Be transformed by the renewing of their minds"
+      },
+      "correct_answer": "D",
+      "explanation": "Romans 12:2 says: 'Do not conform to the pattern of this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what God's will is — his good, pleasing and perfect will.'"
+    },
+    {
+      "id": 143,
+      "topic": "The Lord's Prayer",
+      "difficulty": "medium",
+      "question": "The Lord's Prayer begins with which phrase?",
+      "options": {
+        "A": "'Father Lord who rules in heaven'",
+        "B": "'Almighty God who art in heaven'",
+        "C": "'Our Father in heaven'",
+        "D": "'Holy Father, Creator of heaven'"
+      },
+      "correct_answer": "C",
+      "explanation": "The Lord's Prayer as recorded in Matthew 6:9 begins: 'Our Father in heaven, hallowed be your name.' It is the model prayer Jesus taught His disciples."
+    },
+    {
+      "id": 144,
+      "topic": "Elisha",
+      "difficulty": "medium",
+      "question": "What did Elisha do when a group of boys mocked him, calling him 'baldhead'?",
+      "options": {
+        "A": "He cursed them and bears attacked them",
+        "B": "He ignored them and continued his journey",
+        "C": "He prayed and a great wind scattered them",
+        "D": "He called down fire from heaven on them"
+      },
+      "correct_answer": "A",
+      "explanation": "When boys from Bethel mocked Elisha, he turned and called down a curse on them in the name of the Lord. Two bears came out of the woods and mauled forty-two of the boys (2 Kings 2:23-24)."
+    },
+    {
+      "id": 145,
+      "topic": "Elisha",
+      "difficulty": "medium",
+      "question": "Naaman, the commander of the Aramean army, was healed of leprosy by Elisha. What was he told to do?",
+      "options": {
+        "A": "Wash in the Jordan River seven times",
+        "B": "Offer a sacrifice on Mount Carmel",
+        "C": "Touch the hem of Elisha's garment",
+        "D": "Anoint himself with oil and pray"
+      },
+      "correct_answer": "A",
+      "explanation": "Elisha sent a messenger telling Naaman to go and wash himself seven times in the Jordan River, and he would be cleansed. At first Naaman was insulted, but eventually obeyed and was healed (2 Kings 5:10-14)."
+    },
+    {
+      "id": 146,
+      "topic": "Hezekiah",
+      "difficulty": "medium",
+      "question": "What miracle occurred regarding Hezekiah's illness and his prayer to God in 2 Kings 20?",
+      "options": {
+        "A": "His enemies were struck with blindness",
+        "B": "An angel brought him back from the dead",
+        "C": "His lost sight was restored to him",
+        "D": "Fifteen years were added to his life"
+      },
+      "correct_answer": "D",
+      "explanation": "When Hezekiah prayed after being told he would die, God heard his prayer, added fifteen years to his life, and as a sign made the shadow on Ahaz's sundial go back ten steps (2 Kings 20:1-11)."
+    },
+    {
+      "id": 147,
+      "topic": "The Book of Acts — Peter",
+      "difficulty": "medium",
+      "question": "In Acts 3, Peter and John healed a man at the Beautiful Gate of the temple. What was the man's condition?",
+      "options": {
+        "A": "He was a leper",
+        "B": "He had been lame from birth",
+        "C": "He was blind from birth",
+        "D": "He was deaf and mute"
+      },
+      "correct_answer": "B",
+      "explanation": "A man lame from birth was being carried to the Beautiful Gate of the temple daily to beg. Peter, in the name of Jesus Christ, commanded him to walk, and he was immediately healed (Acts 3:2-8)."
+    },
+    {
+      "id": 148,
+      "topic": "Ananias and Sapphira",
+      "difficulty": "medium",
+      "question": "What sin did Ananias and Sapphira commit in Acts 5?",
+      "options": {
+        "A": "They refused to share their possessions with the church",
+        "B": "They accused the apostles of embezzling church funds",
+        "C": "They worshipped idols in secret",
+        "D": "They lied about the price of their land"
+      },
+      "correct_answer": "D",
+      "explanation": "Ananias and Sapphira sold a piece of property but secretly kept part of the money while claiming they gave all of it. Peter confronted Ananias: 'You have not lied just to human beings but to God.' Both fell dead (Acts 5:1-11)."
+    },
+    {
+      "id": 149,
+      "topic": "Philip the Evangelist",
+      "difficulty": "medium",
+      "question": "Who did Philip the evangelist baptise while travelling on the road from Jerusalem to Gaza?",
+      "options": {
+        "A": "A Roman centurion",
+        "B": "An Ethiopian eunuch",
+        "C": "A Greek philosopher",
+        "D": "A Syrian merchant"
+      },
+      "correct_answer": "B",
+      "explanation": "Philip was led by the Spirit to a chariot where an Ethiopian eunuch, an important official in charge of the treasury of Queen Candace, was reading Isaiah. Philip explained the scripture and baptised him (Acts 8:26-38)."
+    },
+    {
+      "id": 150,
+      "topic": "Peter and Cornelius",
+      "difficulty": "medium",
+      "question": "What was the significance of Peter's vision of the sheet with unclean animals in Acts 10?",
+      "options": {
+        "A": "God was showing Peter which foods were acceptable for the early church",
+        "B": "God was abolishing all the dietary laws of the Old Testament",
+        "C": "Salvation was open to the Gentiles",
+        "D": "Peter needed to eat meat before his missionary journey"
+      },
+      "correct_answer": "C",
+      "explanation": "The vision prepared Peter to visit Cornelius, a Gentile. God's message was: 'Do not call anything impure that God has made clean' (Acts 10:15). This signified the extension of the gospel to the Gentiles."
+    },
+    {
+      "id": 151,
+      "topic": "Paul in Athens",
+      "difficulty": "medium",
+      "question": "What altar inscription did Paul find in Athens and use as a starting point for his sermon on Mars Hill (Areopagus)?",
+      "options": {
+        "A": "'To Zeus, ruler of the universe'",
+        "B": "'To the God of the Jews'",
+        "C": "'To the Maker of all things'",
+        "D": "'To an unknown God'"
+      },
+      "correct_answer": "D",
+      "explanation": "While walking through Athens, Paul found an altar with the inscription 'TO AN UNKNOWN GOD.' He used this as a bridge to introduce the Athenians to the God who made the world and everything in it (Acts 17:23)."
+    },
+    {
+      "id": 152,
+      "topic": "Paul's Imprisonment and Trial",
+      "difficulty": "medium",
+      "question": "To which city was Paul brought for trial after appealing to Caesar?",
+      "options": {
+        "A": "Rome",
+        "B": "Athens",
+        "C": "Caesarea",
+        "D": "Jerusalem"
+      },
+      "correct_answer": "A",
+      "explanation": "After Paul exercised his right as a Roman citizen to appeal to Caesar, he was eventually sent to Rome for trial (Acts 25:11-12, 27-28)."
+    },
+    {
+      "id": 153,
+      "topic": "The Letter to the Hebrews",
+      "difficulty": "medium",
+      "question": "According to Hebrews 12:1-2, what should Christians do because they are surrounded by a great cloud of witnesses?",
+      "options": {
+        "A": "Gather together frequently and encourage one another",
+        "B": "Study the scriptures day and night",
+        "C": "Pray without ceasing and offer daily sacrifices",
+        "D": "Run with perseverance the race set before them"
+      },
+      "correct_answer": "D",
+      "explanation": "Hebrews 12:1-2 urges Christians to 'throw off everything that hinders and the sin that so easily entangles...run with perseverance the race marked out for us, fixing our eyes on Jesus, the pioneer and perfecter of faith.'"
+    },
+    {
+      "id": 154,
+      "topic": "The Letter of James",
+      "difficulty": "medium",
+      "question": "What does James 2:17 say about faith without works?",
+      "options": {
+        "A": "Faith without works is dead",
+        "B": "Faith without works is the foundation of Christianity",
+        "C": "Faith without works is incomplete but still pleasing to God",
+        "D": "Faith without works is sufficient for salvation"
+      },
+      "correct_answer": "A",
+      "explanation": "James 2:17 states: 'In the same way, faith by itself, if it is not accompanied by action, is dead.' James emphasises that genuine faith will produce good works."
+    },
+    {
+      "id": 155,
+      "topic": "Christian Conduct",
+      "difficulty": "medium",
+      "question": "What does Paul say in Philippians 4:13 that he can do through Christ?",
+      "options": {
+        "A": "He can endure all suffering",
+        "B": "He can know all mysteries",
+        "C": "He can defeat every enemy",
+        "D": "He can do all things"
+      },
+      "correct_answer": "D",
+      "explanation": "Philippians 4:13 states: 'I can do all this through him who gives me strength.' Paul wrote this in the context of learning contentment in all circumstances."
+    },
+    {
+      "id": 156,
+      "topic": "Jesus the Good Shepherd",
+      "difficulty": "medium",
+      "question": "In John 10:11, Jesus declared: 'I am the good shepherd.' What does He say the good shepherd does?",
+      "options": {
+        "A": "He leads the sheep to green pastures and still waters",
+        "B": "He knows every sheep by name and protects them from wolves",
+        "C": "He leaves the ninety-nine to find the one lost sheep",
+        "D": "He lays down His life for the sheep"
+      },
+      "correct_answer": "D",
+      "explanation": "Jesus said: 'I am the good shepherd. The good shepherd lays down his life for the sheep' (John 10:11). This foreshadowed His sacrificial death for humanity."
+    },
+    {
+      "id": 157,
+      "topic": "Jesus the Bread of Life",
+      "difficulty": "medium",
+      "question": "In John 6:35, Jesus declared: 'I am the bread of life.' What does He promise to those who come to Him?",
+      "options": {
+        "A": "They will receive physical health and long life",
+        "B": "They will never go hungry or thirsty",
+        "C": "They will become the light of the world",
+        "D": "They will receive the gift of prophecy"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus said: 'I am the bread of life. Whoever comes to me will never go hungry, and whoever believes in me will never be thirsty' (John 6:35)."
+    },
+    {
+      "id": 158,
+      "topic": "The I AM Sayings of Jesus",
+      "difficulty": "medium",
+      "question": "In John 11:25, what did Jesus claim to be in response to Martha's grief over Lazarus?",
+      "options": {
+        "A": "The Vine and the Vinedresser",
+        "B": "The Light of the World",
+        "C": "The Way, the Truth, and the Life",
+        "D": "The Resurrection and the Life"
+      },
+      "correct_answer": "D",
+      "explanation": "Jesus told Martha: 'I am the resurrection and the life. The one who believes in me will live, even though they die; and whoever lives by believing in me will never die' (John 11:25-26)."
+    },
+    {
+      "id": 159,
+      "topic": "The I AM Sayings of Jesus",
+      "difficulty": "medium",
+      "question": "In John 14:6, Jesus describes Himself as three things. Which of the following is correct?",
+      "options": {
+        "A": "The Shepherd, the Door, and the Life",
+        "B": "The Way, the Truth, and the Life",
+        "C": "The Word, the Power, and the Life",
+        "D": "The Light, the Water, and the Life"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus answered: 'I am the way and the truth and the life. No one comes to the Father except through me' (John 14:6)."
+    },
+    {
+      "id": 160,
+      "topic": "The Vine",
+      "difficulty": "medium",
+      "question": "In John 15:5, Jesus says 'I am the vine; you are the branches.' What will happen to those who remain in Him?",
+      "options": {
+        "A": "They will bear much fruit",
+        "B": "They will receive the fullness of the Holy Spirit",
+        "C": "They will be given authority over the nations",
+        "D": "They will never experience trials or suffering"
+      },
+      "correct_answer": "A",
+      "explanation": "Jesus said: 'I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit; apart from me you can do nothing' (John 15:5)."
+    },
+    {
+      "id": 161,
+      "topic": "Old Testament Prophecy and Fulfilment",
+      "difficulty": "medium",
+      "question": "The prophet Micah predicted that the Messiah would be born in which town?",
+      "options": {
+        "A": "Hebron",
+        "B": "Nazareth",
+        "C": "Bethlehem",
+        "D": "Jerusalem"
+      },
+      "correct_answer": "C",
+      "explanation": "Micah 5:2 predicted: 'But you, Bethlehem Ephrathah...out of you will come for me one who will be ruler over Israel.' This was fulfilled in the birth of Jesus in Bethlehem (Matthew 2:5-6)."
+    },
+    {
+      "id": 162,
+      "topic": "Old Testament Prophecy and Fulfilment",
+      "difficulty": "medium",
+      "question": "Which prophetic psalm most closely describes the crucifixion of Jesus, including lots being cast for His garments?",
+      "options": {
+        "A": "Psalm 110",
+        "B": "Psalm 51",
+        "C": "Psalm 22",
+        "D": "Psalm 23"
+      },
+      "correct_answer": "C",
+      "explanation": "Psalm 22 vividly describes the sufferings of the Messiah: pierced hands and feet, bones out of joint, onlookers mocking, and soldiers gambling for garments — all fulfilled at the crucifixion."
+    },
+    {
+      "id": 163,
+      "topic": "Repentance",
+      "difficulty": "medium",
+      "question": "What was John the Baptist's primary call to the people who came to him?",
+      "options": {
+        "A": "Repent, for the kingdom of heaven is near",
+        "B": "Observe the Law strictly",
+        "C": "Believe in Jesus who was coming after him",
+        "D": "Abandon their possessions and follow him into the desert"
+      },
+      "correct_answer": "A",
+      "explanation": "John the Baptist preached: 'Repent, for the kingdom of heaven has come near' (Matthew 3:2). His message centred on repentance and preparation for the coming of the Lord."
+    },
+    {
+      "id": 164,
+      "topic": "Sin and Redemption",
+      "difficulty": "medium",
+      "question": "According to Romans 3:23, what is the state of all humanity?",
+      "options": {
+        "A": "All people are sinners except the children of believers",
+        "B": "Most people sin, but the righteous are declared holy",
+        "C": "All have sinned",
+        "D": "All people are basically good but can be corrupted"
+      },
+      "correct_answer": "C",
+      "explanation": "Romans 3:23 states: 'For all have sinned and fall short of the glory of God.' This establishes the universal need for salvation that Paul addresses in the book of Romans."
+    },
+    {
+      "id": 165,
+      "topic": "Justification by Faith",
+      "difficulty": "medium",
+      "question": "According to Romans 5:1, what benefit do Christians receive as a result of being justified by faith?",
+      "options": {
+        "A": "Peace with God",
+        "B": "They are freed from all suffering",
+        "C": "They receive the gift of the Holy Spirit",
+        "D": "They are given eternal wisdom"
+      },
+      "correct_answer": "A",
+      "explanation": "Romans 5:1 states: 'Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ.'"
+    },
+    {
+      "id": 166,
+      "topic": "The Second Coming",
+      "difficulty": "medium",
+      "question": "According to 1 Thessalonians 4:16-17, what will happen when Christ returns?",
+      "options": {
+        "A": "The dead in Christ will rise first",
+        "B": "All the nations will gather in Rome",
+        "C": "The temple will be built again",
+        "D": "A great earthquake will destroy the earth"
+      },
+      "correct_answer": "A",
+      "explanation": "Paul writes that when the Lord returns, the dead in Christ will rise first, then the living will be caught up together with them in the clouds to meet the Lord in the air (1 Thessalonians 4:16-17)."
+    },
+    {
+      "id": 167,
+      "topic": "Spiritual Gifts",
+      "difficulty": "medium",
+      "question": "According to 1 Corinthians 12, what is the purpose of spiritual gifts?",
+      "options": {
+        "A": "The common good of the church",
+        "B": "To give church leaders authority over the congregation",
+        "C": "To show who is more spiritual in the church",
+        "D": "Primarily to win non-believers to the faith"
+      },
+      "correct_answer": "A",
+      "explanation": "Paul states that spiritual gifts are given 'for the common good' (1 Corinthians 12:7). He uses the body analogy to show that each member's gift serves the whole body."
+    },
+    {
+      "id": 168,
+      "topic": "Christian Marriage",
+      "difficulty": "medium",
+      "question": "In Ephesians 5:25, what does Paul instruct husbands to do?",
+      "options": {
+        "A": "Provide for their wives financially and materially",
+        "B": "Submit to their wives as they submit to Christ",
+        "C": "Lead their families in daily prayer and scripture study",
+        "D": "Love their wives as Christ loved the church"
+      },
+      "correct_answer": "D",
+      "explanation": "Paul instructs: 'Husbands, love your wives, just as Christ loved the church and gave himself up for her' (Ephesians 5:25). This sets the highest standard of sacrificial love for Christian marriage."
+    },
+    {
+      "id": 169,
+      "topic": "The Parable of the Ten Virgins",
+      "difficulty": "medium",
+      "question": "What does the Parable of the Ten Virgins (Matthew 25) primarily teach?",
+      "options": {
+        "A": "Watchfulness for the return of Christ",
+        "B": "Marriage is a picture of Christ's relationship with the church",
+        "C": "Christians should always be generous and share what they have",
+        "D": "Salvation requires preparation through fasting and prayer"
+      },
+      "correct_answer": "A",
+      "explanation": "The Parable of the Ten Virgins teaches readiness for the coming of the kingdom. The five foolish virgins who ran out of oil represent those unprepared for Christ's return (Matthew 25:1-13)."
+    },
+    {
+      "id": 170,
+      "topic": "The Parable of the Sheep and Goats",
+      "difficulty": "medium",
+      "question": "In the Parable of the Sheep and Goats (Matthew 25:31-46), what criteria does the King use to separate the sheep from the goats?",
+      "options": {
+        "A": "Whether they believed in Him and were baptised",
+        "B": "Whether they helped people in need",
+        "C": "Whether they gave tithes and offerings faithfully",
+        "D": "Whether they attended the temple regularly"
+      },
+      "correct_answer": "B",
+      "explanation": "The King separates people based on whether they served 'the least of these brothers and sisters of mine' — the hungry, thirsty, stranger, poorly clothed, sick, and imprisoned — saying that serving them was serving Christ Himself (Matthew 25:35-40)."
+    },
+    {
+      "id": 171,
+      "topic": "Joseph's Story — Reconciliation",
+      "difficulty": "medium",
+      "question": "When Joseph revealed himself to his brothers in Egypt, what did he say to reassure them?",
+      "options": {
+        "A": "'I forgive you because you did not know what you were doing'",
+        "B": "'God meant it for good'",
+        "C": "'God has restored what the enemy stole from my family'",
+        "D": "'The Lord has prepared this day of reunion for many years'"
+      },
+      "correct_answer": "B",
+      "explanation": "Joseph told his brothers: 'You intended to harm me, but God intended it for good to accomplish what is now being done, the saving of many lives' (Genesis 50:20)."
+    },
+    {
+      "id": 172,
+      "topic": "The Wise Men",
+      "difficulty": "medium",
+      "question": "What did the Magi (wise men) bring as gifts to the baby Jesus?",
+      "options": {
+        "A": "Gold, silver, and myrrh",
+        "B": "Silver, incense, and spices",
+        "C": "Gold, oil, and precious stones",
+        "D": "Gold, frankincense and myrrh"
+      },
+      "correct_answer": "D",
+      "explanation": "The Magi presented the child Jesus with gifts of gold, frankincense, and myrrh (Matthew 2:11). These gifts are symbolic of His kingship, deity, and coming death respectively."
+    },
+    {
+      "id": 173,
+      "topic": "Jesus' Entry into Jerusalem",
+      "difficulty": "medium",
+      "question": "What did the crowds shout when Jesus entered Jerusalem on a donkey?",
+      "options": {
+        "A": "'Glory to the prophet who has raised the dead in Judea!'",
+        "B": "'Praise the Messiah who has come to rebuild the temple!'",
+        "C": "'Hosanna! Blessed is he who comes in the name of the Lord!'",
+        "D": "'Peace on earth! Long live the king who comes to free Zion!'"
+      },
+      "correct_answer": "C",
+      "explanation": "The crowds spread cloaks and palm branches, shouting: 'Hosanna! Blessed is he who comes in the name of the Lord! Blessed is the coming kingdom of our father David! Hosanna in the highest heaven!' (Mark 11:9-10)."
+    },
+    {
+      "id": 174,
+      "topic": "The Cleansing of the Temple",
+      "difficulty": "medium",
+      "question": "According to Matthew 21, what did Jesus say when He drove the traders and money changers out of the temple?",
+      "options": {
+        "A": "'This house belongs to the priests alone'",
+        "B": "'My temple will be closed to all traders'",
+        "C": "'My house will be called a house of prayer'",
+        "D": "'Bring your goods here on the Sabbath'"
+      },
+      "correct_answer": "C",
+      "explanation": "Jesus quoted Isaiah 56:7 and Jeremiah 7:11: 'It is written: My house will be called a house of prayer, but you are making it a den of robbers' (Matthew 21:13)."
+    },
+    {
+      "id": 175,
+      "topic": "Nicodemus",
+      "difficulty": "medium",
+      "question": "What did Jesus tell Nicodemus in John 3:3 was necessary to see the kingdom of God?",
+      "options": {
+        "A": "To keep all the commandments",
+        "B": "To be baptised with fire",
+        "C": "To sell all he had",
+        "D": "To be born again"
+      },
+      "correct_answer": "D",
+      "explanation": "Jesus told Nicodemus: 'Very truly I tell you, no one can see the kingdom of God unless they are born again (from above)' (John 3:3). This concept of spiritual rebirth surprised Nicodemus."
+    },
+    {
+      "id": 176,
+      "topic": "The Woman at the Well",
+      "difficulty": "medium",
+      "question": "What did Jesus offer the Samaritan woman at Jacob's well in John 4?",
+      "options": {
+        "A": "The forgiveness of all her past sins",
+        "B": "Physical water from a deep well",
+        "C": "Living water",
+        "D": "A place among His twelve disciples"
+      },
+      "correct_answer": "C",
+      "explanation": "Jesus offered the Samaritan woman 'living water,' saying: 'Whoever drinks the water I give them will never thirst. Indeed, the water I give them will become in them a spring of water welling up to eternal life' (John 4:14)."
+    },
+    {
+      "id": 177,
+      "topic": "The Rich Man and Lazarus",
+      "difficulty": "medium",
+      "question": "In the Parable of the Rich Man and Lazarus (Luke 16), what prevented the rich man from receiving any relief after death?",
+      "options": {
+        "A": "His worship of false gods",
+        "B": "A great gulf between them",
+        "C": "An angel guarding the way",
+        "D": "His refusal to believe the scriptures"
+      },
+      "correct_answer": "B",
+      "explanation": "Abraham told the rich man: 'Between us and you a great chasm has been set in place, so that those who want to go from here to you cannot, nor can anyone cross over from there to us' (Luke 16:26)."
+    },
+    {
+      "id": 178,
+      "topic": "Callings and Vocations",
+      "difficulty": "medium",
+      "question": "Which prophet was called while working as a shepherd for his father-in-law and saw a burning bush?",
+      "options": {
+        "A": "Isaiah",
+        "B": "Elijah",
+        "C": "Samuel",
+        "D": "Moses"
+      },
+      "correct_answer": "D",
+      "explanation": "Moses was tending the flock of his father-in-law Jethro in the wilderness near Horeb when he saw a burning bush that was not consumed, and God called him from within the bush (Exodus 3:1-4)."
+    },
+    {
+      "id": 179,
+      "topic": "The Church and Community",
+      "difficulty": "medium",
+      "question": "What does Hebrews 10:25 encourage Christians not to do?",
+      "options": {
+        "A": "Abandon their faith when persecuted",
+        "B": "Neglect prayer and fasting",
+        "C": "Stop reading the scriptures",
+        "D": "Give up meeting together"
+      },
+      "correct_answer": "D",
+      "explanation": "Hebrews 10:25 urges: 'Let us not give up meeting together, as some are in the habit of doing, but encouraging one another — and all the more as you see the Day approaching.'"
+    },
+    {
+      "id": 180,
+      "topic": "Reconciliation",
+      "difficulty": "medium",
+      "question": "According to 2 Corinthians 5:17, what happens when a person becomes a new creation in Christ?",
+      "options": {
+        "A": "They become sinless and perfect",
+        "B": "They receive all spiritual gifts immediately",
+        "C": "The old has gone; the new has come",
+        "D": "They are set free from all physical suffering"
+      },
+      "correct_answer": "C",
+      "explanation": "Paul writes: 'Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!' (2 Corinthians 5:17)."
+    },
+    {
+      "id": 181,
+      "topic": "The Ten Commandments",
+      "difficulty": "medium",
+      "question": "The first commandment in Exodus 20 is best summarised as",
+      "options": {
+        "A": "You shall have no other gods before Me",
+        "B": "You shall not misuse the name of the Lord your God",
+        "C": "You shall not bow down to idols",
+        "D": "You shall not make for yourself an idol"
+      },
+      "correct_answer": "A",
+      "explanation": "The first commandment is: 'You shall have no other gods before me' (Exodus 20:3). This establishes the exclusive nature of Israel's covenant with God."
+    },
+    {
+      "id": 182,
+      "topic": "Pentecost and Tongues",
+      "difficulty": "medium",
+      "question": "What was the reaction of the crowd when the disciples began speaking in other tongues at Pentecost?",
+      "options": {
+        "A": "They were amazed",
+        "B": "They fell asleep",
+        "C": "They fled in fear",
+        "D": "They were angry"
+      },
+      "correct_answer": "A",
+      "explanation": "The crowd was amazed and perplexed, asking 'What does this mean?' But some mocked, saying 'They have had too much wine.' Peter then explained the phenomenon from the book of Joel (Acts 2:12-16)."
+    },
+    {
+      "id": 183,
+      "topic": "The Great Commission",
+      "difficulty": "medium",
+      "question": "In Acts 1:8, Jesus gave His disciples their mission. To which places were they to be His witnesses?",
+      "options": {
+        "A": "Israel, Syria, Egypt and the whole of the Roman empire",
+        "B": "Jerusalem, Judea, Samaria and the ends of the earth",
+        "C": "Jerusalem, Damascus, Antioch and the cities of Greece",
+        "D": "Galilee, Samaria, Nazareth and the land of the Philistines"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus said: 'You will be my witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth' (Acts 1:8). This outlines the geographic expansion plan of the early church."
+    },
+    {
+      "id": 184,
+      "topic": "The Incarnation",
+      "difficulty": "medium",
+      "question": "What does John 1:14 mean when it says 'the Word became flesh and made his dwelling among us'?",
+      "options": {
+        "A": "God sent a spiritual vision to appear to the prophets",
+        "B": "The scriptures were made available to all people",
+        "C": "A great prophet was raised up to teach the word of God",
+        "D": "Jesus became a human being"
+      },
+      "correct_answer": "D",
+      "explanation": "John 1:14 is a statement about the Incarnation — the eternal Word (Jesus Christ) who was with God and was God (John 1:1) took on human flesh and lived among people. This is the doctrine of God becoming human in Jesus."
+    },
+    {
+      "id": 185,
+      "topic": "Christian Character",
+      "difficulty": "medium",
+      "question": "What quality does Paul describe in 1 Corinthians 13:4-7 as the most important aspect of love?",
+      "options": {
+        "A": "Love is stronger than death",
+        "B": "Love is patient and kind",
+        "C": "Love is never without sorrow",
+        "D": "Love is the greatest force in the world"
+      },
+      "correct_answer": "B",
+      "explanation": "In 1 Corinthians 13:4-7, Paul describes love as patient, kind, not envious, not boastful, not proud, not dishonoring, not self-seeking, not easily angered, keeping no record of wrongs, rejoicing with truth, always protecting, trusting, hoping, and persevering."
+    },
+    {
+      "id": 186,
+      "topic": "The Parable of the Lost Sheep",
+      "difficulty": "medium",
+      "question": "In the Parable of the Lost Sheep (Luke 15), when the shepherd finds the one lost sheep, what does he do?",
+      "options": {
+        "A": "He punishes it for wandering away",
+        "B": "He separates it from the rest of the flock as a precaution",
+        "C": "He marks it so it cannot get lost again",
+        "D": "He carries it home on his shoulders with joy"
+      },
+      "correct_answer": "D",
+      "explanation": "The shepherd joyfully puts the found sheep on his shoulders, goes home, and calls friends and neighbours to rejoice with him. Jesus explains this is the joy in heaven over one sinner who repents (Luke 15:4-7)."
+    },
+    {
+      "id": 187,
+      "topic": "Rahab",
+      "difficulty": "medium",
+      "question": "What sign did Rahab hang in her window to protect her and her family when Israel attacked Jericho?",
+      "options": {
+        "A": "A white flag",
+        "B": "An olive branch",
+        "C": "A scarlet cord",
+        "D": "A golden star"
+      },
+      "correct_answer": "C",
+      "explanation": "The spies told Rahab to tie a scarlet cord in the window through which she had lowered them. Her household would be spared if they stayed inside (Joshua 2:18-19)."
+    },
+    {
+      "id": 188,
+      "topic": "The Holy Trinity",
+      "difficulty": "medium",
+      "question": "In which event in the New Testament is the Trinity most visibly displayed — the Father speaking, the Son being baptised, and the Spirit descending?",
+      "options": {
+        "A": "The Birth of Jesus",
+        "B": "The Day of Pentecost",
+        "C": "The Baptism of Jesus",
+        "D": "The Transfiguration"
+      },
+      "correct_answer": "C",
+      "explanation": "At Jesus's baptism, all three persons of the Trinity were present simultaneously: the Son was baptised, the Spirit descended like a dove, and the Father's voice came from heaven saying 'This is my Son, whom I love' (Matthew 3:16-17)."
+    },
+    {
+      "id": 189,
+      "topic": "The Book of Revelation",
+      "difficulty": "medium",
+      "question": "According to Revelation 21:4, what will God do in the new heaven and new earth?",
+      "options": {
+        "A": "Restore the Garden of Eden",
+        "B": "Give everyone a mansion",
+        "C": "Crown all the saints with gold",
+        "D": "Wipe away every tear"
+      },
+      "correct_answer": "D",
+      "explanation": "Revelation 21:4 promises: 'He will wipe every tear from their eyes. There will be no more death or mourning or crying or pain, for the old order of things has passed away.'"
+    },
+    {
+      "id": 190,
+      "topic": "God's Sovereignty",
+      "difficulty": "medium",
+      "question": "According to Romans 8:28, what does God promise to those who love Him?",
+      "options": {
+        "A": "That no evil will ever befall them",
+        "B": "All things work together for their good",
+        "C": "That they will be protected from all enemies",
+        "D": "That they will have prosperity and good health"
+      },
+      "correct_answer": "B",
+      "explanation": "Romans 8:28 states: 'And we know that in all things God works for the good of those who love him, who have been called according to his purpose.'"
+    },
+    {
+      "id": 191,
+      "topic": "Samson and Delilah",
+      "difficulty": "medium",
+      "question": "How did Delilah betray Samson to the Philistines?",
+      "options": {
+        "A": "She had his hair cut while he slept",
+        "B": "She told the Philistines where he slept at night",
+        "C": "She lied to him about the Philistines' plans",
+        "D": "She tied him with new ropes while he was asleep"
+      },
+      "correct_answer": "A",
+      "explanation": "Delilah made Samson sleep on her lap and called for someone to shave off his hair, and his strength left him (Judges 16:19)."
+    },
+    {
+      "id": 192,
+      "topic": "The Feeding of the Four Thousand",
+      "difficulty": "medium",
+      "question": "How many loaves of bread did Jesus use to feed the four thousand in Matthew 15?",
+      "options": {
+        "A": "Five loaves",
+        "B": "Six loaves",
+        "C": "Seven loaves",
+        "D": "Ten loaves"
+      },
+      "correct_answer": "C",
+      "explanation": "Jesus had seven loaves and a few small fish. After giving thanks, He broke them and fed four thousand men, with seven basketfuls of broken pieces collected afterward (Matthew 15:34-37)."
+    },
+    {
+      "id": 193,
+      "topic": "Christian Witness",
+      "difficulty": "medium",
+      "question": "In Matthew 5:16, what does Jesus say Christians should do with their light?",
+      "options": {
+        "A": "Use it to expose the darkness of the world around them",
+        "B": "Let it shine before others",
+        "C": "Keep it burning through private prayer and devotion",
+        "D": "Share it only with those who are willing to receive it"
+      },
+      "correct_answer": "B",
+      "explanation": "Jesus said: 'In the same way, let your light shine before others, that they may see your good deeds and glorify your Father in heaven' (Matthew 5:16)."
+    },
+    {
+      "id": 194,
+      "topic": "Ruth",
+      "difficulty": "medium",
+      "question": "Who was the kinsman-redeemer who eventually married Ruth and became an ancestor of King David?",
+      "options": {
+        "A": "Elimelech",
+        "B": "Kilion",
+        "C": "Mahlon",
+        "D": "Boaz"
+      },
+      "correct_answer": "D",
+      "explanation": "Boaz, a relative of Ruth's late husband's family, acted as the kinsman-redeemer, married Ruth, and they became the great-grandparents of King David (Ruth 4:13-22)."
+    },
+    {
+      "id": 195,
+      "topic": "Esther and Mordecai",
+      "difficulty": "medium",
+      "question": "Which enemy of the Jews plotted to have all Jews in Persia killed during the reign of King Ahasuerus (Xerxes)?",
+      "options": {
+        "A": "Sanballat",
+        "B": "Tobiah",
+        "C": "Gog",
+        "D": "Haman"
+      },
+      "correct_answer": "D",
+      "explanation": "Haman, a high official of King Ahasuerus, was furious that Mordecai refused to bow to him and plotted to destroy all the Jews throughout the Persian empire (Esther 3:5-6)."
+    },
+    {
+      "id": 196,
+      "topic": "Micah",
+      "difficulty": "medium",
+      "question": "According to Micah 6:8, what does the Lord require of His people?",
+      "options": {
+        "A": "To observe all the feasts and festivals",
+        "B": "To offer sacrifices and tithes every day",
+        "C": "To build a house of worship in every city",
+        "D": "To act justly, love mercy and walk humbly"
+      },
+      "correct_answer": "D",
+      "explanation": "Micah 6:8 is one of the most famous ethical summaries in the Old Testament: 'He has shown you, O mortal, what is good. And what does the Lord require of you? To act justly and to love mercy and to walk humbly with your God.'"
+    },
+    {
+      "id": 197,
+      "topic": "The New Birth",
+      "difficulty": "medium",
+      "question": "In John 3:16, what is God's motivation for sending His Son into the world?",
+      "options": {
+        "A": "To establish a kingdom on earth",
+        "B": "His love for the world",
+        "C": "To fulfil the prophecies of the Old Testament",
+        "D": "To judge the world and punish sinners"
+      },
+      "correct_answer": "B",
+      "explanation": "John 3:16 states: 'For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.' God's motivation is love."
+    },
+    {
+      "id": 198,
+      "topic": "Paul's Letter to Timothy",
+      "difficulty": "medium",
+      "question": "According to 2 Timothy 3:16-17, what is all Scripture inspired by?",
+      "options": {
+        "A": "God",
+        "B": "The church fathers",
+        "C": "The prophets",
+        "D": "The apostles"
+      },
+      "correct_answer": "A",
+      "explanation": "Paul states: 'All Scripture is God-breathed and is useful for teaching, rebuking, correcting and training in righteousness, so that the servant of God may be thoroughly equipped for every good work' (2 Timothy 3:16-17)."
+    },
+    {
+      "id": 199,
+      "topic": "Christian Hope",
+      "difficulty": "medium",
+      "question": "According to 1 Peter 3:15, what should Christians always be prepared to do?",
+      "options": {
+        "A": "Defend the faith against false teachers in the church",
+        "B": "Give an answer to everyone who asks about the hope they have",
+        "C": "Bear one another's burdens in love",
+        "D": "Pray for the salvation of their persecutors"
+      },
+      "correct_answer": "B",
+      "explanation": "Peter writes: 'Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect' (1 Peter 3:15)."
+    },
+    {
+      "id": 200,
+      "topic": "Love of God",
+      "difficulty": "medium",
+      "question": "According to 1 John 4:8, what does John say about the nature of God?",
+      "options": {
+        "A": "God is love",
+        "B": "God is holy",
+        "C": "God is just",
+        "D": "God is almighty"
+      },
+      "correct_answer": "A",
+      "explanation": "1 John 4:8 states: 'Whoever does not love does not know God, because God is love.' This is one of the most concise and profound statements about God's character in the entire Bible."
+    }
+  ]
+}

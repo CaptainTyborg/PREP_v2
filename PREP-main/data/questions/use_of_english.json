@@ -1,0 +1,3170 @@
+{
+  "subject": "Use of English",
+  "total_questions": 226,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'benevolent': The king was known for his benevolent disposition towards the poor.",
+      "options": {
+        "A": "charitable",
+        "B": "hostile",
+        "C": "indifferent",
+        "D": "cruel"
+      },
+      "correct_answer": "A",
+      "explanation": "'Benevolent' means well-meaning and kindly; 'charitable' is the closest in meaning."
+    },
+    {
+      "id": 2,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'verbose': The chairman's verbose speech bored the audience.",
+      "options": {
+        "A": "lengthy",
+        "B": "repetitive",
+        "C": "engaging",
+        "D": "concise"
+      },
+      "correct_answer": "D",
+      "explanation": "'Verbose' means using more words than necessary; its antonym is 'concise', meaning brief and clear."
+    },
+    {
+      "id": 3,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: Finding no evidence against him, the jury ______ the accused.",
+      "options": {
+        "A": "indicted",
+        "B": "prosecuted",
+        "C": "convicted",
+        "D": "acquitted"
+      },
+      "correct_answer": "D",
+      "explanation": "'Acquitted' means formally declared not guilty, which fits a case with no evidence against the accused."
+    },
+    {
+      "id": 4,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'tedious': The tedious journey lasted for twelve hours.",
+      "options": {
+        "A": "exciting",
+        "B": "dangerous",
+        "C": "smooth",
+        "D": "monotonous"
+      },
+      "correct_answer": "D",
+      "explanation": "'Tedious' means tiringly long and dull; 'monotonous' means lacking variety and boring, which is the nearest meaning."
+    },
+    {
+      "id": 5,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best fills the gap: She was so ______ that she refused to change her mind despite all the evidence.",
+      "options": {
+        "A": "flexible",
+        "B": "obstinate",
+        "C": "docile",
+        "D": "considerate"
+      },
+      "correct_answer": "B",
+      "explanation": "'Obstinate' means stubbornly refusing to change one's opinion, which fits the context."
+    },
+    {
+      "id": 6,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'garrulous': The garrulous old man talked endlessly about his exploits.",
+      "options": {
+        "A": "quiet",
+        "B": "angry",
+        "C": "intelligent",
+        "D": "talkative"
+      },
+      "correct_answer": "D",
+      "explanation": "'Garrulous' means excessively talkative, especially on trivial matters."
+    },
+    {
+      "id": 7,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'reticent': The reticent student rarely participated in class discussions.",
+      "options": {
+        "A": "brilliant",
+        "B": "stubborn",
+        "C": "communicative",
+        "D": "quiet"
+      },
+      "correct_answer": "C",
+      "explanation": "'Reticent' means not revealing one's thoughts or feelings readily; its antonym is 'communicative'."
+    },
+    {
+      "id": 8,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: The scientist made a ______ discovery that changed the course of medicine.",
+      "options": {
+        "A": "trivial",
+        "B": "minor",
+        "C": "landmark",
+        "D": "forgettable"
+      },
+      "correct_answer": "C",
+      "explanation": "A 'landmark' discovery is one that marks an important stage or turning point, fitting the context of changing medicine."
+    },
+    {
+      "id": 9,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'frugal': He was so frugal that he never wasted a kobo.",
+      "options": {
+        "A": "poor",
+        "B": "extravagant",
+        "C": "wealthy",
+        "D": "thrifty"
+      },
+      "correct_answer": "D",
+      "explanation": "'Frugal' means sparing or economical with money; 'thrifty' is the nearest synonym."
+    },
+    {
+      "id": 10,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'magnanimous': The magnanimous leader forgave his enemies.",
+      "options": {
+        "A": "petty",
+        "B": "powerful",
+        "C": "generous",
+        "D": "wise"
+      },
+      "correct_answer": "A",
+      "explanation": "'Magnanimous' means generous or forgiving; its antonym is 'petty', meaning small-minded or ungenerous."
+    },
+    {
+      "id": 11,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: The students were ______ for their excellent performance in the examination.",
+      "options": {
+        "A": "reprimanded",
+        "B": "blamed",
+        "C": "punished",
+        "D": "commended"
+      },
+      "correct_answer": "D",
+      "explanation": "'Commended' means praised or recommended, which fits a context of excellent performance."
+    },
+    {
+      "id": 12,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'lucid': Her lucid explanation helped everyone understand the concept.",
+      "options": {
+        "A": "brief",
+        "B": "confusing",
+        "C": "clear",
+        "D": "lengthy"
+      },
+      "correct_answer": "C",
+      "explanation": "'Lucid' means expressed clearly and easy to understand."
+    },
+    {
+      "id": 13,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'sycophants': The politician was surrounded by sycophants who praised his every move.",
+      "options": {
+        "A": "advisors",
+        "B": "critics",
+        "C": "flatterers",
+        "D": "enemies"
+      },
+      "correct_answer": "C",
+      "explanation": "'Sycophants' are people who act obsequiously toward someone in order to gain advantage; 'flatterers' is the nearest meaning."
+    },
+    {
+      "id": 14,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: The new policy met with stiff ______ from the opposition party.",
+      "options": {
+        "A": "approval",
+        "B": "applause",
+        "C": "resistance",
+        "D": "support"
+      },
+      "correct_answer": "C",
+      "explanation": "'Stiff resistance' means strong opposition. The other options do not go with 'stiff'."
+    },
+    {
+      "id": 15,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'ameliorate': The government promised to ameliorate the conditions in the rural areas.",
+      "options": {
+        "A": "improve",
+        "B": "worsen",
+        "C": "describe",
+        "D": "ignore"
+      },
+      "correct_answer": "A",
+      "explanation": "'Ameliorate' means to make something bad better; 'improve' is the nearest synonym."
+    },
+    {
+      "id": 16,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'diligent': The diligent student always completed her assignments on time.",
+      "options": {
+        "A": "lazy",
+        "B": "honest",
+        "C": "bright",
+        "D": "popular"
+      },
+      "correct_answer": "A",
+      "explanation": "'Diligent' means careful and persistent; its antonym is 'lazy'."
+    },
+    {
+      "id": 17,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: The old bridge was ______ as unfit for use because it could no longer bear heavy loads.",
+      "options": {
+        "A": "appreciated",
+        "B": "renovated",
+        "C": "condemned",
+        "D": "widened"
+      },
+      "correct_answer": "C",
+      "explanation": "A bridge that can no longer bear loads would be 'condemned', meaning officially declared unfit for use."
+    },
+    {
+      "id": 18,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'pertinent': Please make only pertinent comments during the meeting.",
+      "options": {
+        "A": "lengthy",
+        "B": "irrelevant",
+        "C": "relevant",
+        "D": "harsh"
+      },
+      "correct_answer": "C",
+      "explanation": "'Pertinent' means relevant to the matter at hand; 'relevant' is its synonym."
+    },
+    {
+      "id": 19,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'gregarious': Amaka is a gregarious person who enjoys large gatherings.",
+      "options": {
+        "A": "introverted",
+        "B": "talkative",
+        "C": "sociable",
+        "D": "happy"
+      },
+      "correct_answer": "A",
+      "explanation": "'Gregarious' means fond of company; its antonym is 'introverted', meaning preferring one's own company."
+    },
+    {
+      "id": 20,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: The doctor advised her to ______ from strenuous activities after the surgery.",
+      "options": {
+        "A": "engage",
+        "B": "abstain",
+        "C": "participate",
+        "D": "recover"
+      },
+      "correct_answer": "B",
+      "explanation": "'Abstain' means to refrain from something, fitting the medical advice to avoid strenuous activity."
+    },
+    {
+      "id": 21,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'acrimonious': The divorce proceedings were acrimonious and lasted for years.",
+      "options": {
+        "A": "expensive",
+        "B": "quiet",
+        "C": "bitter",
+        "D": "friendly"
+      },
+      "correct_answer": "C",
+      "explanation": "'Acrimonious' means angry and bitter, especially in disputes."
+    },
+    {
+      "id": 22,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'loquacious': The loquacious woman talked throughout the flight.",
+      "options": {
+        "A": "quiet",
+        "B": "noisy",
+        "C": "rude",
+        "D": "funny"
+      },
+      "correct_answer": "A",
+      "explanation": "'Loquacious' means tending to talk a great deal; its antonym is 'quiet'."
+    },
+    {
+      "id": 23,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: Despite the hardship, she remained ______ and never gave up.",
+      "options": {
+        "A": "hopeless",
+        "B": "withdrawn",
+        "C": "resilient",
+        "D": "despondent"
+      },
+      "correct_answer": "C",
+      "explanation": "'Resilient' means able to recover quickly from difficulties, fitting someone who does not give up."
+    },
+    {
+      "id": 24,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'indigent': The government set up a scheme to help indigent farmers.",
+      "options": {
+        "A": "educated",
+        "B": "wealthy",
+        "C": "ambitious",
+        "D": "poor"
+      },
+      "correct_answer": "D",
+      "explanation": "'Indigent' means poor and needy."
+    },
+    {
+      "id": 25,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'taciturn': The taciturn judge rarely commented on cases outside the courtroom.",
+      "options": {
+        "A": "talkative",
+        "B": "fair",
+        "C": "strict",
+        "D": "wise"
+      },
+      "correct_answer": "A",
+      "explanation": "'Taciturn' means reserved or uncommunicative; its antonym is 'talkative'."
+    },
+    {
+      "id": 26,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: The two countries signed a ______ agreement to end the conflict.",
+      "options": {
+        "A": "bilateral",
+        "B": "hostile",
+        "C": "monopoly",
+        "D": "unilateral"
+      },
+      "correct_answer": "A",
+      "explanation": "'Bilateral' means involving two parties or countries, fitting an agreement between two nations."
+    },
+    {
+      "id": 27,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'indefatigable': The indefatigable activist campaigned for human rights for decades.",
+      "options": {
+        "A": "hopeless",
+        "B": "tireless",
+        "C": "tired",
+        "D": "fearless"
+      },
+      "correct_answer": "B",
+      "explanation": "'Indefatigable' means persisting tirelessly; 'tireless' is the correct synonym."
+    },
+    {
+      "id": 28,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'parsimonious': The parsimonious landlord refused to repair the leaking roof.",
+      "options": {
+        "A": "honest",
+        "B": "generous",
+        "C": "kind",
+        "D": "wealthy"
+      },
+      "correct_answer": "B",
+      "explanation": "'Parsimonious' means excessively unwilling to spend money; its antonym is 'generous'."
+    },
+    {
+      "id": 29,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best fills the gap: His ______ behaviour at the dinner table embarrassed his parents.",
+      "options": {
+        "A": "uncouth",
+        "B": "refined",
+        "C": "polite",
+        "D": "elegant"
+      },
+      "correct_answer": "A",
+      "explanation": "'Uncouth' means lacking good manners or refinement, which would cause embarrassment."
+    },
+    {
+      "id": 30,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'ostentatious': The ostentatious display of wealth angered the poor villagers.",
+      "options": {
+        "A": "showy",
+        "B": "private",
+        "C": "modest",
+        "D": "minimal"
+      },
+      "correct_answer": "A",
+      "explanation": "'Ostentatious' means characterised by a vulgar display of wealth; 'showy' is the nearest synonym."
+    },
+    {
+      "id": 31,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'ephemeral': Fame can be ephemeral if not supported by real talent.",
+      "options": {
+        "A": "profitable",
+        "B": "exciting",
+        "C": "permanent",
+        "D": "temporary"
+      },
+      "correct_answer": "C",
+      "explanation": "'Ephemeral' means lasting for a very short time; its antonym is 'permanent'."
+    },
+    {
+      "id": 32,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: The journalist was accused of ______ the facts in his report.",
+      "options": {
+        "A": "reporting",
+        "B": "distorting",
+        "C": "confirming",
+        "D": "presenting"
+      },
+      "correct_answer": "B",
+      "explanation": "Being 'accused' implies wrongdoing; 'distorting' means misrepresenting facts, which fits an accusation."
+    },
+    {
+      "id": 33,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'aloof': The new teacher was aloof and rarely interacted with students informally.",
+      "options": {
+        "A": "strict",
+        "B": "angry",
+        "C": "friendly",
+        "D": "distant"
+      },
+      "correct_answer": "D",
+      "explanation": "'Aloof' means not friendly or forthcoming; emotionally distant."
+    },
+    {
+      "id": 34,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'candid': I appreciate his candid assessment of the situation.",
+      "options": {
+        "A": "evasive",
+        "B": "brief",
+        "C": "honest",
+        "D": "positive"
+      },
+      "correct_answer": "A",
+      "explanation": "'Candid' means truthful and straightforward; its antonym is 'evasive', meaning deliberately vague."
+    },
+    {
+      "id": 35,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best fills the gap: The team's ______ performance in the finals disappointed their supporters.",
+      "options": {
+        "A": "outstanding",
+        "B": "excellent",
+        "C": "stellar",
+        "D": "mediocre"
+      },
+      "correct_answer": "D",
+      "explanation": "'Mediocre' means of only average quality; a mediocre performance would cause disappointment."
+    },
+    {
+      "id": 36,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'pensive': She sat by the window with a pensive look on her face.",
+      "options": {
+        "A": "tired",
+        "B": "thoughtful",
+        "C": "happy",
+        "D": "angry"
+      },
+      "correct_answer": "B",
+      "explanation": "'Pensive' means engaged in deep or serious thought."
+    },
+    {
+      "id": 37,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'amicable': They reached an amicable settlement after months of negotiation.",
+      "options": {
+        "A": "hostile",
+        "B": "friendly",
+        "C": "final",
+        "D": "legal"
+      },
+      "correct_answer": "A",
+      "explanation": "'Amicable' means having a spirit of friendliness; its antonym is 'hostile'."
+    },
+    {
+      "id": 38,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that best completes the sentence: The government decided to ______ the old law and replace it with a new one.",
+      "options": {
+        "A": "enforce",
+        "B": "review",
+        "C": "repeal",
+        "D": "strengthen"
+      },
+      "correct_answer": "C",
+      "explanation": "'Repeal' means to revoke or annul a law, which matches 'replacing it with a new one'."
+    },
+    {
+      "id": 39,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option nearest in meaning to the word 'zealous': She is a zealous worker who always goes the extra mile.",
+      "options": {
+        "A": "enthusiastic",
+        "B": "careless",
+        "C": "lazy",
+        "D": "dishonest"
+      },
+      "correct_answer": "A",
+      "explanation": "'Zealous' means showing great energy or enthusiasm; 'enthusiastic' is the nearest synonym."
+    },
+    {
+      "id": 40,
+      "topic": "Lexis and Structure",
+      "difficulty": "medium",
+      "question": "Choose the option that is opposite in meaning to the word 'prudent': It was prudent of him to save some money for emergencies.",
+      "options": {
+        "A": "expensive",
+        "B": "reckless",
+        "C": "common",
+        "D": "wise"
+      },
+      "correct_answer": "B",
+      "explanation": "'Prudent' means acting with care and thought for the future; its antonym is 'reckless'."
+    },
+    {
+      "id": 41,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option to complete the sentence: Each of the boys ______ expected to bring his own textbook.",
+      "options": {
+        "A": "are",
+        "B": "is",
+        "C": "were",
+        "D": "have"
+      },
+      "correct_answer": "B",
+      "explanation": "'Each' is a singular indefinite pronoun and takes a singular verb 'is'."
+    },
+    {
+      "id": 42,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option to complete the sentence: By the time he arrived, she ______ for three hours.",
+      "options": {
+        "A": "waited",
+        "B": "had been waiting",
+        "C": "has waited",
+        "D": "was waiting"
+      },
+      "correct_answer": "B",
+      "explanation": "The past perfect continuous 'had been waiting' is used to show an action that was ongoing before another past action ('arrived')."
+    },
+    {
+      "id": 43,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: Between you and ______, I think the plan will fail.",
+      "options": {
+        "A": "myself",
+        "B": "I",
+        "C": "me",
+        "D": "mine"
+      },
+      "correct_answer": "C",
+      "explanation": "The preposition 'between' takes an object pronoun. 'Me' is the correct object form, not 'I' or 'myself'."
+    },
+    {
+      "id": 44,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct preposition: He is allergic ______ dust.",
+      "options": {
+        "A": "from",
+        "B": "with",
+        "C": "to",
+        "D": "of"
+      },
+      "correct_answer": "C",
+      "explanation": "The correct collocation is 'allergic to'. 'To' is the required preposition here."
+    },
+    {
+      "id": 45,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: The jury ______ divided in their opinion.",
+      "options": {
+        "A": "were",
+        "B": "is",
+        "C": "was",
+        "D": "has been"
+      },
+      "correct_answer": "A",
+      "explanation": "When a collective noun like 'jury' acts as individuals with different opinions, a plural verb is used."
+    },
+    {
+      "id": 46,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: She ______ her homework by the time her mother came home.",
+      "options": {
+        "A": "does",
+        "B": "has done",
+        "C": "had done",
+        "D": "is doing"
+      },
+      "correct_answer": "C",
+      "explanation": "The past perfect 'had done' is used for an action completed before another past action ('came home')."
+    },
+    {
+      "id": 47,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the grammatically correct option: The winner of the competition was ______.",
+      "options": {
+        "A": "they",
+        "B": "she",
+        "C": "them",
+        "D": "her"
+      },
+      "correct_answer": "B",
+      "explanation": "After the linking verb 'was', a subject pronoun (nominative case) is required. 'She' is the correct form."
+    },
+    {
+      "id": 48,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct conjunction: He worked very hard ______ he did not pass the examination.",
+      "options": {
+        "A": "yet",
+        "B": "for",
+        "C": "and",
+        "D": "so"
+      },
+      "correct_answer": "A",
+      "explanation": "'Yet' is used as a conjunction to show contrast between two ideas that seem contradictory."
+    },
+    {
+      "id": 49,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: Neither the students nor the teacher ______ present at the meeting.",
+      "options": {
+        "A": "are",
+        "B": "were",
+        "C": "is",
+        "D": "have been"
+      },
+      "correct_answer": "C",
+      "explanation": "With 'neither...nor', the verb agrees with the subject nearest to it. 'Teacher' is singular, so 'is' is correct."
+    },
+    {
+      "id": 50,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct article: He is ______ honest man.",
+      "options": {
+        "A": "no article needed",
+        "B": "a",
+        "C": "an",
+        "D": "the"
+      },
+      "correct_answer": "C",
+      "explanation": "'An' is used before words beginning with a vowel sound. 'Honest' begins with a silent 'h', so the vowel sound /ɒ/ is heard."
+    },
+    {
+      "id": 51,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: If I were rich, I ______ build a hospital in my village.",
+      "options": {
+        "A": "shall",
+        "B": "would",
+        "C": "will",
+        "D": "can"
+      },
+      "correct_answer": "B",
+      "explanation": "In second conditional sentences (hypothetical situations), 'would' is used in the main clause."
+    },
+    {
+      "id": 52,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct passive form: The letter ______ the secretary yesterday.",
+      "options": {
+        "A": "was typed by",
+        "B": "has been typed by",
+        "C": "is typed by",
+        "D": "typed"
+      },
+      "correct_answer": "A",
+      "explanation": "In the passive, the thing acted on (the letter) is the subject. 'Yesterday' requires the simple past: 'was typed by'."
+    },
+    {
+      "id": 53,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct preposition: The minister was accused ______ corruption.",
+      "options": {
+        "A": "about",
+        "B": "with",
+        "C": "of",
+        "D": "for"
+      },
+      "correct_answer": "C",
+      "explanation": "The correct collocation is 'accused of'. 'Of' is the required preposition."
+    },
+    {
+      "id": 54,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: A number of students ______ absent yesterday.",
+      "options": {
+        "A": "is",
+        "B": "has been",
+        "C": "were",
+        "D": "was"
+      },
+      "correct_answer": "C",
+      "explanation": "'A number of' is followed by a plural noun and takes a plural verb. Compare 'the number of students was'."
+    },
+    {
+      "id": 55,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct tense: I ______ in this city for ten years now.",
+      "options": {
+        "A": "have been living",
+        "B": "lived",
+        "C": "was living",
+        "D": "live"
+      },
+      "correct_answer": "A",
+      "explanation": "Present perfect continuous is used for an action that started in the past and continues to the present ('for ten years now')."
+    },
+    {
+      "id": 56,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "He said, 'I will come tomorrow.' In reported speech, this becomes: He said that he ______ the following day.",
+      "options": {
+        "A": "came",
+        "B": "comes",
+        "C": "will come",
+        "D": "would come"
+      },
+      "correct_answer": "D",
+      "explanation": "In reported speech, 'will' changes to 'would', and 'tomorrow' becomes 'the following day'."
+    },
+    {
+      "id": 57,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct preposition: She is married ______ a doctor.",
+      "options": {
+        "A": "for",
+        "B": "with",
+        "C": "to",
+        "D": "by"
+      },
+      "correct_answer": "C",
+      "explanation": "The correct collocation is 'married to'. One is married 'to' another person."
+    },
+    {
+      "id": 58,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: The news ______ shocking.",
+      "options": {
+        "A": "have been",
+        "B": "are",
+        "C": "were",
+        "D": "was"
+      },
+      "correct_answer": "D",
+      "explanation": "'News' is an uncountable noun that always takes a singular verb. 'Was' is correct."
+    },
+    {
+      "id": 59,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: Everyone must bring ______ own lunch to the picnic.",
+      "options": {
+        "A": "him",
+        "B": "his",
+        "C": "its",
+        "D": "your"
+      },
+      "correct_answer": "B",
+      "explanation": "In formal usage, 'his' is used as the generic singular pronoun to refer back to 'everyone'."
+    },
+    {
+      "id": 60,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: He plays ______ football every evening.",
+      "options": {
+        "A": "a",
+        "B": "an",
+        "C": "the",
+        "D": "no article"
+      },
+      "correct_answer": "D",
+      "explanation": "No article is used before the names of sports and games."
+    },
+    {
+      "id": 61,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: He suggested that we ______ early.",
+      "options": {
+        "A": "leaving",
+        "B": "left",
+        "C": "leave",
+        "D": "to leave"
+      },
+      "correct_answer": "C",
+      "explanation": "After 'suggest that', the subjunctive mood requires the base form of the verb (bare infinitive), hence 'leave'."
+    },
+    {
+      "id": 62,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct relative pronoun: The man ______ car was stolen reported to the police.",
+      "options": {
+        "A": "whose",
+        "B": "which",
+        "C": "who",
+        "D": "whom"
+      },
+      "correct_answer": "A",
+      "explanation": "'Whose' is the possessive relative pronoun, used here to show that the car belongs to the man."
+    },
+    {
+      "id": 63,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: She ______ to Lagos by the time the rain started.",
+      "options": {
+        "A": "has gone",
+        "B": "will go",
+        "C": "goes",
+        "D": "had gone"
+      },
+      "correct_answer": "D",
+      "explanation": "Past perfect 'had gone' shows an action completed before another past action ('by the time the rain started')."
+    },
+    {
+      "id": 64,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct preposition: He died ______ malaria.",
+      "options": {
+        "A": "with",
+        "B": "of",
+        "C": "by",
+        "D": "at"
+      },
+      "correct_answer": "B",
+      "explanation": "One dies 'of' a disease. 'Die of' is the correct collocation."
+    },
+    {
+      "id": 65,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: The committee ______ submitted its report.",
+      "options": {
+        "A": "have",
+        "B": "has",
+        "C": "were",
+        "D": "are"
+      },
+      "correct_answer": "B",
+      "explanation": "'Its' shows that the committee is acting as a single unit, so the verb is singular: 'has submitted'."
+    },
+    {
+      "id": 66,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: She ______ in the competition and won first prize.",
+      "options": {
+        "A": "sang well",
+        "B": "sings well",
+        "C": "sang good",
+        "D": "sings good"
+      },
+      "correct_answer": "A",
+      "explanation": "An adverb modifies a verb; 'well' (adverb) not 'good' (adjective) modifies the verb 'sang'. Past tense is needed."
+    },
+    {
+      "id": 67,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct question tag: She is your sister, ______?",
+      "options": {
+        "A": "isn't she",
+        "B": "is she",
+        "C": "was she",
+        "D": "isn't it"
+      },
+      "correct_answer": "A",
+      "explanation": "The question tag for a positive statement with 'she is' must be negative 'isn't she'."
+    },
+    {
+      "id": 68,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct preposition: He was punished ______ his misbehaviour.",
+      "options": {
+        "A": "with",
+        "B": "of",
+        "C": "for",
+        "D": "about"
+      },
+      "correct_answer": "C",
+      "explanation": "The correct collocation is 'punished for' — one is punished 'for' an offence."
+    },
+    {
+      "id": 69,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct tense: When I ______ home, my mother was cooking.",
+      "options": {
+        "A": "had reached",
+        "B": "reach",
+        "C": "am reaching",
+        "D": "reached"
+      },
+      "correct_answer": "D",
+      "explanation": "Simple past 'reached' is used for an action that interrupted another ongoing past action ('was cooking')."
+    },
+    {
+      "id": 70,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: He enjoys ______ football with his friends.",
+      "options": {
+        "A": "play",
+        "B": "played",
+        "C": "to play",
+        "D": "playing"
+      },
+      "correct_answer": "D",
+      "explanation": "The verb 'enjoy' is always followed by a gerund (-ing form)."
+    },
+    {
+      "id": 71,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: Either the manager or his assistants ______ to blame.",
+      "options": {
+        "A": "are",
+        "B": "was",
+        "C": "have been",
+        "D": "is"
+      },
+      "correct_answer": "A",
+      "explanation": "With 'either...or', the verb agrees with the nearest subject. 'Assistants' is plural, so 'are' is correct."
+    },
+    {
+      "id": 72,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct preposition: His work is different ______ what I expected.",
+      "options": {
+        "A": "of",
+        "B": "by",
+        "C": "with",
+        "D": "from"
+      },
+      "correct_answer": "D",
+      "explanation": "The correct collocation is 'different from'. This is the standard British English usage."
+    },
+    {
+      "id": 73,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option (subjunctive): The doctor recommended that she ______ in bed for a week.",
+      "options": {
+        "A": "stays",
+        "B": "stay",
+        "C": "will stay",
+        "D": "stayed"
+      },
+      "correct_answer": "B",
+      "explanation": "After 'recommend that', the subjunctive mood requires the base form of the verb, hence 'stay' not 'stays'."
+    },
+    {
+      "id": 74,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: The principal, together with all the teachers, ______ the students every Monday.",
+      "options": {
+        "A": "addresses",
+        "B": "are addressing",
+        "C": "have addressed",
+        "D": "address"
+      },
+      "correct_answer": "A",
+      "explanation": "A phrase such as 'together with all the teachers' does not change the subject. The verb agrees with 'principal', which is singular: 'addresses'."
+    },
+    {
+      "id": 75,
+      "topic": "Grammar and Usage",
+      "difficulty": "medium",
+      "question": "Choose the correct option: She asked him ______ he had been all day.",
+      "options": {
+        "A": "how",
+        "B": "that",
+        "C": "where",
+        "D": "what"
+      },
+      "correct_answer": "C",
+      "explanation": "'Where' is used to ask about place or location; 'where he had been' refers to his location."
+    },
+    {
+      "id": 76,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the stress on the second syllable?",
+      "options": {
+        "A": "mistake",
+        "B": "elephant",
+        "C": "beautiful",
+        "D": "family"
+      },
+      "correct_answer": "A",
+      "explanation": "'Mistake' is stressed on the second syllable: mis-TAKE. The others are stressed on the first syllable."
+    },
+    {
+      "id": 77,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words contains a silent consonant?",
+      "options": {
+        "A": "book",
+        "B": "bank",
+        "C": "bring",
+        "D": "know"
+      },
+      "correct_answer": "D",
+      "explanation": "In 'know', the letter 'k' is silent. The word is pronounced /nəʊ/."
+    },
+    {
+      "id": 78,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which pair of words contains the same vowel sound?",
+      "options": {
+        "A": "gun, fun",
+        "B": "pin, pine",
+        "C": "pet, pit",
+        "D": "seat, sit"
+      },
+      "correct_answer": "A",
+      "explanation": "Both 'gun' /ɡʌn/ and 'fun' /fʌn/ contain the vowel sound /ʌ/."
+    },
+    {
+      "id": 79,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of these words rhymes with 'great'?",
+      "options": {
+        "A": "beat",
+        "B": "get",
+        "C": "wait",
+        "D": "greet"
+      },
+      "correct_answer": "C",
+      "explanation": "'Great' is pronounced /ɡreɪt/ and 'wait' is pronounced /weɪt/. Both end with the /eɪt/ sound."
+    },
+    {
+      "id": 80,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In which of the following words is 'ch' pronounced as /k/?",
+      "options": {
+        "A": "chorus",
+        "B": "chin",
+        "C": "church",
+        "D": "chair"
+      },
+      "correct_answer": "A",
+      "explanation": "In 'chorus', the 'ch' is pronounced /k/ as in /ˈkɔːrəs/. This is common in Greek-derived words."
+    },
+    {
+      "id": 81,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the primary stress on the first syllable?",
+      "options": {
+        "A": "ago",
+        "B": "between",
+        "C": "open",
+        "D": "below"
+      },
+      "correct_answer": "C",
+      "explanation": "'Open' is stressed on the first syllable: O-pen. The others are stressed on the second syllable."
+    },
+    {
+      "id": 82,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "How many syllables does the word 'photography' have?",
+      "options": {
+        "A": "5",
+        "B": "3",
+        "C": "4",
+        "D": "2"
+      },
+      "correct_answer": "C",
+      "explanation": "'Photography' has four syllables: pho-tog-ra-phy."
+    },
+    {
+      "id": 83,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words contains the vowel sound /ɔː/?",
+      "options": {
+        "A": "cot",
+        "B": "hot",
+        "C": "cut",
+        "D": "caught"
+      },
+      "correct_answer": "D",
+      "explanation": "'Caught' /kɔːt/ contains the long vowel sound /ɔː/. The others contain short vowel sounds."
+    },
+    {
+      "id": 84,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has a silent consonant?",
+      "options": {
+        "A": "table",
+        "B": "lamp",
+        "C": "bring",
+        "D": "write"
+      },
+      "correct_answer": "D",
+      "explanation": "In 'write', the 'w' is silent. The word is pronounced /raɪt/."
+    },
+    {
+      "id": 85,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In the word 'education', where does the primary stress fall?",
+      "options": {
+        "A": "Second syllable",
+        "B": "First syllable",
+        "C": "Fourth syllable",
+        "D": "Third syllable"
+      },
+      "correct_answer": "D",
+      "explanation": "'Education' is stressed on the third syllable: e-du-CA-tion /ˌedʒʊˈkeɪʃən/."
+    },
+    {
+      "id": 86,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words rhymes with 'through'?",
+      "options": {
+        "A": "drew",
+        "B": "cough",
+        "C": "rough",
+        "D": "though"
+      },
+      "correct_answer": "A",
+      "explanation": "'Through' is pronounced /θruː/ and 'drew' is pronounced /druː/. Both end with the /uː/ sound."
+    },
+    {
+      "id": 87,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which pair of words contains the same initial consonant sound?",
+      "options": {
+        "A": "phone, vine",
+        "B": "phone, fine",
+        "C": "thin, then",
+        "D": "cat, sat"
+      },
+      "correct_answer": "B",
+      "explanation": "'Phone' /fəʊn/ and 'fine' /faɪn/ both begin with the /f/ sound. 'Ph' in 'phone' represents /f/."
+    },
+    {
+      "id": 88,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In which of the following words is 'ough' pronounced differently from the others?",
+      "options": {
+        "A": "enough",
+        "B": "rough",
+        "C": "through",
+        "D": "tough"
+      },
+      "correct_answer": "C",
+      "explanation": "In 'tough', 'rough', and 'enough', 'ough' is pronounced /ʌf/. In 'through', 'ough' is pronounced /uː/."
+    },
+    {
+      "id": 89,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following is the correct stress pattern for the word 'economy'?",
+      "options": {
+        "A": "e-CO-no-my",
+        "B": "e-co-NO-my",
+        "C": "E-co-no-my",
+        "D": "e-co-no-MY"
+      },
+      "correct_answer": "A",
+      "explanation": "'Economy' /ɪˈkɒnəmi/ is stressed on the second syllable: e-CON-o-my."
+    },
+    {
+      "id": 90,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as 'bird'?",
+      "options": {
+        "A": "bed",
+        "B": "heard",
+        "C": "bad",
+        "D": "bid"
+      },
+      "correct_answer": "B",
+      "explanation": "'Bird' /bɜːd/ and 'heard' /hɜːd/ both contain the vowel sound /ɜː/."
+    },
+    {
+      "id": 91,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In which of the following sentences is the word 'present' used as a verb?",
+      "options": {
+        "A": "The present situation is worrying.",
+        "B": "She received a present from her father.",
+        "C": "All students must be present.",
+        "D": "He will present his findings tomorrow."
+      },
+      "correct_answer": "D",
+      "explanation": "In 'He will present his findings tomorrow', 'present' is a verb meaning to show. As a verb, it is stressed on the second syllable: pre-SENT."
+    },
+    {
+      "id": 92,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words contains the consonant cluster /str/?",
+      "options": {
+        "A": "snap",
+        "B": "strap",
+        "C": "slip",
+        "D": "slab"
+      },
+      "correct_answer": "B",
+      "explanation": "'Strap' begins with the consonant cluster /str/. The other words do not contain this cluster."
+    },
+    {
+      "id": 93,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the stress on the last syllable?",
+      "options": {
+        "A": "paradise",
+        "B": "cinema",
+        "C": "family",
+        "D": "machine"
+      },
+      "correct_answer": "D",
+      "explanation": "'Machine' /məˈʃiːn/ is stressed on the last syllable: ma-CHINE."
+    },
+    {
+      "id": 94,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as 'fat'?",
+      "options": {
+        "A": "fate",
+        "B": "late",
+        "C": "bate",
+        "D": "flat"
+      },
+      "correct_answer": "D",
+      "explanation": "'Fat' /fæt/ and 'flat' /flæt/ both contain the short vowel sound /æ/."
+    },
+    {
+      "id": 95,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of these words is stressed on the first syllable when used as a noun?",
+      "options": {
+        "A": "regret",
+        "B": "record",
+        "C": "reply",
+        "D": "report"
+      },
+      "correct_answer": "B",
+      "explanation": "The noun 'record' is stressed on the first syllable: REC-ord. 'Report', 'reply' and 'regret' are stressed on the second syllable."
+    },
+    {
+      "id": 96,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "How many syllables does the word 'beautiful' have?",
+      "options": {
+        "A": "5",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_answer": "C",
+      "explanation": "'Beautiful' has three syllables: beau-ti-ful."
+    },
+    {
+      "id": 97,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "The word 'certificate' is correctly stressed on which syllable?",
+      "options": {
+        "A": "cer-ti-fi-CATE",
+        "B": "cer-ti-FI-cate",
+        "C": "CER-ti-fi-cate",
+        "D": "cer-TIF-i-cate"
+      },
+      "correct_answer": "D",
+      "explanation": "'Certificate' /səˈtɪfɪkət/ carries the primary stress on the second syllable: cer-TIF-i-cate."
+    },
+    {
+      "id": 98,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has a different vowel sound from the others?",
+      "options": {
+        "A": "kit",
+        "B": "kite",
+        "C": "white",
+        "D": "bite"
+      },
+      "correct_answer": "A",
+      "explanation": "'Bite', 'kite', and 'white' all contain the diphthong /aɪ/. 'Kit' contains the short vowel /ɪ/."
+    },
+    {
+      "id": 99,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following correctly describes the word 'gnaw'?",
+      "options": {
+        "A": "The 'n' is silent",
+        "B": "The 'g' is silent",
+        "C": "Both 'g' and 'n' are silent",
+        "D": "The 'g' is pronounced"
+      },
+      "correct_answer": "B",
+      "explanation": "In 'gnaw' /nɔː/, the initial 'g' is silent. The word begins with the /n/ sound."
+    },
+    {
+      "id": 100,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the stress on the third syllable?",
+      "options": {
+        "A": "president",
+        "B": "hospital",
+        "C": "understand",
+        "D": "telephone"
+      },
+      "correct_answer": "C",
+      "explanation": "'Understand' /ˌʌndəˈstænd/ carries its primary stress on the third syllable: un-der-STAND."
+    },
+    {
+      "id": 101,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'beat about the bush' means to:",
+      "options": {
+        "A": "avoid coming to the main point",
+        "B": "look for something in a forest",
+        "C": "hunt for animals",
+        "D": "physically fight someone"
+      },
+      "correct_answer": "A",
+      "explanation": "'To beat about the bush' means to discuss a matter without getting to the main point."
+    },
+    {
+      "id": 102,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'bite the bullet' means to:",
+      "options": {
+        "A": "endure pain with courage",
+        "B": "speak without thinking",
+        "C": "take revenge on an enemy",
+        "D": "become very angry"
+      },
+      "correct_answer": "A",
+      "explanation": "'Bite the bullet' means to endure a painful or difficult situation that is unavoidable."
+    },
+    {
+      "id": 103,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'burn the midnight oil' means to:",
+      "options": {
+        "A": "wake up early every morning",
+        "B": "quarrel with people at night",
+        "C": "work or study late into the night",
+        "D": "waste money on costly fuel"
+      },
+      "correct_answer": "C",
+      "explanation": "'Burn the midnight oil' means to work or study late into the night."
+    },
+    {
+      "id": 104,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'turn a blind eye' to something means to:",
+      "options": {
+        "A": "report it to others",
+        "B": "examine it closely",
+        "C": "forget about it quickly",
+        "D": "deliberately ignore it"
+      },
+      "correct_answer": "D",
+      "explanation": "'Turn a blind eye' means to deliberately ignore or overlook something."
+    },
+    {
+      "id": 105,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "The expression 'once in a blue moon' means:",
+      "options": {
+        "A": "never",
+        "B": "every night",
+        "C": "very rarely",
+        "D": "once a month"
+      },
+      "correct_answer": "C",
+      "explanation": "'Once in a blue moon' means something that happens very infrequently or rarely."
+    },
+    {
+      "id": 106,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'let the cat out of the bag' means to:",
+      "options": {
+        "A": "cause trouble at home",
+        "B": "escape from a hard task",
+        "C": "reveal a secret by mistake",
+        "D": "release a trapped animal"
+      },
+      "correct_answer": "C",
+      "explanation": "'Let the cat out of the bag' means to accidentally reveal something that was meant to be kept secret."
+    },
+    {
+      "id": 107,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "A 'dark horse' is a person who:",
+      "options": {
+        "A": "succeeds unexpectedly",
+        "B": "prefers to work at night",
+        "C": "always brings bad luck",
+        "D": "cannot be trusted with money"
+      },
+      "correct_answer": "A",
+      "explanation": "'A dark horse' refers to a person who is little known but unexpectedly succeeds or may succeed."
+    },
+    {
+      "id": 108,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'get cold feet' means to:",
+      "options": {
+        "A": "lose courage",
+        "B": "run away",
+        "C": "fall sick",
+        "D": "feel lonely"
+      },
+      "correct_answer": "A",
+      "explanation": "'Get cold feet' means to suddenly become nervous, afraid, or hesitant about doing something."
+    },
+    {
+      "id": 109,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'spill the beans' means to:",
+      "options": {
+        "A": "reveal a secret",
+        "B": "tell a lie",
+        "C": "waste some food",
+        "D": "cause an accident"
+      },
+      "correct_answer": "A",
+      "explanation": "'Spill the beans' means to reveal secret or confidential information inadvertently."
+    },
+    {
+      "id": 110,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'sit on the fence' means to:",
+      "options": {
+        "A": "guard one's property",
+        "B": "wait for a better price",
+        "C": "refuse to take sides",
+        "D": "watch without interest"
+      },
+      "correct_answer": "C",
+      "explanation": "'Sit on the fence' means to remain neutral and avoid taking sides in a dispute or making a decision."
+    },
+    {
+      "id": 111,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "When something 'costs an arm and a leg', it means:",
+      "options": {
+        "A": "it is hard to find",
+        "B": "it is completely free",
+        "C": "it causes injury",
+        "D": "it is very expensive"
+      },
+      "correct_answer": "D",
+      "explanation": "'Cost an arm and a leg' means to be very expensive."
+    },
+    {
+      "id": 112,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'go back to the drawing board' means to:",
+      "options": {
+        "A": "draw a picture of the plan",
+        "B": "start planning again",
+        "C": "ask an expert for help",
+        "D": "return home without success"
+      },
+      "correct_answer": "B",
+      "explanation": "'Go back to the drawing board' means to start over after a plan has failed."
+    },
+    {
+      "id": 113,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "The phrase 'at the drop of a hat' means:",
+      "options": {
+        "A": "very slowly",
+        "B": "without hesitation",
+        "C": "after deep thought",
+        "D": "by accident"
+      },
+      "correct_answer": "B",
+      "explanation": "'At the drop of a hat' means immediately, without needing any persuasion."
+    },
+    {
+      "id": 114,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'have a chip on one's shoulder' means to:",
+      "options": {
+        "A": "worry about the future",
+        "B": "carry more work than others do",
+        "C": "be resentful about something",
+        "D": "be proud of an achievement"
+      },
+      "correct_answer": "C",
+      "explanation": "'Have a chip on one's shoulder' means to be sensitive and easily angered due to a feeling of inferiority or resentment."
+    },
+    {
+      "id": 115,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'pull someone's leg' means to:",
+      "options": {
+        "A": "tease someone playfully",
+        "B": "hurt someone's feelings",
+        "C": "help someone to walk",
+        "D": "delay someone on purpose"
+      },
+      "correct_answer": "A",
+      "explanation": "'Pull someone's leg' means to tease someone by telling them something untrue as a joke."
+    },
+    {
+      "id": 116,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "The expression 'the ball is in your court' means:",
+      "options": {
+        "A": "it is your turn to act",
+        "B": "you must play by the rules",
+        "C": "you have already lost",
+        "D": "the decision favours you"
+      },
+      "correct_answer": "A",
+      "explanation": "'The ball is in your court' means it is now up to you to take the next step or make a decision."
+    },
+    {
+      "id": 117,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'bite the hand that feeds you' means to:",
+      "options": {
+        "A": "refuse help from strangers",
+        "B": "harm someone who helps you",
+        "C": "eat food in a greedy way",
+        "D": "beg for food in public"
+      },
+      "correct_answer": "B",
+      "explanation": "'Bite the hand that feeds you' means to act ungratefully toward someone who has helped you."
+    },
+    {
+      "id": 118,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "When someone 'kicks the bucket', it means:",
+      "options": {
+        "A": "kicks something forcefully away",
+        "B": "begins a new ambitious project",
+        "C": "achieves a major success",
+        "D": "dies"
+      },
+      "correct_answer": "D",
+      "explanation": "'Kick the bucket' is an informal idiom meaning to die."
+    },
+    {
+      "id": 119,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'throw in the towel' means to:",
+      "options": {
+        "A": "make a great effort",
+        "B": "give up or surrender",
+        "C": "do laundry",
+        "D": "prepare for a confrontation"
+      },
+      "correct_answer": "B",
+      "explanation": "'Throw in the towel' means to admit defeat and give up, originating from boxing."
+    },
+    {
+      "id": 120,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "The phrase 'a blessing in disguise' means:",
+      "options": {
+        "A": "a good deed done in secret",
+        "B": "a prayer said for an enemy",
+        "C": "something bad that turns out well",
+        "D": "a gift from an unknown person"
+      },
+      "correct_answer": "C",
+      "explanation": "'A blessing in disguise' refers to something that seems harmful or unpleasant but eventually turns out to be beneficial."
+    },
+    {
+      "id": 121,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'break the ice' means to:",
+      "options": {
+        "A": "end a long friendship",
+        "B": "break a solemn promise",
+        "C": "solve a difficult problem",
+        "D": "start a friendly conversation"
+      },
+      "correct_answer": "D",
+      "explanation": "'Break the ice' means to do or say something to relieve tension in a social situation."
+    },
+    {
+      "id": 122,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'add fuel to the fire' means to:",
+      "options": {
+        "A": "make a bad situation worse",
+        "B": "give someone encouragement",
+        "C": "finish work ahead of time",
+        "D": "help to settle a quarrel"
+      },
+      "correct_answer": "A",
+      "explanation": "'Add fuel to the fire' means to worsen an already bad or volatile situation."
+    },
+    {
+      "id": 123,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To be 'in hot water' means to be:",
+      "options": {
+        "A": "in trouble",
+        "B": "very angry",
+        "C": "ill with a fever",
+        "D": "in a hurry"
+      },
+      "correct_answer": "A",
+      "explanation": "'In hot water' means in a difficult situation that may result in punishment or trouble."
+    },
+    {
+      "id": 124,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "To 'hit the nail on the head' means to:",
+      "options": {
+        "A": "be exactly right",
+        "B": "make a mistake",
+        "C": "finish a job",
+        "D": "cause an injury"
+      },
+      "correct_answer": "A",
+      "explanation": "'Hit the nail on the head' means to describe something exactly right or to do something in the most effective way."
+    },
+    {
+      "id": 125,
+      "topic": "Idioms and Phrases",
+      "difficulty": "medium",
+      "question": "Someone with their 'head in the clouds' is:",
+      "options": {
+        "A": "travelling by aeroplane",
+        "B": "out of touch with reality",
+        "C": "taller than everyone else",
+        "D": "extremely proud of success"
+      },
+      "correct_answer": "B",
+      "explanation": "'Head in the clouds' means to be out of touch with reality, unrealistic, or given to daydreaming."
+    },
+    {
+      "id": 126,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "Identify the figure of speech in: 'The moon is a ghostly galleon tossed upon cloudy seas.'",
+      "options": {
+        "A": "Hyperbole",
+        "B": "Metaphor",
+        "C": "Personification",
+        "D": "Simile"
+      },
+      "correct_answer": "B",
+      "explanation": "A metaphor makes a direct comparison without using 'like' or 'as'. The moon is directly described as a 'galleon'."
+    },
+    {
+      "id": 127,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What figure of speech is used in: 'Life is a journey with no road map.'?",
+      "options": {
+        "A": "Hyperbole",
+        "B": "Alliteration",
+        "C": "Simile",
+        "D": "Metaphor"
+      },
+      "correct_answer": "D",
+      "explanation": "Life is directly equated to a journey without using 'like' or 'as', making it a metaphor."
+    },
+    {
+      "id": 128,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "Identify the figure of speech: 'The stars danced in the night sky.'",
+      "options": {
+        "A": "Simile",
+        "B": "Personification",
+        "C": "Irony",
+        "D": "Oxymoron"
+      },
+      "correct_answer": "B",
+      "explanation": "Stars are given the human ability to dance, which is an example of personification."
+    },
+    {
+      "id": 129,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What figure of speech is used in: 'He ran as fast as a cheetah.'?",
+      "options": {
+        "A": "Hyperbole",
+        "B": "Personification",
+        "C": "Simile",
+        "D": "Metaphor"
+      },
+      "correct_answer": "C",
+      "explanation": "The comparison uses 'as...as', making it a simile — a figure of speech comparing two unlike things."
+    },
+    {
+      "id": 130,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "Identify the figure of speech: 'I am so hungry I could eat a horse.'",
+      "options": {
+        "A": "Metaphor",
+        "B": "Personification",
+        "C": "Simile",
+        "D": "Hyperbole"
+      },
+      "correct_answer": "D",
+      "explanation": "Hyperbole is a deliberate exaggeration for emphasis. Claiming one could eat a horse is a clear exaggeration."
+    },
+    {
+      "id": 131,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What figure of speech is demonstrated in: 'Peter Piper picked a peck of pickled peppers.'?",
+      "options": {
+        "A": "Rhyme",
+        "B": "Onomatopoeia",
+        "C": "Assonance",
+        "D": "Alliteration"
+      },
+      "correct_answer": "D",
+      "explanation": "Alliteration is the repetition of the same initial consonant sound. The /p/ sound is repeated throughout."
+    },
+    {
+      "id": 132,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "Identify the figure of speech: 'The thunder roared and the lightning screamed.'",
+      "options": {
+        "A": "Simile",
+        "B": "Irony",
+        "C": "Alliteration",
+        "D": "Personification"
+      },
+      "correct_answer": "D",
+      "explanation": "Thunder and lightning are given human abilities (roaring and screaming), which is personification."
+    },
+    {
+      "id": 133,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What figure of speech is illustrated in: 'The bees buzzed loudly in the garden.'?",
+      "options": {
+        "A": "Simile",
+        "B": "Onomatopoeia",
+        "C": "Metaphor",
+        "D": "Personification"
+      },
+      "correct_answer": "B",
+      "explanation": "Onomatopoeia refers to words that imitate the sounds they describe. 'Buzzed' imitates the sound of bees."
+    },
+    {
+      "id": 134,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "Identify the figure of speech: 'He is a lion in battle.'",
+      "options": {
+        "A": "Hyperbole",
+        "B": "Metaphor",
+        "C": "Irony",
+        "D": "Simile"
+      },
+      "correct_answer": "B",
+      "explanation": "He is directly equated to a lion without 'like' or 'as', making it a metaphor."
+    },
+    {
+      "id": 135,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "The line 'O Moon! O Sun! Look down on me' is an example of which figure of speech?",
+      "options": {
+        "A": "Euphemism",
+        "B": "Apostrophe",
+        "C": "Alliteration",
+        "D": "Simile"
+      },
+      "correct_answer": "B",
+      "explanation": "Apostrophe is the figure of speech that involves directly addressing an absent, dead, or non-human entity."
+    },
+    {
+      "id": 136,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What figure of speech is: 'The news was a dagger to his heart.'?",
+      "options": {
+        "A": "Irony",
+        "B": "Simile",
+        "C": "Hyperbole",
+        "D": "Metaphor"
+      },
+      "correct_answer": "D",
+      "explanation": "The news is directly compared to a dagger without using 'like' or 'as', making it a metaphor."
+    },
+    {
+      "id": 137,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "Identify the figure of speech: 'It was the best of times, it was the worst of times.'",
+      "options": {
+        "A": "Litotes",
+        "B": "Alliteration",
+        "C": "Antithesis",
+        "D": "Simile"
+      },
+      "correct_answer": "C",
+      "explanation": "Antithesis involves placing contrasting ideas in parallel structures. 'Best' is contrasted with 'worst'."
+    },
+    {
+      "id": 138,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What figure of speech is illustrated by the phrase 'deafening silence'?",
+      "options": {
+        "A": "Simile",
+        "B": "Oxymoron",
+        "C": "Personification",
+        "D": "Hyperbole"
+      },
+      "correct_answer": "B",
+      "explanation": "An oxymoron combines two contradictory terms. 'Deafening' (very loud) and 'silence' (complete quiet) are contradictory."
+    },
+    {
+      "id": 139,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "The statement 'He is the black sheep of the family' is an example of:",
+      "options": {
+        "A": "Metaphor",
+        "B": "Simile",
+        "C": "Hyperbole",
+        "D": "Alliteration"
+      },
+      "correct_answer": "A",
+      "explanation": "'Black sheep' is used as a direct comparison to describe someone who is a disgrace to their group, making it a metaphor."
+    },
+    {
+      "id": 140,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "'The pen is mightier than the sword' is an example of:",
+      "options": {
+        "A": "Simile",
+        "B": "Litotes",
+        "C": "Irony",
+        "D": "Metonymy"
+      },
+      "correct_answer": "D",
+      "explanation": "Metonymy replaces a thing with something closely associated with it. Here 'pen' stands for writing and 'sword' stands for military force."
+    },
+    {
+      "id": 141,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What figure of speech is: 'She sells seashells by the seashore'?",
+      "options": {
+        "A": "Alliteration",
+        "B": "Rhyme",
+        "C": "Assonance",
+        "D": "Onomatopoeia"
+      },
+      "correct_answer": "A",
+      "explanation": "Alliteration involves the repetition of initial consonant sounds. Here, the /s/ sound is prominently repeated."
+    },
+    {
+      "id": 142,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "Identify the figure of speech: 'The wind whispered through the trees.'",
+      "options": {
+        "A": "Litotes",
+        "B": "Personification",
+        "C": "Simile",
+        "D": "Alliteration"
+      },
+      "correct_answer": "B",
+      "explanation": "The wind is given the human quality of whispering, which is personification."
+    },
+    {
+      "id": 143,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What is the figure of speech in: 'He has a heart of stone'?",
+      "options": {
+        "A": "Simile",
+        "B": "Personification",
+        "C": "Metaphor",
+        "D": "Irony"
+      },
+      "correct_answer": "C",
+      "explanation": "His heart is directly equated to stone (meaning he is unfeeling) without 'like' or 'as' — a metaphor."
+    },
+    {
+      "id": 144,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "The phrase 'crystal clear' is best described as:",
+      "options": {
+        "A": "Euphemism",
+        "B": "Alliteration",
+        "C": "Litotes",
+        "D": "Paradox"
+      },
+      "correct_answer": "B",
+      "explanation": "Alliteration involves repetition of the same initial consonant sound. Both 'crystal' and 'clear' begin with the /k/ sound."
+    },
+    {
+      "id": 145,
+      "topic": "Figures of Speech",
+      "difficulty": "medium",
+      "question": "What figure of speech is: 'He is as brave as a lion'?",
+      "options": {
+        "A": "Metaphor",
+        "B": "Personification",
+        "C": "Simile",
+        "D": "Oxymoron"
+      },
+      "correct_answer": "C",
+      "explanation": "The comparison uses 'as...as', making it a simile."
+    },
+    {
+      "id": 146,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "What does the phrasal verb 'break down' mean in: 'The car broke down on the highway'?",
+      "options": {
+        "A": "crashed",
+        "B": "was stolen",
+        "C": "stopped working",
+        "D": "exploded"
+      },
+      "correct_answer": "C",
+      "explanation": "'Break down' means to stop functioning; when a vehicle breaks down, it stops working."
+    },
+    {
+      "id": 147,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "The phrasal verb 'give up' means:",
+      "options": {
+        "A": "to provide assistance",
+        "B": "to abandon or stop trying",
+        "C": "to offer something to someone",
+        "D": "to move to a higher position"
+      },
+      "correct_answer": "B",
+      "explanation": "'Give up' means to cease making an effort; to abandon or quit."
+    },
+    {
+      "id": 148,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In the sentence 'They called off the match', 'called off' means:",
+      "options": {
+        "A": "postponed",
+        "B": "celebrated",
+        "C": "cancelled",
+        "D": "announced"
+      },
+      "correct_answer": "C",
+      "explanation": "'Call off' means to cancel a planned event."
+    },
+    {
+      "id": 149,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "'Look into' as a phrasal verb means:",
+      "options": {
+        "A": "to look upward",
+        "B": "to ignore deliberately",
+        "C": "to investigate",
+        "D": "to admire greatly"
+      },
+      "correct_answer": "C",
+      "explanation": "'Look into' means to investigate or examine a matter."
+    },
+    {
+      "id": 150,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "The phrasal verb 'run out of' means:",
+      "options": {
+        "A": "to run a long distance",
+        "B": "to use up a supply of",
+        "C": "to pour out quickly",
+        "D": "to escape from a place"
+      },
+      "correct_answer": "B",
+      "explanation": "'Run out of' means to use up all of a supply and have none left."
+    },
+    {
+      "id": 151,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'She turned down the job offer', 'turned down' means:",
+      "options": {
+        "A": "reduced in size",
+        "B": "rejected",
+        "C": "considered carefully",
+        "D": "accepted"
+      },
+      "correct_answer": "B",
+      "explanation": "'Turn down' means to decline or reject an offer."
+    },
+    {
+      "id": 152,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'They put off the meeting until Friday', 'put off' means:",
+      "options": {
+        "A": "attended",
+        "B": "cancelled",
+        "C": "postponed",
+        "D": "announced"
+      },
+      "correct_answer": "C",
+      "explanation": "'Put off' means to postpone or delay something to a later time."
+    },
+    {
+      "id": 153,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "'Come across' as a phrasal verb means:",
+      "options": {
+        "A": "to travel across a distance",
+        "B": "to argue with someone",
+        "C": "to find by chance",
+        "D": "to cross a busy road"
+      },
+      "correct_answer": "C",
+      "explanation": "'Come across' means to find or meet someone or something unexpectedly."
+    },
+    {
+      "id": 154,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'He brought up an interesting point during the meeting', 'brought up' means:",
+      "options": {
+        "A": "vomited",
+        "B": "raised or mentioned",
+        "C": "educated",
+        "D": "carried upstairs"
+      },
+      "correct_answer": "B",
+      "explanation": "'Bring up' in the context of a conversation means to mention or introduce a topic."
+    },
+    {
+      "id": 155,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "The phrasal verb 'set up' means:",
+      "options": {
+        "A": "to sit down",
+        "B": "to destroy",
+        "C": "to move upward",
+        "D": "to establish or arrange"
+      },
+      "correct_answer": "D",
+      "explanation": "'Set up' means to establish, arrange, or prepare something."
+    },
+    {
+      "id": 156,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'The thief got away with the crime', 'got away with' means:",
+      "options": {
+        "A": "planned the crime",
+        "B": "was severely punished",
+        "C": "escaped from prison",
+        "D": "escaped without punishment"
+      },
+      "correct_answer": "D",
+      "explanation": "'Get away with' means to escape punishment or criticism for doing something wrong."
+    },
+    {
+      "id": 157,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "'Take after' as a phrasal verb means:",
+      "options": {
+        "A": "to follow someone closely",
+        "B": "to resemble a parent or relative",
+        "C": "to care for a sick person",
+        "D": "to look for something that is lost"
+      },
+      "correct_answer": "B",
+      "explanation": "'Take after' means to resemble or have similar characteristics to a parent or older relative."
+    },
+    {
+      "id": 158,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'The two friends fell out over money', 'fell out' means:",
+      "options": {
+        "A": "became partners",
+        "B": "fell from a height",
+        "C": "travelled together",
+        "D": "quarrelled"
+      },
+      "correct_answer": "D",
+      "explanation": "'Fall out' means to have a quarrel or disagreement with someone."
+    },
+    {
+      "id": 159,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'She made up a story to explain her absence', 'made up' means:",
+      "options": {
+        "A": "completed a task",
+        "B": "invented or fabricated",
+        "C": "applied cosmetics",
+        "D": "repaired something"
+      },
+      "correct_answer": "B",
+      "explanation": "'Make up' means to invent a story or explanation that is not true."
+    },
+    {
+      "id": 160,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'She went through a difficult time last year', 'went through' means:",
+      "options": {
+        "A": "experienced",
+        "B": "examined",
+        "C": "avoided",
+        "D": "enjoyed"
+      },
+      "correct_answer": "A",
+      "explanation": "'Go through' here means to experience something difficult."
+    },
+    {
+      "id": 161,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "The phrasal verb 'take off' in aviation means:",
+      "options": {
+        "A": "to land safely",
+        "B": "to reduce speed",
+        "C": "to remove clothing",
+        "D": "to leave the ground"
+      },
+      "correct_answer": "D",
+      "explanation": "In aviation, 'take off' means when an aircraft leaves the ground and becomes airborne."
+    },
+    {
+      "id": 162,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'He backed down from the argument', 'backed down' means:",
+      "options": {
+        "A": "moved physically backward",
+        "B": "fell down suddenly",
+        "C": "supported someone strongly",
+        "D": "withdrew from a position or claim"
+      },
+      "correct_answer": "D",
+      "explanation": "'Back down' means to withdraw from a position, argument, or confrontation."
+    },
+    {
+      "id": 163,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "'Bring about' as a phrasal verb means:",
+      "options": {
+        "A": "to physically carry something",
+        "B": "to cause something to happen",
+        "C": "to arrive at a destination",
+        "D": "to discuss a topic"
+      },
+      "correct_answer": "B",
+      "explanation": "'Bring about' means to cause something to happen or to produce a particular result."
+    },
+    {
+      "id": 164,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'Hold on, I will be with you in a minute', 'hold on' means:",
+      "options": {
+        "A": "hold something tightly",
+        "B": "wait",
+        "C": "hurry",
+        "D": "go away"
+      },
+      "correct_answer": "B",
+      "explanation": "'Hold on' here means to wait for a short time."
+    },
+    {
+      "id": 165,
+      "topic": "Phrasal Verbs",
+      "difficulty": "medium",
+      "question": "In 'She put up with his bad behaviour for years', 'put up with' means:",
+      "options": {
+        "A": "tolerated",
+        "B": "reported",
+        "C": "supported",
+        "D": "fought against"
+      },
+      "correct_answer": "A",
+      "explanation": "'Put up with' means to tolerate something unpleasant or difficult without complaining."
+    },
+    {
+      "id": 166,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does the proverb 'The early bird catches the worm' mean?",
+      "options": {
+        "A": "Hard work is its own best reward",
+        "B": "Those who act promptly gain an advantage",
+        "C": "Those who wake early sleep well at night",
+        "D": "Patience always brings good results"
+      },
+      "correct_answer": "B",
+      "explanation": "This proverb means that people who begin early or act promptly are more likely to succeed."
+    },
+    {
+      "id": 167,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret the saying: 'Don't count your chickens before they are hatched.'",
+      "options": {
+        "A": "Do not rely on a result before it happens",
+        "B": "Do not keep more animals than you can feed",
+        "C": "Do not trust people you have just met",
+        "D": "Do not count money in the presence of others"
+      },
+      "correct_answer": "A",
+      "explanation": "This saying warns against making assumptions or plans based on things that are not yet certain."
+    },
+    {
+      "id": 168,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does 'A stitch in time saves nine' mean?",
+      "options": {
+        "A": "Prompt action prevents bigger problems",
+        "B": "Careful people make fewer mistakes",
+        "C": "Old things should be repaired often",
+        "D": "Skilled workers are hard to find"
+      },
+      "correct_answer": "A",
+      "explanation": "This proverb advises dealing with problems when they are small to prevent them from becoming larger."
+    },
+    {
+      "id": 169,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret the sentence: 'She wore her heart on her sleeve.'",
+      "options": {
+        "A": "She suffered from heart disease",
+        "B": "She was very generous to others",
+        "C": "She openly showed her feelings",
+        "D": "She dressed to attract attention"
+      },
+      "correct_answer": "C",
+      "explanation": "'Wear your heart on your sleeve' means to openly and freely express your emotions without hiding them."
+    },
+    {
+      "id": 170,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does 'Every cloud has a silver lining' mean?",
+      "options": {
+        "A": "There is some good in every bad situation",
+        "B": "Trouble often comes without warning",
+        "C": "Rain always comes before the harvest",
+        "D": "Rich people also have serious problems"
+      },
+      "correct_answer": "A",
+      "explanation": "This saying means that even the worst situations have some positive aspect."
+    },
+    {
+      "id": 171,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret: 'The road to hell is paved with good intentions.'",
+      "options": {
+        "A": "Kind people are sometimes punished unfairly",
+        "B": "Bad people often pretend to be good",
+        "C": "Good intentions are useless without right action",
+        "D": "A dangerous journey needs careful planning"
+      },
+      "correct_answer": "C",
+      "explanation": "This saying means that good intentions alone do not guarantee good outcomes — action and wisdom are also needed."
+    },
+    {
+      "id": 172,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does 'barking up the wrong tree' mean?",
+      "options": {
+        "A": "Complaining about a small matter",
+        "B": "Following a mistaken line of action",
+        "C": "Threatening someone who is stronger",
+        "D": "Asking an enemy for help"
+      },
+      "correct_answer": "B",
+      "explanation": "'Barking up the wrong tree' means to pursue a mistaken or misguided course of action."
+    },
+    {
+      "id": 173,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret: 'You can't make an omelette without breaking eggs.'",
+      "options": {
+        "A": "Some loss is needed to achieve something good",
+        "B": "Waste should be avoided at all times",
+        "C": "A good meal takes a long time to prepare",
+        "D": "Careless people destroy what they need"
+      },
+      "correct_answer": "A",
+      "explanation": "This saying means that it is impossible to achieve something significant without causing some difficulty or sacrifice."
+    },
+    {
+      "id": 174,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does 'People who live in glass houses should not throw stones' mean?",
+      "options": {
+        "A": "Those who are rich should protect their homes",
+        "B": "Those who keep secrets should not have visitors",
+        "C": "Those who are weak should avoid fighting",
+        "D": "Those with faults should not criticise others"
+      },
+      "correct_answer": "D",
+      "explanation": "This proverb warns that those who are vulnerable to criticism should not criticise others."
+    },
+    {
+      "id": 175,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret: 'The pen is mightier than the sword.'",
+      "options": {
+        "A": "Soldiers should learn to read and write",
+        "B": "Writers earn more than soldiers do",
+        "C": "War is sometimes better than argument",
+        "D": "Writing has more influence than force"
+      },
+      "correct_answer": "D",
+      "explanation": "This saying means that words and ideas have more power and lasting influence than physical force."
+    },
+    {
+      "id": 176,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does 'A rolling stone gathers no moss' mean?",
+      "options": {
+        "A": "One who travels widely becomes very wise",
+        "B": "One who keeps moving does not build up wealth",
+        "C": "One who works hard never lacks anything",
+        "D": "One who is strong cannot be defeated"
+      },
+      "correct_answer": "B",
+      "explanation": "This proverb suggests that a person who is always on the move and never settles down does not accumulate wealth or strong relationships."
+    },
+    {
+      "id": 177,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret: 'Too many cooks spoil the broth.'",
+      "options": {
+        "A": "A good leader must do everything alone",
+        "B": "Too many people on one task can ruin it",
+        "C": "Skilled workers should be paid well",
+        "D": "Too much food always leads to waste"
+      },
+      "correct_answer": "B",
+      "explanation": "This proverb means that when too many people are involved in managing something, it often goes wrong."
+    },
+    {
+      "id": 178,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does the expression 'Actions speak louder than words' mean?",
+      "options": {
+        "A": "Loud people are rarely obeyed by others",
+        "B": "What people do matters more than what they say",
+        "C": "It is better to write than to speak",
+        "D": "People who talk a lot are usually lazy"
+      },
+      "correct_answer": "B",
+      "explanation": "This expression means that what a person does is more significant and credible than what they claim or promise."
+    },
+    {
+      "id": 179,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret: 'Don't bite off more than you can chew.'",
+      "options": {
+        "A": "Do not eat too quickly in public",
+        "B": "Do not speak while others are eating",
+        "C": "Do not accept gifts from strangers",
+        "D": "Do not take on more than you can handle"
+      },
+      "correct_answer": "D",
+      "explanation": "This saying advises not to take on more work or responsibility than you are capable of handling."
+    },
+    {
+      "id": 180,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does 'When in Rome, do as the Romans do' mean?",
+      "options": {
+        "A": "Learn a new language before you travel",
+        "B": "Follow the customs of the place you visit",
+        "C": "Respect only the laws of your own country",
+        "D": "Travel to famous cities while you are young"
+      },
+      "correct_answer": "B",
+      "explanation": "This proverb advises adapting to the customs and traditions of the society you are in."
+    },
+    {
+      "id": 181,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret: 'Let sleeping dogs lie.'",
+      "options": {
+        "A": "Keep away from dangerous animals",
+        "B": "Allow tired workers to have a rest",
+        "C": "Do not wake people up too early",
+        "D": "Avoid stirring up a settled matter"
+      },
+      "correct_answer": "D",
+      "explanation": "'Let sleeping dogs lie' means to avoid interfering with a situation that is currently stable, to avoid causing new trouble."
+    },
+    {
+      "id": 182,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does 'He is playing devil's advocate' mean?",
+      "options": {
+        "A": "He is pretending to be a religious person",
+        "B": "He is defending a guilty man in court",
+        "C": "He is encouraging others to commit crimes",
+        "D": "He is arguing the other side to test an idea"
+      },
+      "correct_answer": "D",
+      "explanation": "'Playing devil's advocate' means arguing a position one may not personally agree with, to test an argument or explore different viewpoints."
+    },
+    {
+      "id": 183,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret: 'The apple never falls far from the tree.'",
+      "options": {
+        "A": "Children often resemble their parents",
+        "B": "Good fruit comes from healthy trees",
+        "C": "Children should live near their parents",
+        "D": "Old habits are difficult to give up"
+      },
+      "correct_answer": "A",
+      "explanation": "This proverb means that children usually resemble their parents in personality, behaviour, or appearance."
+    },
+    {
+      "id": 184,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "What does 'Cut your coat according to your cloth' mean?",
+      "options": {
+        "A": "Learn a useful trade",
+        "B": "Dress neatly at all times",
+        "C": "Plan before you travel",
+        "D": "Live within your means"
+      },
+      "correct_answer": "D",
+      "explanation": "This proverb advises people to limit their activities and spending to what they can actually afford."
+    },
+    {
+      "id": 185,
+      "topic": "Sentence Interpretation",
+      "difficulty": "medium",
+      "question": "Interpret: 'A bird in the hand is worth two in the bush.'",
+      "options": {
+        "A": "It is wrong to keep wild birds in cages",
+        "B": "A sure gain is better than an uncertain bigger one",
+        "C": "Two people can achieve more than one person",
+        "D": "Hunting requires both skill and great patience"
+      },
+      "correct_answer": "B",
+      "explanation": "This proverb advises appreciating what you have rather than risking it for something uncertain."
+    },
+    {
+      "id": 186,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "The prefix 'un-' in the word 'unhappy' means:",
+      "options": {
+        "A": "full of",
+        "B": "after",
+        "C": "not or opposite of",
+        "D": "before"
+      },
+      "correct_answer": "C",
+      "explanation": "The prefix 'un-' means not or the opposite of. 'Unhappy' therefore means not happy."
+    },
+    {
+      "id": 187,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "Which abstract noun is formed from the verb 'achieve'?",
+      "options": {
+        "A": "achiever",
+        "B": "achievement",
+        "C": "achieved",
+        "D": "achievable"
+      },
+      "correct_answer": "B",
+      "explanation": "'Achievement' is the abstract noun. 'Achiever' is also a noun, but it names a person."
+    },
+    {
+      "id": 188,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "What is the correct adjective form of the noun 'beauty'?",
+      "options": {
+        "A": "beautiful",
+        "B": "beauties",
+        "C": "beautifully",
+        "D": "beautify"
+      },
+      "correct_answer": "A",
+      "explanation": "'Beautiful' is the adjective form of 'beauty', formed by adding the suffix '-ful'."
+    },
+    {
+      "id": 189,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "The suffix '-tion' in the word 'education' changes the word into a:",
+      "options": {
+        "A": "adverb",
+        "B": "noun",
+        "C": "verb",
+        "D": "adjective"
+      },
+      "correct_answer": "B",
+      "explanation": "The suffix '-tion' forms nouns from verbs. 'Educate' (verb) becomes 'education' (noun)."
+    },
+    {
+      "id": 190,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "The prefix 'mis-' in the word 'misunderstand' means:",
+      "options": {
+        "A": "not",
+        "B": "before",
+        "C": "again",
+        "D": "wrongly or badly"
+      },
+      "correct_answer": "D",
+      "explanation": "The prefix 'mis-' means wrongly or badly. 'Misunderstand' means to understand wrongly."
+    },
+    {
+      "id": 191,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "Which of the following is the correct adverb form of 'quick'?",
+      "options": {
+        "A": "quicken",
+        "B": "quicker",
+        "C": "quickly",
+        "D": "quickness"
+      },
+      "correct_answer": "C",
+      "explanation": "'Quickly' is the adverb form of 'quick', formed by adding the suffix '-ly'."
+    },
+    {
+      "id": 192,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "In the word 'autobiography', the prefix 'auto-' means:",
+      "options": {
+        "A": "life",
+        "B": "car or vehicle",
+        "C": "self",
+        "D": "writing"
+      },
+      "correct_answer": "C",
+      "explanation": "The prefix 'auto-' comes from Greek meaning 'self'. An autobiography is a story of one's own life."
+    },
+    {
+      "id": 193,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "The suffix '-less' in the word 'hopeless' means:",
+      "options": {
+        "A": "without",
+        "B": "able to",
+        "C": "full of",
+        "D": "relating to"
+      },
+      "correct_answer": "A",
+      "explanation": "The suffix '-less' means without. 'Hopeless' means without hope."
+    },
+    {
+      "id": 194,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "Which abstract noun is formed from the verb 'explain'?",
+      "options": {
+        "A": "explainable",
+        "B": "explanatory",
+        "C": "explained",
+        "D": "explanation"
+      },
+      "correct_answer": "D",
+      "explanation": "'Explanation' is the noun form of 'explain', formed using the suffix '-ation'."
+    },
+    {
+      "id": 195,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "Which of the following words uses a prefix meaning 'before'?",
+      "options": {
+        "A": "postpone",
+        "B": "midterm",
+        "C": "preview",
+        "D": "semicircle"
+      },
+      "correct_answer": "C",
+      "explanation": "The prefix 'pre-' means before. 'Preview' means to view something before its official release."
+    },
+    {
+      "id": 196,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "The word 'bicycle' has the prefix 'bi-' which means:",
+      "options": {
+        "A": "three",
+        "B": "one",
+        "C": "four",
+        "D": "two"
+      },
+      "correct_answer": "D",
+      "explanation": "The prefix 'bi-' means two. A bicycle has two wheels."
+    },
+    {
+      "id": 197,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "Which of the following is the correct plural form of 'phenomenon'?",
+      "options": {
+        "A": "phenomenons",
+        "B": "phenomenes",
+        "C": "phenomenas",
+        "D": "phenomena"
+      },
+      "correct_answer": "D",
+      "explanation": "'Phenomena' is the correct Latin/Greek plural of 'phenomenon'. 'Phenomenons' is sometimes used in informal English."
+    },
+    {
+      "id": 198,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "What is the abstract noun form of the adjective 'brave'?",
+      "options": {
+        "A": "bravery",
+        "B": "bravely",
+        "C": "bravest",
+        "D": "braver"
+      },
+      "correct_answer": "A",
+      "explanation": "'Bravery' is the abstract noun formed from the adjective 'brave' using the suffix '-ry'."
+    },
+    {
+      "id": 199,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "The suffix '-ous' in the word 'dangerous' changes the noun 'danger' into:",
+      "options": {
+        "A": "a verb",
+        "B": "an adverb",
+        "C": "an adjective",
+        "D": "another noun"
+      },
+      "correct_answer": "C",
+      "explanation": "The suffix '-ous' forms adjectives from nouns. 'Dangerous' is an adjective meaning full of danger."
+    },
+    {
+      "id": 200,
+      "topic": "Word Formation",
+      "difficulty": "medium",
+      "question": "Which of the following words is correctly formed using the suffix '-ment'?",
+      "options": {
+        "A": "agreely",
+        "B": "agreer",
+        "C": "agreeable",
+        "D": "agreement"
+      },
+      "correct_answer": "D",
+      "explanation": "'Agreement' is correctly formed from 'agree' + '-ment'. The suffix '-ment' forms nouns from verbs."
+    },
+    {
+      "id": 251,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as 'seat'?",
+      "options": {
+        "A": "said",
+        "B": "key",
+        "C": "sit",
+        "D": "set"
+      },
+      "correct_answer": "B",
+      "explanation": "'Seat' /siːt/ and 'key' /kiː/ both contain the long vowel /iː/."
+    },
+    {
+      "id": 252,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as 'pull'?",
+      "options": {
+        "A": "good",
+        "B": "pole",
+        "C": "dull",
+        "D": "pool"
+      },
+      "correct_answer": "A",
+      "explanation": "'Pull' /pʊl/ and 'good' /ɡʊd/ both contain the short vowel /ʊ/."
+    },
+    {
+      "id": 253,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as 'cup'?",
+      "options": {
+        "A": "cape",
+        "B": "good",
+        "C": "cop",
+        "D": "blood"
+      },
+      "correct_answer": "D",
+      "explanation": "'Cup' /kʌp/ and 'blood' /blʌd/ both contain the vowel /ʌ/."
+    },
+    {
+      "id": 254,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as 'care'?",
+      "options": {
+        "A": "there",
+        "B": "cure",
+        "C": "here",
+        "D": "car"
+      },
+      "correct_answer": "A",
+      "explanation": "'Care' /keə/ and 'there' /ðeə/ both contain the diphthong /eə/."
+    },
+    {
+      "id": 255,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as 'boy'?",
+      "options": {
+        "A": "nurse",
+        "B": "north",
+        "C": "nose",
+        "D": "noise"
+      },
+      "correct_answer": "D",
+      "explanation": "'Boy' /bɔɪ/ and 'noise' /nɔɪz/ both contain the diphthong /ɔɪ/."
+    },
+    {
+      "id": 256,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words has the same vowel sound as 'coat'?",
+      "options": {
+        "A": "cot",
+        "B": "new",
+        "C": "caught",
+        "D": "sew"
+      },
+      "correct_answer": "D",
+      "explanation": "'Coat' /kəʊt/ and 'sew' /səʊ/ both contain the diphthong /əʊ/."
+    },
+    {
+      "id": 257,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words contains the same vowel sound as 'beer'?",
+      "options": {
+        "A": "bare",
+        "B": "bear",
+        "C": "idea",
+        "D": "bird"
+      },
+      "correct_answer": "C",
+      "explanation": "'Beer' /bɪə/ and 'idea' /aɪˈdɪə/ both contain the diphthong /ɪə/."
+    },
+    {
+      "id": 258,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words contains the sound /ʃ/?",
+      "options": {
+        "A": "chorus",
+        "B": "scene",
+        "C": "ocean",
+        "D": "chair"
+      },
+      "correct_answer": "C",
+      "explanation": "'Ocean' is pronounced /ˈəʊʃn/, in which 'ce' stands for /ʃ/."
+    },
+    {
+      "id": 259,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words contains the sound /ʒ/?",
+      "options": {
+        "A": "measure",
+        "B": "major",
+        "C": "nation",
+        "D": "mission"
+      },
+      "correct_answer": "A",
+      "explanation": "'Measure' is pronounced /ˈmeʒə/. 'Mission' and 'nation' have /ʃ/ and 'major' has /dʒ/."
+    },
+    {
+      "id": 260,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words contains the sound /θ/?",
+      "options": {
+        "A": "thumb",
+        "B": "Thomas",
+        "C": "mother",
+        "D": "these"
+      },
+      "correct_answer": "A",
+      "explanation": "'Thumb' is pronounced /θʌm/. 'These' and 'mother' have /ð/ and 'Thomas' has /t/."
+    },
+    {
+      "id": 261,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words contains the sound /ð/?",
+      "options": {
+        "A": "bath",
+        "B": "bathe",
+        "C": "cloth",
+        "D": "thick"
+      },
+      "correct_answer": "B",
+      "explanation": "'Bathe' is pronounced /beɪð/. The other words have /θ/."
+    },
+    {
+      "id": 262,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In which of the following words is '-ed' pronounced as /t/?",
+      "options": {
+        "A": "wanted",
+        "B": "washed",
+        "C": "begged",
+        "D": "played"
+      },
+      "correct_answer": "B",
+      "explanation": "After the voiceless sound /ʃ/, '-ed' is pronounced /t/: /wɒʃt/."
+    },
+    {
+      "id": 263,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In which of the following words is '-ed' pronounced as /ɪd/?",
+      "options": {
+        "A": "needed",
+        "B": "cleaned",
+        "C": "laughed",
+        "D": "helped"
+      },
+      "correct_answer": "A",
+      "explanation": "After /t/ or /d/, '-ed' is pronounced /ɪd/: /ˈniːdɪd/."
+    },
+    {
+      "id": 264,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In which of the following words is the final 's' pronounced as /z/?",
+      "options": {
+        "A": "hats",
+        "B": "dogs",
+        "C": "cups",
+        "D": "books"
+      },
+      "correct_answer": "B",
+      "explanation": "After a voiced sound such as /ɡ/, the plural 's' is pronounced /z/."
+    },
+    {
+      "id": 265,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In which of the following words is the letter 'b' silent?",
+      "options": {
+        "A": "rubber",
+        "B": "cable",
+        "C": "debt",
+        "D": "noble"
+      },
+      "correct_answer": "C",
+      "explanation": "'Debt' is pronounced /det/."
+    },
+    {
+      "id": 266,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "In which of the following words is the letter 'h' silent?",
+      "options": {
+        "A": "hear",
+        "B": "heir",
+        "C": "hire",
+        "D": "hair"
+      },
+      "correct_answer": "B",
+      "explanation": "'Heir' is pronounced /eə/."
+    },
+    {
+      "id": 267,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words rhymes with 'bough'?",
+      "options": {
+        "A": "cow",
+        "B": "cough",
+        "C": "dough",
+        "D": "bought"
+      },
+      "correct_answer": "A",
+      "explanation": "'Bough' /baʊ/ and 'cow' /kaʊ/ both end with the sound /aʊ/."
+    },
+    {
+      "id": 268,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words is pronounced in the same way as 'flour'?",
+      "options": {
+        "A": "flavour",
+        "B": "floor",
+        "C": "flower",
+        "D": "flow"
+      },
+      "correct_answer": "C",
+      "explanation": "'Flour' and 'flower' are homophones: they sound alike but differ in spelling and meaning."
+    },
+    {
+      "id": 269,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following words is pronounced in the same way as 'sight'?",
+      "options": {
+        "A": "seat",
+        "B": "sit",
+        "C": "side",
+        "D": "site"
+      },
+      "correct_answer": "D",
+      "explanation": "'Sight' and 'site' are homophones, both pronounced /saɪt/."
+    },
+    {
+      "id": 270,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following shows the correct stress of the word 'advertisement' in British English?",
+      "options": {
+        "A": "ad-ver-tise-MENT",
+        "B": "ad-ver-TISE-ment",
+        "C": "AD-ver-tise-ment",
+        "D": "ad-VER-tise-ment"
+      },
+      "correct_answer": "D",
+      "explanation": "In British English the word is stressed on the second syllable: /ədˈvɜːtɪsmənt/."
+    },
+    {
+      "id": 271,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following shows the correct stress of the word 'economics'?",
+      "options": {
+        "A": "E-co-no-mics",
+        "B": "e-co-NO-mics",
+        "C": "e-co-no-MICS",
+        "D": "e-CO-no-mics"
+      },
+      "correct_answer": "B",
+      "explanation": "Words ending in '-ics' are usually stressed on the syllable before the suffix."
+    },
+    {
+      "id": 272,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "The word in capital letters has the emphatic stress: 'TUNDE bought a red car.' Which question does the sentence answer?",
+      "options": {
+        "A": "What did Tunde buy?",
+        "B": "What colour of car did Tunde buy?",
+        "C": "Who bought a red car?",
+        "D": "Did Tunde sell a red car?"
+      },
+      "correct_answer": "C",
+      "explanation": "The stress on 'Tunde' answers the question 'who'."
+    },
+    {
+      "id": 273,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "The word in capital letters has the emphatic stress: 'Amina travelled to KANO yesterday.' Which question does the sentence answer?",
+      "options": {
+        "A": "How did Amina travel to Kano yesterday?",
+        "B": "Where did Amina travel to yesterday?",
+        "C": "When did Amina travel to Kano?",
+        "D": "Who travelled to Kano yesterday?"
+      },
+      "correct_answer": "B",
+      "explanation": "The stress on 'Kano' answers the question 'where'."
+    },
+    {
+      "id": 274,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "The word in capital letters has the emphatic stress: 'The boy broke the BLUE plate.' Which question does the sentence answer?",
+      "options": {
+        "A": "When did the boy break the blue plate?",
+        "B": "What did the boy do to the blue plate?",
+        "C": "Who broke the blue plate?",
+        "D": "Which plate did the boy break?"
+      },
+      "correct_answer": "D",
+      "explanation": "The stress on 'blue' tells us which plate was broken."
+    },
+    {
+      "id": 275,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "The word in capital letters has the emphatic stress: 'My sister TEACHES French.' Which question does the sentence answer?",
+      "options": {
+        "A": "Does your sister study French?",
+        "B": "What does your sister teach?",
+        "C": "Does your brother teach French?",
+        "D": "Who teaches French?"
+      },
+      "correct_answer": "A",
+      "explanation": "The stress on 'teaches' corrects the idea that she studies French."
+    },
+    {
+      "id": 276,
+      "topic": "Oral English",
+      "difficulty": "medium",
+      "question": "Which of the following is normally spoken with a rising intonation?",
+      "options": {
+        "A": "What a lovely day!",
+        "B": "Where do you live?",
+        "C": "Are you coming?",
+        "D": "Please sit down."
+      },
+      "correct_answer": "C",
+      "explanation": "Questions that can be answered with 'yes' or 'no' normally rise. Questions with 'where', commands and exclamations normally fall."
+    }
+  ]
+}

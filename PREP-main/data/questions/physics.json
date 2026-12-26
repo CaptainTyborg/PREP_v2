@@ -1,0 +1,2806 @@
+{
+  "subject": "Physics",
+  "total_questions": 200,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Measurement and Units",
+      "difficulty": "medium",
+      "question": "Which of the following is a derived unit?",
+      "options": {
+        "A": "Kilogram",
+        "B": "Newton",
+        "C": "Kelvin",
+        "D": "Ampere"
+      },
+      "correct_answer": "B",
+      "explanation": "Newton (N) is a derived unit equal to kg·m/s². Kilogram, Ampere, and Kelvin are all SI base units."
+    },
+    {
+      "id": 2,
+      "topic": "Measurement and Units",
+      "difficulty": "medium",
+      "question": "The dimension of velocity is:",
+      "options": {
+        "A": "MLT⁻¹",
+        "B": "LT⁻²",
+        "C": "MLT⁻²",
+        "D": "LT⁻¹"
+      },
+      "correct_answer": "D",
+      "explanation": "Velocity = displacement/time = L/T = LT⁻¹. Mass is not involved, so there is no M in the dimension."
+    },
+    {
+      "id": 3,
+      "topic": "Measurement and Units",
+      "difficulty": "medium",
+      "question": "The SI unit of electric charge is:",
+      "options": {
+        "A": "Coulomb",
+        "B": "Farad",
+        "C": "Volt",
+        "D": "Ampere"
+      },
+      "correct_answer": "A",
+      "explanation": "The SI unit of electric charge is the Coulomb (C). 1 C = 1 A × 1 s."
+    },
+    {
+      "id": 4,
+      "topic": "Measurement and Units",
+      "difficulty": "medium",
+      "question": "A student measures a length as 5.30 cm. How many significant figures does this measurement have?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_answer": "B",
+      "explanation": "5.30 has three significant figures: 5, 3, and the trailing zero after the decimal point which is significant."
+    },
+    {
+      "id": 5,
+      "topic": "Measurement and Units",
+      "difficulty": "medium",
+      "question": "Which instrument is most suitable for measuring the diameter of a wire?",
+      "options": {
+        "A": "Vernier callipers",
+        "B": "Measuring tape",
+        "C": "Micrometer screw gauge",
+        "D": "Metre rule"
+      },
+      "correct_answer": "C",
+      "explanation": "A micrometer screw gauge measures very small lengths (0.01 mm precision) and is best suited for measuring wire diameter."
+    },
+    {
+      "id": 6,
+      "topic": "Measurement and Units",
+      "difficulty": "medium",
+      "question": "The dimension of pressure is:",
+      "options": {
+        "A": "ML⁻²T⁻¹",
+        "B": "MLT⁻²",
+        "C": "ML²T⁻²",
+        "D": "ML⁻¹T⁻²"
+      },
+      "correct_answer": "D",
+      "explanation": "Pressure = Force/Area = (MLT⁻²)/L² = ML⁻¹T⁻²."
+    },
+    {
+      "id": 7,
+      "topic": "Measurement and Units",
+      "difficulty": "medium",
+      "question": "Which of the following is a scalar quantity?",
+      "options": {
+        "A": "Velocity",
+        "B": "Temperature",
+        "C": "Momentum",
+        "D": "Force"
+      },
+      "correct_answer": "B",
+      "explanation": "Temperature has magnitude only and no direction, making it a scalar. Force, velocity, and momentum are vectors."
+    },
+    {
+      "id": 8,
+      "topic": "Measurement and Units",
+      "difficulty": "medium",
+      "question": "The least count of a Vernier callipers is:",
+      "options": {
+        "A": "0.01 mm",
+        "B": "0.1 mm",
+        "C": "0.001 mm",
+        "D": "1 mm"
+      },
+      "correct_answer": "B",
+      "explanation": "The standard least count of a Vernier callipers is 0.1 mm (or 0.01 cm), while a micrometer screw gauge has 0.01 mm."
+    },
+    {
+      "id": 9,
+      "topic": "Scalars and Vectors",
+      "difficulty": "medium",
+      "question": "Two forces of 3 N and 4 N act at right angles to each other. Their resultant is:",
+      "options": {
+        "A": "5 N",
+        "B": "1 N",
+        "C": "12 N",
+        "D": "7 N"
+      },
+      "correct_answer": "A",
+      "explanation": "Using Pythagoras' theorem: R = √(3² + 4²) = √(9 + 16) = √25 = 5 N."
+    },
+    {
+      "id": 10,
+      "topic": "Scalars and Vectors",
+      "difficulty": "medium",
+      "question": "Which of the following pairs consists of two vector quantities?",
+      "options": {
+        "A": "Speed and velocity",
+        "B": "Distance and displacement",
+        "C": "Acceleration and force",
+        "D": "Mass and weight"
+      },
+      "correct_answer": "C",
+      "explanation": "Both acceleration and force are vector quantities — they have both magnitude and direction."
+    },
+    {
+      "id": 11,
+      "topic": "Scalars and Vectors",
+      "difficulty": "medium",
+      "question": "A vector of magnitude 10 N is resolved into two perpendicular components. If one component is 6 N, the other component is:",
+      "options": {
+        "A": "4 N",
+        "B": "16 N",
+        "C": "8 N",
+        "D": "4.5 N"
+      },
+      "correct_answer": "C",
+      "explanation": "Using Pythagoras: other component = √(10² - 6²) = √(100 - 36) = √64 = 8 N."
+    },
+    {
+      "id": 12,
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A body is said to be in uniform motion if it:",
+      "options": {
+        "A": "accelerates at a constant rate",
+        "B": "moves in a curved path",
+        "C": "covers equal distances in equal time intervals",
+        "D": "moves with increasing speed"
+      },
+      "correct_answer": "C",
+      "explanation": "Uniform motion means constant velocity — the body covers equal distances in equal time intervals."
+    },
+    {
+      "id": 13,
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A car accelerates from rest to 20 m/s in 5 seconds. What is its acceleration?",
+      "options": {
+        "A": "0.25 m/s²",
+        "B": "100 m/s²",
+        "C": "2 m/s²",
+        "D": "4 m/s²"
+      },
+      "correct_answer": "D",
+      "explanation": "Acceleration = (v - u)/t = (20 - 0)/5 = 4 m/s²."
+    },
+    {
+      "id": 14,
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A body is thrown vertically upward with a velocity of 20 m/s. What is the maximum height reached? (g = 10 m/s²)",
+      "options": {
+        "A": "20 m",
+        "B": "2 m",
+        "C": "40 m",
+        "D": "10 m"
+      },
+      "correct_answer": "A",
+      "explanation": "Using v² = u² - 2gh, at maximum height v = 0: 0 = 400 - 2(10)h → h = 400/20 = 20 m."
+    },
+    {
+      "id": 15,
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "The velocity-time graph of a body moving with uniform acceleration is a:",
+      "options": {
+        "A": "vertical straight line",
+        "B": "horizontal straight line",
+        "C": "straight line with a positive slope",
+        "D": "curved line"
+      },
+      "correct_answer": "C",
+      "explanation": "Uniform acceleration means velocity increases at a constant rate, producing a straight line with a positive slope on a v-t graph."
+    },
+    {
+      "id": 16,
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A ball is dropped from a height of 80 m. How long does it take to reach the ground? (g = 10 m/s²)",
+      "options": {
+        "A": "4 s",
+        "B": "8 s",
+        "C": "16 s",
+        "D": "2 s"
+      },
+      "correct_answer": "A",
+      "explanation": "Using h = ½gt²: 80 = ½(10)t² → t² = 16 → t = 4 s."
+    },
+    {
+      "id": 17,
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "The area under a velocity-time graph represents:",
+      "options": {
+        "A": "force",
+        "B": "momentum",
+        "C": "acceleration",
+        "D": "displacement"
+      },
+      "correct_answer": "D",
+      "explanation": "The area under a velocity-time (v-t) graph equals displacement (distance travelled)."
+    },
+    {
+      "id": 18,
+      "topic": "Motion",
+      "difficulty": "medium",
+      "question": "A car travels 60 km in 1 hour and then 40 km in the next hour. What is its average speed?",
+      "options": {
+        "A": "100 km/h",
+        "B": "60 km/h",
+        "C": "50 km/h",
+        "D": "20 km/h"
+      },
+      "correct_answer": "C",
+      "explanation": "Average speed = total distance / total time = (60 + 40) / (1 + 1) = 100/2 = 50 km/h."
+    },
+    {
+      "id": 19,
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "medium",
+      "question": "Newton's first law of motion is also known as the law of:",
+      "options": {
+        "A": "action and reaction",
+        "B": "gravitation",
+        "C": "conservation of momentum",
+        "D": "inertia"
+      },
+      "correct_answer": "D",
+      "explanation": "Newton's first law states that a body at rest or uniform motion continues in that state unless acted upon by an external force — this is the law of inertia."
+    },
+    {
+      "id": 20,
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "medium",
+      "question": "A force of 10 N acts on a mass of 2 kg. What is the acceleration produced?",
+      "options": {
+        "A": "5 m/s²",
+        "B": "0.2 m/s²",
+        "C": "12 m/s²",
+        "D": "20 m/s²"
+      },
+      "correct_answer": "A",
+      "explanation": "Using Newton's second law: F = ma → a = F/m = 10/2 = 5 m/s²."
+    },
+    {
+      "id": 21,
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "medium",
+      "question": "When a gun is fired, the gun recoils backwards. This is an example of Newton's:",
+      "options": {
+        "A": "third law",
+        "B": "second law",
+        "C": "law of gravitation",
+        "D": "first law"
+      },
+      "correct_answer": "A",
+      "explanation": "Newton's third law states that for every action there is an equal and opposite reaction. The bullet moving forward and gun recoiling backward demonstrate this."
+    },
+    {
+      "id": 22,
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "medium",
+      "question": "The momentum of a body of mass 5 kg moving at 10 m/s is:",
+      "options": {
+        "A": "2 kg·m/s",
+        "B": "15 kg·m/s",
+        "C": "50 kg·m/s",
+        "D": "0.5 kg·m/s"
+      },
+      "correct_answer": "C",
+      "explanation": "Momentum p = mv = 5 × 10 = 50 kg·m/s."
+    },
+    {
+      "id": 23,
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "medium",
+      "question": "Impulse is equal to:",
+      "options": {
+        "A": "force × distance",
+        "B": "mass × acceleration",
+        "C": "force × time",
+        "D": "mass × velocity²"
+      },
+      "correct_answer": "C",
+      "explanation": "Impulse = Force × time = F × t. It is also equal to the change in momentum (Δp)."
+    },
+    {
+      "id": 24,
+      "topic": "Newton's Laws of Motion",
+      "difficulty": "medium",
+      "question": "A body of mass 4 kg moving at 6 m/s collides with a stationary body of mass 2 kg and they move together. What is their common velocity?",
+      "options": {
+        "A": "2 m/s",
+        "B": "4 m/s",
+        "C": "3 m/s",
+        "D": "6 m/s"
+      },
+      "correct_answer": "B",
+      "explanation": "By conservation of momentum: 4×6 = (4+2)×v → 24 = 6v → v = 4 m/s."
+    },
+    {
+      "id": 25,
+      "topic": "Energy, Work and Power",
+      "difficulty": "medium",
+      "question": "The work done by a force of 10 N acting through a distance of 5 m in the direction of the force is:",
+      "options": {
+        "A": "15 J",
+        "B": "50 J",
+        "C": "2 J",
+        "D": "0.5 J"
+      },
+      "correct_answer": "B",
+      "explanation": "Work = Force × distance = 10 × 5 = 50 J."
+    },
+    {
+      "id": 26,
+      "topic": "Energy, Work and Power",
+      "difficulty": "medium",
+      "question": "A machine does 500 J of work in 10 seconds. Its power is:",
+      "options": {
+        "A": "5000 W",
+        "B": "490 W",
+        "C": "50 W",
+        "D": "510 W"
+      },
+      "correct_answer": "C",
+      "explanation": "Power = Work/time = 500/10 = 50 W."
+    },
+    {
+      "id": 27,
+      "topic": "Energy, Work and Power",
+      "difficulty": "medium",
+      "question": "A body of mass 2 kg is at a height of 10 m. Its potential energy is: (g = 10 m/s²)",
+      "options": {
+        "A": "200 J",
+        "B": "2 J",
+        "C": "100 J",
+        "D": "20 J"
+      },
+      "correct_answer": "A",
+      "explanation": "Potential energy = mgh = 2 × 10 × 10 = 200 J."
+    },
+    {
+      "id": 28,
+      "topic": "Energy, Work and Power",
+      "difficulty": "medium",
+      "question": "A body of mass 4 kg moving at 5 m/s has kinetic energy of:",
+      "options": {
+        "A": "10 J",
+        "B": "100 J",
+        "C": "50 J",
+        "D": "20 J"
+      },
+      "correct_answer": "C",
+      "explanation": "KE = ½mv² = ½ × 4 × 5² = ½ × 4 × 25 = 50 J."
+    },
+    {
+      "id": 29,
+      "topic": "Energy, Work and Power",
+      "difficulty": "medium",
+      "question": "The law of conservation of energy states that energy:",
+      "options": {
+        "A": "is always converted to heat",
+        "B": "can be neither created nor destroyed",
+        "C": "can be created from nothing",
+        "D": "can be destroyed during use"
+      },
+      "correct_answer": "B",
+      "explanation": "The law of conservation of energy states that the total energy in a system remains constant — it can change form but cannot be created or destroyed."
+    },
+    {
+      "id": 30,
+      "topic": "Energy, Work and Power",
+      "difficulty": "medium",
+      "question": "The efficiency of a machine that does 400 J of useful work when 500 J is supplied to it is:",
+      "options": {
+        "A": "80%",
+        "B": "100%",
+        "C": "125%",
+        "D": "25%"
+      },
+      "correct_answer": "A",
+      "explanation": "Efficiency = (useful work output / work input) × 100 = (400/500) × 100 = 80%."
+    },
+    {
+      "id": 31,
+      "topic": "Friction",
+      "difficulty": "medium",
+      "question": "Friction is caused mainly by:",
+      "options": {
+        "A": "the speed of the moving bodies",
+        "B": "the pull of gravity on the bodies",
+        "C": "the colour of the surfaces in contact",
+        "D": "roughness of the surfaces in contact"
+      },
+      "correct_answer": "D",
+      "explanation": "Friction arises from surface irregularities (roughness) and intermolecular forces between surfaces in contact."
+    },
+    {
+      "id": 32,
+      "topic": "Friction",
+      "difficulty": "medium",
+      "question": "Which of the following is an advantage of friction?",
+      "options": {
+        "A": "It converts mechanical energy to heat",
+        "B": "It enables us to walk without slipping",
+        "C": "It reduces the efficiency of machines",
+        "D": "It causes wear and tear of machine parts"
+      },
+      "correct_answer": "B",
+      "explanation": "Friction between our feet and the ground prevents slipping, which is essential for walking."
+    },
+    {
+      "id": 33,
+      "topic": "Friction",
+      "difficulty": "medium",
+      "question": "The coefficient of friction (μ) between two surfaces is defined as:",
+      "options": {
+        "A": "μ = Friction force / Normal reaction",
+        "B": "μ = Weight / Friction force",
+        "C": "μ = Friction force × Normal reaction",
+        "D": "μ = Normal reaction / Friction force"
+      },
+      "correct_answer": "A",
+      "explanation": "The coefficient of friction μ = F/R, where F is the friction force and R is the normal reaction force."
+    },
+    {
+      "id": 34,
+      "topic": "Simple Machines",
+      "difficulty": "medium",
+      "question": "The mechanical advantage (MA) of a machine is defined as:",
+      "options": {
+        "A": "Power output / Power input",
+        "B": "Load / Effort",
+        "C": "Work output / Work input",
+        "D": "Effort / Load"
+      },
+      "correct_answer": "B",
+      "explanation": "Mechanical Advantage = Load / Effort. It tells how much a machine multiplies the applied force."
+    },
+    {
+      "id": 35,
+      "topic": "Simple Machines",
+      "difficulty": "medium",
+      "question": "A lever has a load arm of 2 m and an effort arm of 6 m. What is its mechanical advantage?",
+      "options": {
+        "A": "3",
+        "B": "8",
+        "C": "0.33",
+        "D": "12"
+      },
+      "correct_answer": "A",
+      "explanation": "For a lever, MA = effort arm / load arm = 6/2 = 3."
+    },
+    {
+      "id": 36,
+      "topic": "Simple Machines",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of a second-class lever?",
+      "options": {
+        "A": "Fishing rod",
+        "B": "Scissors",
+        "C": "Seesaw",
+        "D": "Wheelbarrow"
+      },
+      "correct_answer": "D",
+      "explanation": "In a second-class lever, the load is between the fulcrum and effort. A wheelbarrow is a classic example."
+    },
+    {
+      "id": 37,
+      "topic": "Gravitational Force",
+      "difficulty": "medium",
+      "question": "The value of acceleration due to gravity g at the Earth's surface is approximately:",
+      "options": {
+        "A": "0.98 m/s²",
+        "B": "98 m/s²",
+        "C": "9.8 cm/s²",
+        "D": "9.8 m/s²"
+      },
+      "correct_answer": "D",
+      "explanation": "The standard value of acceleration due to gravity at Earth's surface is g ≈ 9.8 m/s² (often approximated as 10 m/s² in calculations)."
+    },
+    {
+      "id": 38,
+      "topic": "Gravitational Force",
+      "difficulty": "medium",
+      "question": "An object weighs 60 N on Earth. What is its mass? (g = 10 m/s²)",
+      "options": {
+        "A": "0.6 kg",
+        "B": "60 kg",
+        "C": "600 kg",
+        "D": "6 kg"
+      },
+      "correct_answer": "D",
+      "explanation": "Weight W = mg → m = W/g = 60/10 = 6 kg."
+    },
+    {
+      "id": 39,
+      "topic": "Gravitational Force",
+      "difficulty": "medium",
+      "question": "According to Newton's law of universal gravitation, the gravitational force between two bodies is:",
+      "options": {
+        "A": "independent of the masses of the bodies",
+        "B": "proportional to the product of their masses",
+        "C": "inversely proportional to the product of their masses",
+        "D": "proportional to the distance between them"
+      },
+      "correct_answer": "B",
+      "explanation": "F = Gm₁m₂/r². Force is directly proportional to the product of masses and inversely proportional to the square of the distance."
+    },
+    {
+      "id": 40,
+      "topic": "Gravitational Force",
+      "difficulty": "medium",
+      "question": "The weight of a body is zero at:",
+      "options": {
+        "A": "the top of a mountain",
+        "B": "the equator",
+        "C": "the Earth's poles",
+        "D": "the centre of the Earth"
+      },
+      "correct_answer": "D",
+      "explanation": "At the Earth's centre, gravitational force is zero (contributions from all sides cancel out), so weight = mg = 0."
+    },
+    {
+      "id": 41,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "Hooke's Law states that the extension of a spring is:",
+      "options": {
+        "A": "proportional to the square of the applied force at all times",
+        "B": "inversely proportional to the force within the elastic limit",
+        "C": "independent of the applied force up to the breaking point",
+        "D": "proportional to the applied force within the elastic limit"
+      },
+      "correct_answer": "D",
+      "explanation": "Hooke's Law: F = ke, where extension e is directly proportional to force F within the elastic limit."
+    },
+    {
+      "id": 42,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "A spring of spring constant 200 N/m is stretched by 0.05 m. The elastic potential energy stored is:",
+      "options": {
+        "A": "10 J",
+        "B": "4 J",
+        "C": "5 J",
+        "D": "0.25 J"
+      },
+      "correct_answer": "D",
+      "explanation": "Elastic PE = ½ke² = ½ × 200 × (0.05)² = ½ × 200 × 0.0025 = 0.25 J."
+    },
+    {
+      "id": 43,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "The point beyond which a material no longer returns to its original shape after the force is removed is called the:",
+      "options": {
+        "A": "proportionality limit",
+        "B": "yield point",
+        "C": "breaking point",
+        "D": "elastic limit"
+      },
+      "correct_answer": "D",
+      "explanation": "The elastic limit is the maximum extent to which a solid can be stretched without permanent deformation occurring."
+    },
+    {
+      "id": 44,
+      "topic": "Pressure",
+      "difficulty": "medium",
+      "question": "Pressure in a liquid at a certain depth depends on:",
+      "options": {
+        "A": "the density of the liquid",
+        "B": "the volume of the liquid",
+        "C": "the area of the liquid surface",
+        "D": "the shape of the container"
+      },
+      "correct_answer": "A",
+      "explanation": "Liquid pressure P = ρgh, which depends on the density (ρ) and depth (h) of the liquid, and g."
+    },
+    {
+      "id": 45,
+      "topic": "Pressure",
+      "difficulty": "medium",
+      "question": "A column of water 10 m high exerts a pressure of: (density of water = 1000 kg/m³, g = 10 m/s²)",
+      "options": {
+        "A": "10,000 Pa",
+        "B": "100 Pa",
+        "C": "1000 Pa",
+        "D": "100,000 Pa"
+      },
+      "correct_answer": "D",
+      "explanation": "P = ρgh = 1000 × 10 × 10 = 100,000 Pa = 10⁵ Pa."
+    },
+    {
+      "id": 46,
+      "topic": "Pressure",
+      "difficulty": "medium",
+      "question": "Archimedes' principle states that a body immersed in a fluid experiences an upthrust equal to:",
+      "options": {
+        "A": "the volume of the fluid displaced",
+        "B": "the mass of the body",
+        "C": "the weight of the body",
+        "D": "the weight of fluid displaced"
+      },
+      "correct_answer": "D",
+      "explanation": "Archimedes' principle: the upthrust (buoyant force) on an immersed body equals the weight of the fluid it displaces."
+    },
+    {
+      "id": 47,
+      "topic": "Pressure",
+      "difficulty": "medium",
+      "question": "Pascal's principle states that pressure applied to an enclosed fluid:",
+      "options": {
+        "A": "is absorbed by the container walls",
+        "B": "increases with depth",
+        "C": "is transmitted equally in all directions",
+        "D": "decreases with temperature"
+      },
+      "correct_answer": "C",
+      "explanation": "Pascal's principle: any pressure change applied to an enclosed incompressible fluid is transmitted undiminished to every part of the fluid."
+    },
+    {
+      "id": 48,
+      "topic": "Pressure",
+      "difficulty": "medium",
+      "question": "Atmospheric pressure at sea level is approximately:",
+      "options": {
+        "A": "10,132.5 Pa",
+        "B": "1013.25 Pa",
+        "C": "101,325 Pa",
+        "D": "1,013,250 Pa"
+      },
+      "correct_answer": "C",
+      "explanation": "Standard atmospheric pressure at sea level is 101,325 Pa (approximately 1 atm or 760 mmHg)."
+    },
+    {
+      "id": 49,
+      "topic": "Temperature and Heat",
+      "difficulty": "medium",
+      "question": "The temperature at which all molecular motion ceases is:",
+      "options": {
+        "A": "0°C",
+        "B": "-273°C",
+        "C": "100°C",
+        "D": "-100°C"
+      },
+      "correct_answer": "B",
+      "explanation": "Absolute zero is -273.15°C (or 0 K), the temperature at which all molecular motion theoretically stops."
+    },
+    {
+      "id": 50,
+      "topic": "Temperature and Heat",
+      "difficulty": "medium",
+      "question": "Convert 37°C (normal body temperature) to Kelvin:",
+      "options": {
+        "A": "100 K",
+        "B": "310 K",
+        "C": "236 K",
+        "D": "374 K"
+      },
+      "correct_answer": "B",
+      "explanation": "T(K) = T(°C) + 273 = 37 + 273 = 310 K."
+    },
+    {
+      "id": 51,
+      "topic": "Temperature and Heat",
+      "difficulty": "medium",
+      "question": "The specific heat capacity of a substance is the heat required to:",
+      "options": {
+        "A": "raise the temperature of 1 g of the substance by 100°C",
+        "B": "raise the temperature of 1 kg by 1 K",
+        "C": "vaporize 1 kg of the substance",
+        "D": "melt 1 kg of the substance"
+      },
+      "correct_answer": "B",
+      "explanation": "Specific heat capacity (c) is the amount of heat needed to raise the temperature of 1 kg of a substance by 1°C (or 1 K)."
+    },
+    {
+      "id": 52,
+      "topic": "Temperature and Heat",
+      "difficulty": "medium",
+      "question": "How much heat is required to raise the temperature of 2 kg of water from 20°C to 70°C? (specific heat capacity of water = 4200 J/kg°C)",
+      "options": {
+        "A": "84,000 J",
+        "B": "840,000 J",
+        "C": "168,000 J",
+        "D": "420,000 J"
+      },
+      "correct_answer": "D",
+      "explanation": "Q = mcΔT = 2 × 4200 × (70 - 20) = 2 × 4200 × 50 = 420,000 J."
+    },
+    {
+      "id": 53,
+      "topic": "Temperature and Heat",
+      "difficulty": "medium",
+      "question": "The process by which heat is transferred through a solid material is called:",
+      "options": {
+        "A": "conduction",
+        "B": "radiation",
+        "C": "evaporation",
+        "D": "convection"
+      },
+      "correct_answer": "A",
+      "explanation": "Conduction is the transfer of heat through a solid material by direct contact between neighboring particles."
+    },
+    {
+      "id": 54,
+      "topic": "Temperature and Heat",
+      "difficulty": "medium",
+      "question": "Heat transfer by convection occurs mainly in:",
+      "options": {
+        "A": "liquids and gases",
+        "B": "metals only",
+        "C": "vacuum",
+        "D": "solids only"
+      },
+      "correct_answer": "A",
+      "explanation": "Convection involves the actual movement of heated fluid (liquid or gas) particles, so it occurs in fluids."
+    },
+    {
+      "id": 55,
+      "topic": "Temperature and Heat",
+      "difficulty": "medium",
+      "question": "The latent heat of vaporization of water is the heat required to:",
+      "options": {
+        "A": "heat 1 kg of water from 0°C to 100°C",
+        "B": "raise the temperature of 1 kg of water by 1°C",
+        "C": "change 1 kg of water to steam at 100°C",
+        "D": "melt 1 kg of ice at 0°C"
+      },
+      "correct_answer": "C",
+      "explanation": "Latent heat of vaporization is the heat absorbed during a phase change from liquid to gas at constant temperature."
+    },
+    {
+      "id": 56,
+      "topic": "Thermal Expansion",
+      "difficulty": "medium",
+      "question": "Which of the following expands most for the same rise in temperature?",
+      "options": {
+        "A": "Gas",
+        "B": "Liquid",
+        "C": "Solid",
+        "D": "All expand by the same amount"
+      },
+      "correct_answer": "A",
+      "explanation": "Gases expand most due to their large intermolecular spacing and weak forces. The order is: gas > liquid > solid."
+    },
+    {
+      "id": 57,
+      "topic": "Thermal Expansion",
+      "difficulty": "medium",
+      "question": "A bimetallic strip bends when heated because the two metals have:",
+      "options": {
+        "A": "different densities",
+        "B": "different thermal conductivities",
+        "C": "different linear expansivities",
+        "D": "different melting points"
+      },
+      "correct_answer": "C",
+      "explanation": "The two metals in a bimetallic strip have different coefficients of linear expansion, causing unequal expansion and bending."
+    },
+    {
+      "id": 58,
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "Boyle's Law states that at constant temperature, the pressure of a fixed mass of gas is:",
+      "options": {
+        "A": "directly proportional to its volume",
+        "B": "independent of its volume",
+        "C": "inversely proportional to its volume",
+        "D": "directly proportional to its temperature"
+      },
+      "correct_answer": "C",
+      "explanation": "Boyle's Law: P ∝ 1/V at constant temperature, or PV = constant."
+    },
+    {
+      "id": 59,
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "A gas occupies 500 cm³ at a pressure of 200 kPa. At constant temperature, what volume will it occupy at 400 kPa?",
+      "options": {
+        "A": "250 cm³",
+        "B": "750 cm³",
+        "C": "200 cm³",
+        "D": "1000 cm³"
+      },
+      "correct_answer": "A",
+      "explanation": "Using Boyle's Law: P₁V₁ = P₂V₂ → 200 × 500 = 400 × V₂ → V₂ = 100,000/400 = 250 cm³."
+    },
+    {
+      "id": 60,
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "Charles' Law states that at constant pressure, the volume of a fixed mass of gas is:",
+      "options": {
+        "A": "directly proportional to its absolute temperature",
+        "B": "directly proportional to pressure",
+        "C": "independent of temperature",
+        "D": "inversely proportional to its absolute temperature"
+      },
+      "correct_answer": "A",
+      "explanation": "Charles' Law: V ∝ T (at constant pressure), where T is absolute temperature in Kelvin."
+    },
+    {
+      "id": 61,
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "The ideal gas equation is:",
+      "options": {
+        "A": "PV = RT",
+        "B": "PV = nRT",
+        "C": "P/T = nRV",
+        "D": "PT = nRV"
+      },
+      "correct_answer": "B",
+      "explanation": "The ideal gas equation is PV = nRT, where n is the number of moles and R is the universal gas constant."
+    },
+    {
+      "id": 62,
+      "topic": "Waves",
+      "difficulty": "medium",
+      "question": "The number of complete oscillations made by a wave in one second is called:",
+      "options": {
+        "A": "amplitude",
+        "B": "frequency",
+        "C": "period",
+        "D": "wavelength"
+      },
+      "correct_answer": "B",
+      "explanation": "Frequency is the number of complete oscillations or cycles per second, measured in Hertz (Hz)."
+    },
+    {
+      "id": 63,
+      "topic": "Waves",
+      "difficulty": "medium",
+      "question": "The relationship between wave speed (v), frequency (f), and wavelength (λ) is:",
+      "options": {
+        "A": "v = λ/f",
+        "B": "f = vλ",
+        "C": "v = f/λ",
+        "D": "v = fλ"
+      },
+      "correct_answer": "D",
+      "explanation": "The wave equation is v = fλ — wave speed equals frequency multiplied by wavelength."
+    },
+    {
+      "id": 64,
+      "topic": "Waves",
+      "difficulty": "medium",
+      "question": "A wave has a frequency of 50 Hz and a wavelength of 2 m. Its speed is:",
+      "options": {
+        "A": "48 m/s",
+        "B": "100 m/s",
+        "C": "52 m/s",
+        "D": "25 m/s"
+      },
+      "correct_answer": "B",
+      "explanation": "v = fλ = 50 × 2 = 100 m/s."
+    },
+    {
+      "id": 65,
+      "topic": "Waves",
+      "difficulty": "medium",
+      "question": "Which of the following is a transverse wave?",
+      "options": {
+        "A": "Ultrasonic wave",
+        "B": "Seismic P-wave",
+        "C": "Light wave",
+        "D": "Sound wave"
+      },
+      "correct_answer": "C",
+      "explanation": "Light waves are transverse waves where oscillations are perpendicular to the direction of propagation. Sound waves are longitudinal."
+    },
+    {
+      "id": 66,
+      "topic": "Waves",
+      "difficulty": "medium",
+      "question": "The bending of waves around obstacles or through openings is called:",
+      "options": {
+        "A": "reflection",
+        "B": "interference",
+        "C": "refraction",
+        "D": "diffraction"
+      },
+      "correct_answer": "D",
+      "explanation": "Diffraction is the bending of waves around edges of obstacles or when passing through a narrow opening."
+    },
+    {
+      "id": 67,
+      "topic": "Waves",
+      "difficulty": "medium",
+      "question": "The change in observed frequency of a wave due to relative motion between the source and observer is called the:",
+      "options": {
+        "A": "resonance effect",
+        "B": "interference pattern",
+        "C": "Doppler effect",
+        "D": "reflection effect"
+      },
+      "correct_answer": "C",
+      "explanation": "The Doppler effect is the apparent change in frequency of a wave when the source or observer is moving relative to the other."
+    },
+    {
+      "id": 68,
+      "topic": "Sound Waves",
+      "difficulty": "medium",
+      "question": "Sound travels fastest in:",
+      "options": {
+        "A": "water",
+        "B": "vacuum",
+        "C": "air",
+        "D": "steel"
+      },
+      "correct_answer": "D",
+      "explanation": "Sound speed increases with the stiffness of the medium. Steel is the most rigid, so sound travels fastest in steel."
+    },
+    {
+      "id": 69,
+      "topic": "Sound Waves",
+      "difficulty": "medium",
+      "question": "Sound cannot travel through a vacuum because:",
+      "options": {
+        "A": "sound is a transverse wave",
+        "B": "vacuum is too cold",
+        "C": "sound requires a material medium for propagation",
+        "D": "vacuum absorbs sound"
+      },
+      "correct_answer": "C",
+      "explanation": "Sound is a mechanical wave that requires a material medium (solid, liquid, or gas) to propagate. It cannot travel through vacuum."
+    },
+    {
+      "id": 70,
+      "topic": "Sound Waves",
+      "difficulty": "medium",
+      "question": "The pitch of a musical note depends on its:",
+      "options": {
+        "A": "speed",
+        "B": "amplitude",
+        "C": "wavelength",
+        "D": "frequency"
+      },
+      "correct_answer": "D",
+      "explanation": "The pitch of a sound depends on its frequency — higher frequency gives higher pitch."
+    },
+    {
+      "id": 71,
+      "topic": "Sound Waves",
+      "difficulty": "medium",
+      "question": "The loudness of a sound depends on its:",
+      "options": {
+        "A": "wavelength",
+        "B": "frequency",
+        "C": "amplitude",
+        "D": "velocity"
+      },
+      "correct_answer": "C",
+      "explanation": "The loudness of a sound is related to the amplitude (energy) of the sound wave — larger amplitude gives louder sound."
+    },
+    {
+      "id": 72,
+      "topic": "Sound Waves",
+      "difficulty": "medium",
+      "question": "An echo is produced when sound is:",
+      "options": {
+        "A": "absorbed by a surface",
+        "B": "refracted by a surface",
+        "C": "reflected by a surface",
+        "D": "diffracted around an obstacle"
+      },
+      "correct_answer": "C",
+      "explanation": "An echo is the reflection of sound waves from a hard surface back to the listener."
+    },
+    {
+      "id": 73,
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "The speed of light in a vacuum is approximately:",
+      "options": {
+        "A": "3 × 10⁸ m/s",
+        "B": "3 × 10⁶ m/s",
+        "C": "3 × 10⁴ m/s",
+        "D": "3 × 10¹⁰ m/s"
+      },
+      "correct_answer": "A",
+      "explanation": "The speed of light in vacuum is approximately 3 × 10⁸ m/s (299,792,458 m/s)."
+    },
+    {
+      "id": 74,
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "The law of reflection states that the angle of incidence is:",
+      "options": {
+        "A": "greater than the angle of reflection",
+        "B": "equal to the angle of reflection",
+        "C": "less than the angle of reflection",
+        "D": "unrelated to the angle of reflection"
+      },
+      "correct_answer": "B",
+      "explanation": "The first law of reflection states that the angle of incidence equals the angle of reflection, both measured from the normal."
+    },
+    {
+      "id": 75,
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "Total internal reflection occurs when light travels from a:",
+      "options": {
+        "A": "denser to a less dense medium below the critical angle",
+        "B": "denser to a less dense medium above the critical angle",
+        "C": "less dense to a denser medium at any angle",
+        "D": "less dense to a denser medium at the critical angle"
+      },
+      "correct_answer": "B",
+      "explanation": "Total internal reflection occurs when light in a denser medium hits the boundary at an angle equal to or greater than the critical angle."
+    },
+    {
+      "id": 76,
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "The refractive index of glass is 1.5. What is the speed of light in glass? (speed in vacuum = 3 × 10⁸ m/s)",
+      "options": {
+        "A": "1.5 × 10⁸ m/s",
+        "B": "4.5 × 10⁸ m/s",
+        "C": "2.0 × 10⁸ m/s",
+        "D": "4.5 × 10⁷ m/s"
+      },
+      "correct_answer": "C",
+      "explanation": "n = c/v → v = c/n = (3 × 10⁸)/1.5 = 2.0 × 10⁸ m/s."
+    },
+    {
+      "id": 77,
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "A converging lens is also known as a:",
+      "options": {
+        "A": "plane lens",
+        "B": "diverging lens",
+        "C": "convex lens",
+        "D": "concave lens"
+      },
+      "correct_answer": "C",
+      "explanation": "A converging (convex) lens is thicker at the centre and causes parallel rays to converge to a focal point."
+    },
+    {
+      "id": 78,
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "A concave mirror forms a virtual image when the object is:",
+      "options": {
+        "A": "at the centre of curvature",
+        "B": "at the focal point",
+        "C": "between the focal point and the mirror",
+        "D": "beyond the centre of curvature"
+      },
+      "correct_answer": "C",
+      "explanation": "When the object is between the focal point and a concave mirror, a virtual, erect, and magnified image is formed behind the mirror."
+    },
+    {
+      "id": 79,
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "The splitting of white light into its component colors by a prism is called:",
+      "options": {
+        "A": "refraction",
+        "B": "dispersion",
+        "C": "diffraction",
+        "D": "reflection"
+      },
+      "correct_answer": "B",
+      "explanation": "Dispersion is the separation of white light into its component colors (spectrum) due to different wavelengths refracting at slightly different angles."
+    },
+    {
+      "id": 80,
+      "topic": "Light",
+      "difficulty": "medium",
+      "question": "The lens formula is:",
+      "options": {
+        "A": "1/f = 1/u × 1/v",
+        "B": "f = u + v",
+        "C": "f = (u + v)/uv",
+        "D": "1/f = 1/u + 1/v"
+      },
+      "correct_answer": "D",
+      "explanation": "The thin lens formula is 1/f = 1/v + 1/u, where f is focal length, v is image distance, and u is object distance."
+    },
+    {
+      "id": 81,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "Ohm's Law states that, at constant temperature, the current through a conductor is:",
+      "options": {
+        "A": "inversely proportional to the voltage",
+        "B": "directly proportional to the voltage",
+        "C": "directly proportional to the resistance",
+        "D": "independent of the voltage"
+      },
+      "correct_answer": "B",
+      "explanation": "Ohm's Law: V = IR, meaning current I is directly proportional to voltage V at constant temperature."
+    },
+    {
+      "id": 82,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "A resistor of 10 Ω has a current of 2 A flowing through it. The potential difference across it is:",
+      "options": {
+        "A": "8 V",
+        "B": "20 V",
+        "C": "12 V",
+        "D": "5 V"
+      },
+      "correct_answer": "B",
+      "explanation": "Using Ohm's Law: V = IR = 2 × 10 = 20 V."
+    },
+    {
+      "id": 83,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "Three resistors of 2 Ω, 3 Ω, and 6 Ω are connected in parallel. Their combined resistance is:",
+      "options": {
+        "A": "6 Ω",
+        "B": "1 Ω",
+        "C": "11 Ω",
+        "D": "2 Ω"
+      },
+      "correct_answer": "B",
+      "explanation": "1/R = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 6/6 = 1. Therefore R = 1 Ω."
+    },
+    {
+      "id": 84,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "The electrical power dissipated in a resistor of resistance R with current I is:",
+      "options": {
+        "A": "P = I²R",
+        "B": "P = I/R",
+        "C": "P = IR",
+        "D": "P = IR²"
+      },
+      "correct_answer": "A",
+      "explanation": "Power P = I²R. This can also be written as P = V²/R or P = VI."
+    },
+    {
+      "id": 85,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "A 60 W bulb is connected to a 240 V supply. The current drawn is:",
+      "options": {
+        "A": "0.25 A",
+        "B": "4 A",
+        "C": "180 A",
+        "D": "14,400 A"
+      },
+      "correct_answer": "A",
+      "explanation": "P = VI → I = P/V = 60/240 = 0.25 A."
+    },
+    {
+      "id": 86,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "The SI unit of electrical resistance is:",
+      "options": {
+        "A": "Ampere",
+        "B": "Ohm",
+        "C": "Watt",
+        "D": "Volt"
+      },
+      "correct_answer": "B",
+      "explanation": "The SI unit of electrical resistance is the Ohm (Ω), named after Georg Simon Ohm."
+    },
+    {
+      "id": 87,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "Resistors connected in series have the same:",
+      "options": {
+        "A": "voltage across each",
+        "B": "resistance",
+        "C": "power dissipated",
+        "D": "current through each"
+      },
+      "correct_answer": "D",
+      "explanation": "In a series circuit, the same current flows through all components. Voltage is shared."
+    },
+    {
+      "id": 88,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "The instrument used to measure electric current is the:",
+      "options": {
+        "A": "ammeter",
+        "B": "voltmeter",
+        "C": "ohmmeter",
+        "D": "galvanometer"
+      },
+      "correct_answer": "A",
+      "explanation": "An ammeter measures electric current in amperes. It is connected in series in a circuit."
+    },
+    {
+      "id": 89,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "The electrical energy consumed by a 100 W appliance used for 5 hours is:",
+      "options": {
+        "A": "0.5 kWh",
+        "B": "20 kWh",
+        "C": "5 kWh",
+        "D": "500 kWh"
+      },
+      "correct_answer": "A",
+      "explanation": "Energy = Power × time = 100 W × 5 h = 500 Wh = 0.5 kWh."
+    },
+    {
+      "id": 90,
+      "topic": "Electricity",
+      "difficulty": "medium",
+      "question": "A fuse in an electrical circuit is used to:",
+      "options": {
+        "A": "increase the current in the circuit",
+        "B": "protect the circuit from excessive current",
+        "C": "measure the voltage",
+        "D": "reduce voltage fluctuations"
+      },
+      "correct_answer": "B",
+      "explanation": "A fuse melts when the current exceeds a safe level, thereby breaking the circuit and protecting equipment from damage."
+    },
+    {
+      "id": 91,
+      "topic": "Magnetism",
+      "difficulty": "medium",
+      "question": "Magnetic field lines around a bar magnet:",
+      "options": {
+        "A": "are always straight lines",
+        "B": "begin at the centre of the magnet",
+        "C": "cross one another near the poles",
+        "D": "form closed loops"
+      },
+      "correct_answer": "D",
+      "explanation": "Magnetic field lines form closed loops. They run from the north pole to the south pole outside the magnet and from south to north inside it, and they never cross."
+    },
+    {
+      "id": 92,
+      "topic": "Magnetism",
+      "difficulty": "medium",
+      "question": "The Earth's magnetic north pole is geographically located near the:",
+      "options": {
+        "A": "geographic North Pole",
+        "B": "geographic South Pole",
+        "C": "equator",
+        "D": "Tropic of Cancer"
+      },
+      "correct_answer": "A",
+      "explanation": "The Earth's magnetic north pole (which attracts the north-seeking pole of a compass) is near the geographic North Pole."
+    },
+    {
+      "id": 93,
+      "topic": "Magnetism",
+      "difficulty": "medium",
+      "question": "Which of the following materials is NOT a ferromagnetic material?",
+      "options": {
+        "A": "Copper",
+        "B": "Nickel",
+        "C": "Cobalt",
+        "D": "Iron"
+      },
+      "correct_answer": "A",
+      "explanation": "Copper is diamagnetic (very weakly repelled by magnets). Iron, nickel, and cobalt are ferromagnetic."
+    },
+    {
+      "id": 94,
+      "topic": "Electromagnetism",
+      "difficulty": "medium",
+      "question": "Fleming's left-hand rule is used to determine the direction of:",
+      "options": {
+        "A": "e.m.f. induced in a moving conductor",
+        "B": "current produced by a generator",
+        "C": "force on a conductor carrying current",
+        "D": "magnetic field around a straight wire"
+      },
+      "correct_answer": "C",
+      "explanation": "Fleming's left-hand rule (motor rule) gives the direction of force on a current-carrying conductor in a magnetic field."
+    },
+    {
+      "id": 95,
+      "topic": "Electromagnetism",
+      "difficulty": "medium",
+      "question": "An electric transformer works on the principle of:",
+      "options": {
+        "A": "thermoelectric effect",
+        "B": "static electricity",
+        "C": "mutual induction",
+        "D": "self induction"
+      },
+      "correct_answer": "C",
+      "explanation": "A transformer uses mutual inductance — a changing current in the primary coil induces an EMF in the secondary coil."
+    },
+    {
+      "id": 96,
+      "topic": "Electromagnetism",
+      "difficulty": "medium",
+      "question": "A step-up transformer has 100 turns in the primary coil and 500 turns in the secondary coil. If the primary voltage is 240 V, the secondary voltage is:",
+      "options": {
+        "A": "1200 V",
+        "B": "240 V",
+        "C": "48 V",
+        "D": "340 V"
+      },
+      "correct_answer": "A",
+      "explanation": "Vs/Vp = Ns/Np → Vs = Vp × (Ns/Np) = 240 × (500/100) = 240 × 5 = 1200 V."
+    },
+    {
+      "id": 97,
+      "topic": "Electromagnetism",
+      "difficulty": "medium",
+      "question": "Faraday's law of electromagnetic induction states that the induced EMF is:",
+      "options": {
+        "A": "proportional to the resistance of the circuit",
+        "B": "independent of the speed at which the magnet is moved",
+        "C": "inversely proportional to the strength of the magnetic field",
+        "D": "proportional to the rate of change of magnetic flux"
+      },
+      "correct_answer": "D",
+      "explanation": "Faraday's law: the magnitude of the induced EMF is proportional to the rate of change of magnetic flux (dΦ/dt)."
+    },
+    {
+      "id": 98,
+      "topic": "Electromagnetism",
+      "difficulty": "medium",
+      "question": "A device that converts mechanical energy to electrical energy is called a:",
+      "options": {
+        "A": "generator",
+        "B": "capacitor",
+        "C": "transformer",
+        "D": "electric motor"
+      },
+      "correct_answer": "A",
+      "explanation": "A generator converts mechanical energy (rotation) to electrical energy using electromagnetic induction."
+    },
+    {
+      "id": 99,
+      "topic": "Electromagnetism",
+      "difficulty": "medium",
+      "question": "Lenz's law states that the direction of induced current is such that it:",
+      "options": {
+        "A": "depends on the resistance of the circuit",
+        "B": "is always in the same direction as the external field",
+        "C": "supports the change causing it",
+        "D": "opposes the change causing it"
+      },
+      "correct_answer": "D",
+      "explanation": "Lenz's law: the induced current always flows in a direction that opposes the change in magnetic flux that produced it."
+    },
+    {
+      "id": 100,
+      "topic": "Electromagnetism",
+      "difficulty": "medium",
+      "question": "The unit of magnetic flux is:",
+      "options": {
+        "A": "Weber",
+        "B": "Tesla",
+        "C": "Henry",
+        "D": "Ampere"
+      },
+      "correct_answer": "A",
+      "explanation": "The SI unit of magnetic flux is the Weber (Wb). 1 Wb = 1 T·m². Tesla is the unit of magnetic flux density."
+    },
+    {
+      "id": 101,
+      "topic": "Capacitors",
+      "difficulty": "medium",
+      "question": "The capacitance of a capacitor is defined as:",
+      "options": {
+        "A": "the charge per unit voltage",
+        "B": "the resistance per unit voltage",
+        "C": "the energy stored per unit charge",
+        "D": "the voltage per unit charge"
+      },
+      "correct_answer": "A",
+      "explanation": "Capacitance C = Q/V, the charge stored per unit potential difference (voltage). The SI unit is the Farad (F)."
+    },
+    {
+      "id": 102,
+      "topic": "Capacitors",
+      "difficulty": "medium",
+      "question": "When capacitors are connected in parallel, the total capacitance is:",
+      "options": {
+        "A": "the sum of the individual capacitances",
+        "B": "equal to the smallest individual capacitance",
+        "C": "less than the smallest individual capacitance",
+        "D": "the product of all individual capacitances"
+      },
+      "correct_answer": "A",
+      "explanation": "For capacitors in parallel: C_total = C₁ + C₂ + C₃ + ... This is opposite to resistors in parallel."
+    },
+    {
+      "id": 103,
+      "topic": "Capacitors",
+      "difficulty": "medium",
+      "question": "The energy stored in a capacitor of capacitance C charged to voltage V is:",
+      "options": {
+        "A": "½CV²",
+        "B": "½CV",
+        "C": "CV²",
+        "D": "CV"
+      },
+      "correct_answer": "A",
+      "explanation": "The energy stored in a capacitor is E = ½CV². This can also be written as E = Q²/(2C) or E = QV/2."
+    },
+    {
+      "id": 104,
+      "topic": "Electronics",
+      "difficulty": "medium",
+      "question": "A diode allows current to flow:",
+      "options": {
+        "A": "in both directions equally",
+        "B": "only when no voltage is applied",
+        "C": "only in one direction",
+        "D": "in any direction depending on temperature"
+      },
+      "correct_answer": "C",
+      "explanation": "A diode is a semiconductor device that allows current to flow in only one direction (when forward-biased)."
+    },
+    {
+      "id": 105,
+      "topic": "Electronics",
+      "difficulty": "medium",
+      "question": "In a p-n junction diode, the majority charge carriers in the p-type semiconductor are:",
+      "options": {
+        "A": "neutrons",
+        "B": "protons",
+        "C": "holes",
+        "D": "electrons"
+      },
+      "correct_answer": "C",
+      "explanation": "In a p-type semiconductor, the majority carriers are holes (positive charge carriers created by the absence of electrons)."
+    },
+    {
+      "id": 106,
+      "topic": "Electronics",
+      "difficulty": "medium",
+      "question": "A transistor can be used as:",
+      "options": {
+        "A": "a source of e.m.f.",
+        "B": "an amplifier",
+        "C": "a transformer",
+        "D": "a fuse"
+      },
+      "correct_answer": "B",
+      "explanation": "A transistor is primarily used as an electronic switch and as an amplifier in electronic circuits."
+    },
+    {
+      "id": 107,
+      "topic": "Electronics",
+      "difficulty": "medium",
+      "question": "The process of converting alternating current (AC) to direct current (DC) is called:",
+      "options": {
+        "A": "inversion",
+        "B": "rectification",
+        "C": "modulation",
+        "D": "amplification"
+      },
+      "correct_answer": "B",
+      "explanation": "Rectification is the conversion of AC to DC, typically performed by diodes in a rectifier circuit."
+    },
+    {
+      "id": 108,
+      "topic": "Electronics",
+      "difficulty": "medium",
+      "question": "Which gate produces a HIGH output only when ALL its inputs are HIGH?",
+      "options": {
+        "A": "NOT gate",
+        "B": "NOR gate",
+        "C": "AND gate",
+        "D": "OR gate"
+      },
+      "correct_answer": "C",
+      "explanation": "An AND gate produces a HIGH (1) output only when all inputs are HIGH. Output = A·B."
+    },
+    {
+      "id": 109,
+      "topic": "Electronics",
+      "difficulty": "medium",
+      "question": "A NOT gate (inverter) produces:",
+      "options": {
+        "A": "a HIGH output for every input",
+        "B": "an output equal to its input",
+        "C": "the opposite of its input",
+        "D": "a LOW output for every input"
+      },
+      "correct_answer": "C",
+      "explanation": "A NOT gate inverts its input: if input is 1, output is 0, and vice versa."
+    },
+    {
+      "id": 110,
+      "topic": "Electronics",
+      "difficulty": "medium",
+      "question": "n-type semiconductors are made by adding impurities that provide:",
+      "options": {
+        "A": "extra holes",
+        "B": "extra protons",
+        "C": "extra neutrons",
+        "D": "extra electrons"
+      },
+      "correct_answer": "D",
+      "explanation": "n-type semiconductors are doped with pentavalent impurities (e.g., phosphorus) that donate extra electrons as majority carriers."
+    },
+    {
+      "id": 111,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "The nucleus of an atom contains:",
+      "options": {
+        "A": "neutrons and electrons",
+        "B": "protons and neutrons",
+        "C": "protons and electrons",
+        "D": "protons only"
+      },
+      "correct_answer": "B",
+      "explanation": "The atomic nucleus contains protons (positively charged) and neutrons (no charge). Electrons orbit the nucleus."
+    },
+    {
+      "id": 112,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "The atomic number of an element represents the number of:",
+      "options": {
+        "A": "protons in the nucleus",
+        "B": "nucleons in the nucleus",
+        "C": "neutrons in the nucleus",
+        "D": "electrons in the outer shell"
+      },
+      "correct_answer": "A",
+      "explanation": "The atomic number (Z) is the number of protons in the nucleus. In a neutral atom, it also equals the number of electrons."
+    },
+    {
+      "id": 113,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "Alpha (α) particles are identical to:",
+      "options": {
+        "A": "helium nuclei",
+        "B": "helium atoms",
+        "C": "hydrogen nuclei",
+        "D": "photons"
+      },
+      "correct_answer": "A",
+      "explanation": "Alpha particles consist of 2 protons and 2 neutrons, identical to a helium-4 nucleus (⁴₂He)."
+    },
+    {
+      "id": 114,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "Beta (β) radiation consists of:",
+      "options": {
+        "A": "helium nuclei",
+        "B": "fast-moving electrons",
+        "C": "protons",
+        "D": "electromagnetic waves"
+      },
+      "correct_answer": "B",
+      "explanation": "Beta particles are high-energy, high-speed electrons (or positrons) emitted from the nucleus during beta decay."
+    },
+    {
+      "id": 115,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "Which type of nuclear radiation has the greatest penetrating power?",
+      "options": {
+        "A": "Gamma rays",
+        "B": "X-rays",
+        "C": "Alpha particles",
+        "D": "Beta particles"
+      },
+      "correct_answer": "A",
+      "explanation": "Gamma rays are electromagnetic radiation with the greatest penetrating power — they can penetrate several centimeters of lead."
+    },
+    {
+      "id": 116,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "The half-life of a radioactive substance is the time for:",
+      "options": {
+        "A": "all the radioactive atoms to decay",
+        "B": "the radiation to reduce to zero",
+        "C": "the substance to lose half its mass",
+        "D": "half the radioactive atoms to decay"
+      },
+      "correct_answer": "D",
+      "explanation": "Half-life is the time taken for half the radioactive nuclei in a sample to decay."
+    },
+    {
+      "id": 117,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "A radioactive substance has a half-life of 10 years. Starting with 80 g, how much remains after 30 years?",
+      "options": {
+        "A": "10 g",
+        "B": "40 g",
+        "C": "20 g",
+        "D": "5 g"
+      },
+      "correct_answer": "A",
+      "explanation": "30 years = 3 half-lives. After each half-life: 80 → 40 → 20 → 10 g."
+    },
+    {
+      "id": 118,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "Nuclear fission involves:",
+      "options": {
+        "A": "the movement of electrons round a nucleus",
+        "B": "the emission of an alpha particle",
+        "C": "the joining of two light nuclei",
+        "D": "the splitting of a heavy nucleus"
+      },
+      "correct_answer": "D",
+      "explanation": "Nuclear fission is the splitting of a heavy nucleus (e.g., uranium-235) into smaller fragments, releasing large amounts of energy."
+    },
+    {
+      "id": 119,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "The process that powers the sun is primarily:",
+      "options": {
+        "A": "nuclear fission",
+        "B": "chemical combustion",
+        "C": "nuclear fusion",
+        "D": "radioactive decay"
+      },
+      "correct_answer": "C",
+      "explanation": "The sun generates energy through nuclear fusion, where hydrogen nuclei fuse to form helium, releasing enormous energy."
+    },
+    {
+      "id": 120,
+      "topic": "Atomic and Nuclear Physics",
+      "difficulty": "medium",
+      "question": "The mass number of an element is the total number of:",
+      "options": {
+        "A": "neutrons only",
+        "B": "protons only",
+        "C": "electrons and protons",
+        "D": "protons and neutrons"
+      },
+      "correct_answer": "D",
+      "explanation": "The mass number (A) is the total number of nucleons (protons + neutrons) in the nucleus."
+    },
+    {
+      "id": 121,
+      "topic": "Electromagnetic Spectrum",
+      "difficulty": "medium",
+      "question": "Which of the following electromagnetic waves has the shortest wavelength?",
+      "options": {
+        "A": "Infrared rays",
+        "B": "Radio waves",
+        "C": "Gamma rays",
+        "D": "Visible light"
+      },
+      "correct_answer": "C",
+      "explanation": "Gamma rays have the shortest wavelength (and highest frequency) in the electromagnetic spectrum."
+    },
+    {
+      "id": 122,
+      "topic": "Electromagnetic Spectrum",
+      "difficulty": "medium",
+      "question": "Ultraviolet (UV) radiation is responsible for:",
+      "options": {
+        "A": "causing sunburn",
+        "B": "night vision",
+        "C": "heating food in a microwave",
+        "D": "transmitting radio signals"
+      },
+      "correct_answer": "A",
+      "explanation": "UV radiation from the sun causes sunburn (erythema) by damaging skin cells."
+    },
+    {
+      "id": 123,
+      "topic": "Electromagnetic Spectrum",
+      "difficulty": "medium",
+      "question": "Infrared radiation is mainly associated with:",
+      "options": {
+        "A": "killing bacteria",
+        "B": "ionising atoms",
+        "C": "producing images of bones",
+        "D": "heat"
+      },
+      "correct_answer": "D",
+      "explanation": "Infrared radiation is thermal radiation — all objects above absolute zero emit infrared radiation as heat."
+    },
+    {
+      "id": 124,
+      "topic": "Electromagnetic Spectrum",
+      "difficulty": "medium",
+      "question": "X-rays are used in medicine mainly because they:",
+      "options": {
+        "A": "have very long wavelengths",
+        "B": "pass through flesh but not bone",
+        "C": "produce heat in the body",
+        "D": "are visible to the human eye"
+      },
+      "correct_answer": "B",
+      "explanation": "X-rays pass through soft tissue but are absorbed by denser materials like bones, making internal structures visible."
+    },
+    {
+      "id": 125,
+      "topic": "Electromagnetic Spectrum",
+      "difficulty": "medium",
+      "question": "Microwaves are used in cooking because they:",
+      "options": {
+        "A": "are visible and can heat surfaces directly",
+        "B": "are absorbed by water in the food",
+        "C": "reflect off food surfaces",
+        "D": "have very high frequencies that ionize food"
+      },
+      "correct_answer": "B",
+      "explanation": "Microwaves are absorbed by water molecules in food, causing them to vibrate and generate heat throughout the food."
+    },
+    {
+      "id": 126,
+      "topic": "Simple Harmonic Motion",
+      "difficulty": "medium",
+      "question": "In simple harmonic motion, the acceleration of the body is:",
+      "options": {
+        "A": "proportional to the displacement and directed to the centre",
+        "B": "proportional to the displacement and directed away from the centre",
+        "C": "zero at every point of the motion of the body",
+        "D": "constant and independent of the displacement of the body"
+      },
+      "correct_answer": "A",
+      "explanation": "In SHM: a = -ω²x. The acceleration is proportional to displacement and always directed toward the equilibrium position (restoring force)."
+    },
+    {
+      "id": 127,
+      "topic": "Simple Harmonic Motion",
+      "difficulty": "medium",
+      "question": "The period of a simple pendulum depends on:",
+      "options": {
+        "A": "the length of the pendulum",
+        "B": "the mass of the bob",
+        "C": "the material of the string",
+        "D": "the amplitude of oscillation"
+      },
+      "correct_answer": "A",
+      "explanation": "T = 2π√(L/g). The period of a simple pendulum depends only on its length L and g, not on mass or amplitude."
+    },
+    {
+      "id": 128,
+      "topic": "Simple Harmonic Motion",
+      "difficulty": "medium",
+      "question": "In SHM, maximum kinetic energy occurs at:",
+      "options": {
+        "A": "all positions equally",
+        "B": "the equilibrium position",
+        "C": "the extreme positions",
+        "D": "positions halfway between extremes and equilibrium"
+      },
+      "correct_answer": "B",
+      "explanation": "In SHM, KE is maximum at the equilibrium position (where PE = 0) and zero at the extremes."
+    },
+    {
+      "id": 129,
+      "topic": "Simple Harmonic Motion",
+      "difficulty": "medium",
+      "question": "A pendulum has a period of 2 s. Its frequency is:",
+      "options": {
+        "A": "1 Hz",
+        "B": "2 Hz",
+        "C": "4 Hz",
+        "D": "0.5 Hz"
+      },
+      "correct_answer": "D",
+      "explanation": "Frequency f = 1/T = 1/2 = 0.5 Hz."
+    },
+    {
+      "id": 130,
+      "topic": "Surface Tension",
+      "difficulty": "medium",
+      "question": "Surface tension is defined as the force per unit ______ acting along the surface of a liquid.",
+      "options": {
+        "A": "depth",
+        "B": "length",
+        "C": "area",
+        "D": "volume"
+      },
+      "correct_answer": "B",
+      "explanation": "Surface tension γ = F/L, force per unit length acting along the surface. Its SI unit is N/m."
+    },
+    {
+      "id": 131,
+      "topic": "Surface Tension",
+      "difficulty": "medium",
+      "question": "Which of the following phenomena is due to surface tension?",
+      "options": {
+        "A": "Steam condensing on a cold surface",
+        "B": "Convection currents in water",
+        "C": "Water boiling at 100°C",
+        "D": "A needle floating on water"
+      },
+      "correct_answer": "D",
+      "explanation": "A steel needle can float on water due to surface tension, which creates a 'skin' on the water surface."
+    },
+    {
+      "id": 132,
+      "topic": "Viscosity",
+      "difficulty": "medium",
+      "question": "Viscosity of a fluid is a measure of:",
+      "options": {
+        "A": "its boiling point",
+        "B": "its resistance to flow",
+        "C": "its surface tension",
+        "D": "its density"
+      },
+      "correct_answer": "B",
+      "explanation": "Viscosity measures a fluid's internal resistance to flow (its 'thickness'). Honey has high viscosity, water has low viscosity."
+    },
+    {
+      "id": 133,
+      "topic": "Viscosity",
+      "difficulty": "medium",
+      "question": "As the temperature of a liquid increases, its viscosity:",
+      "options": {
+        "A": "remains the same",
+        "B": "increases",
+        "C": "first increases then decreases",
+        "D": "decreases"
+      },
+      "correct_answer": "D",
+      "explanation": "For liquids, viscosity decreases as temperature increases because intermolecular forces weaken with heat."
+    },
+    {
+      "id": 134,
+      "topic": "Circular Motion",
+      "difficulty": "medium",
+      "question": "A body moving in a circular path at constant speed has:",
+      "options": {
+        "A": "an acceleration towards the centre",
+        "B": "a constant velocity",
+        "C": "no acceleration",
+        "D": "an increasing kinetic energy"
+      },
+      "correct_answer": "A",
+      "explanation": "In uniform circular motion, the speed is constant but velocity direction changes, giving centripetal acceleration directed toward the center."
+    },
+    {
+      "id": 135,
+      "topic": "Circular Motion",
+      "difficulty": "medium",
+      "question": "The centripetal force required to keep a body of mass m moving in a circle of radius r at speed v is:",
+      "options": {
+        "A": "mv²/r",
+        "B": "mv/r",
+        "C": "mvr",
+        "D": "m/vr"
+      },
+      "correct_answer": "A",
+      "explanation": "Centripetal force F = mv²/r. This force is directed toward the centre of the circular path."
+    },
+    {
+      "id": 136,
+      "topic": "Circular Motion",
+      "difficulty": "medium",
+      "question": "The period of revolution of a satellite in a circular orbit depends on:",
+      "options": {
+        "A": "the radius of the orbit",
+        "B": "the colour of the satellite",
+        "C": "the temperature of the satellite",
+        "D": "the mass of the satellite"
+      },
+      "correct_answer": "A",
+      "explanation": "By Kepler's third law and Newton's law of gravitation, the orbital period depends on the orbital radius and the mass of the central body."
+    },
+    {
+      "id": 137,
+      "topic": "Projectile Motion",
+      "difficulty": "medium",
+      "question": "A projectile launched horizontally from a height has:",
+      "options": {
+        "A": "both horizontal and vertical velocities constant",
+        "B": "constant horizontal velocity",
+        "C": "constant vertical velocity",
+        "D": "no horizontal component of velocity"
+      },
+      "correct_answer": "B",
+      "explanation": "In projectile motion (ignoring air resistance), horizontal velocity remains constant while vertical velocity increases due to gravity."
+    },
+    {
+      "id": 138,
+      "topic": "Projectile Motion",
+      "difficulty": "medium",
+      "question": "The horizontal range of a projectile is maximum when the angle of projection is:",
+      "options": {
+        "A": "90°",
+        "B": "45°",
+        "C": "60°",
+        "D": "30°"
+      },
+      "correct_answer": "B",
+      "explanation": "Range R = u²sin2θ/g. Range is maximum when sin2θ = 1, i.e., 2θ = 90°, so θ = 45°."
+    },
+    {
+      "id": 139,
+      "topic": "Equilibrium of Forces",
+      "difficulty": "medium",
+      "question": "The moment of a force about a point is defined as:",
+      "options": {
+        "A": "force × acceleration",
+        "B": "force / distance",
+        "C": "mass × velocity",
+        "D": "force × perpendicular distance"
+      },
+      "correct_answer": "D",
+      "explanation": "The moment (torque) of a force = Force × perpendicular distance from the pivot. Its SI unit is N·m."
+    },
+    {
+      "id": 140,
+      "topic": "Equilibrium of Forces",
+      "difficulty": "medium",
+      "question": "The principle of moments states that, for a body in equilibrium, the sum of clockwise moments equals the sum of:",
+      "options": {
+        "A": "the weights acting on it",
+        "B": "normal reaction forces",
+        "C": "anticlockwise moments",
+        "D": "all forces"
+      },
+      "correct_answer": "C",
+      "explanation": "The principle of moments: for equilibrium, total clockwise moments = total anticlockwise moments about any point."
+    },
+    {
+      "id": 141,
+      "topic": "Equilibrium of Forces",
+      "difficulty": "medium",
+      "question": "The center of gravity of a uniform rectangular lamina is located at:",
+      "options": {
+        "A": "the point where its diagonals meet",
+        "B": "the midpoint of one of its sides",
+        "C": "one of its corners",
+        "D": "any point along its edge"
+      },
+      "correct_answer": "A",
+      "explanation": "For a uniform rectangular lamina, the center of gravity is at the geometric center — the intersection of the diagonals."
+    },
+    {
+      "id": 142,
+      "topic": "Electrostatics",
+      "difficulty": "medium",
+      "question": "According to Coulomb's Law, the force between two point charges is:",
+      "options": {
+        "A": "proportional to the distance between the charges",
+        "B": "inversely proportional to the product of the charges",
+        "C": "proportional to the product of the charges",
+        "D": "independent of the medium between the charges"
+      },
+      "correct_answer": "C",
+      "explanation": "Coulomb's Law: F = kq₁q₂/r². Force is proportional to the product of charges and inversely proportional to the square of the distance."
+    },
+    {
+      "id": 143,
+      "topic": "Electrostatics",
+      "difficulty": "medium",
+      "question": "A positively charged rod is brought near an uncharged conducting sphere. The near end of the sphere becomes:",
+      "options": {
+        "A": "neutral",
+        "B": "positively charged",
+        "C": "positively charged on both sides",
+        "D": "negatively charged"
+      },
+      "correct_answer": "D",
+      "explanation": "By electrostatic induction, the positive rod attracts electrons to the near end, making it negatively charged."
+    },
+    {
+      "id": 144,
+      "topic": "Electrostatics",
+      "difficulty": "medium",
+      "question": "The electric field strength at a point is defined as the force per unit ______ charge at that point.",
+      "options": {
+        "A": "positive (test)",
+        "B": "total",
+        "C": "negative",
+        "D": "moving"
+      },
+      "correct_answer": "A",
+      "explanation": "Electric field E = F/q, where q is a small positive test charge. The SI unit is N/C or V/m."
+    },
+    {
+      "id": 145,
+      "topic": "Electrostatics",
+      "difficulty": "medium",
+      "question": "The work done in moving a charge Q through a potential difference V is:",
+      "options": {
+        "A": "W = QV",
+        "B": "W = Q/V",
+        "C": "W = V/Q",
+        "D": "W = Q + V"
+      },
+      "correct_answer": "A",
+      "explanation": "Work W = QV, where Q is the charge and V is the potential difference. This is the electrical energy transferred."
+    },
+    {
+      "id": 146,
+      "topic": "Electromagnetic Waves",
+      "difficulty": "medium",
+      "question": "All electromagnetic waves travel in a vacuum at the same speed. This speed is:",
+      "options": {
+        "A": "3 × 10⁶ m/s",
+        "B": "3 × 10¹⁰ m/s",
+        "C": "3 × 10⁸ m/s",
+        "D": "3 × 10⁴ m/s"
+      },
+      "correct_answer": "C",
+      "explanation": "All electromagnetic waves travel at the speed of light c = 3 × 10⁸ m/s in vacuum."
+    },
+    {
+      "id": 147,
+      "topic": "Electromagnetic Waves",
+      "difficulty": "medium",
+      "question": "Which of the following does NOT require a medium for propagation?",
+      "options": {
+        "A": "Seismic waves",
+        "B": "Water waves",
+        "C": "Sound waves",
+        "D": "Radio waves"
+      },
+      "correct_answer": "D",
+      "explanation": "Radio waves are electromagnetic waves and do not require a medium for propagation. Sound and water waves are mechanical."
+    },
+    {
+      "id": 148,
+      "topic": "Electric Circuits",
+      "difficulty": "medium",
+      "question": "In a series circuit with a battery of EMF 12 V and internal resistance 1 Ω connected to an external resistance of 5 Ω, the current flowing is:",
+      "options": {
+        "A": "2 A",
+        "B": "12 A",
+        "C": "6 A",
+        "D": "2.4 A"
+      },
+      "correct_answer": "A",
+      "explanation": "I = EMF/(R + r) = 12/(5 + 1) = 12/6 = 2 A."
+    },
+    {
+      "id": 149,
+      "topic": "Electric Circuits",
+      "difficulty": "medium",
+      "question": "The terminal voltage of a battery is less than its EMF because of:",
+      "options": {
+        "A": "the inductance of the circuit",
+        "B": "the external resistance",
+        "C": "the capacitance of the circuit",
+        "D": "internal resistance of the battery"
+      },
+      "correct_answer": "D",
+      "explanation": "Terminal voltage V = EMF - Ir, where Ir is the voltage drop across the internal resistance r."
+    },
+    {
+      "id": 150,
+      "topic": "Electric Circuits",
+      "difficulty": "medium",
+      "question": "Kirchhoff's current law (first law) states that:",
+      "options": {
+        "A": "the resistance of a wire depends on its length",
+        "B": "current entering a junction equals current leaving it",
+        "C": "the sum of the e.m.f.s equals the sum of the p.d.s",
+        "D": "the power used equals current times voltage"
+      },
+      "correct_answer": "B",
+      "explanation": "Kirchhoff's first law (junction rule): the algebraic sum of currents at any junction is zero, i.e., current in = current out."
+    },
+    {
+      "id": 151,
+      "topic": "Refraction of Light",
+      "difficulty": "medium",
+      "question": "When light passes from air into a denser medium, its speed:",
+      "options": {
+        "A": "becomes zero",
+        "B": "increases",
+        "C": "decreases",
+        "D": "remains the same"
+      },
+      "correct_answer": "C",
+      "explanation": "When light enters a denser medium, it slows down. The refractive index n = c/v, so v < c in a denser medium."
+    },
+    {
+      "id": 152,
+      "topic": "Refraction of Light",
+      "difficulty": "medium",
+      "question": "Snell's Law states that:",
+      "options": {
+        "A": "sin i + sin r is constant",
+        "B": "sin i – sin r is constant",
+        "C": "sin i ÷ sin r is constant",
+        "D": "sin i × sin r is constant"
+      },
+      "correct_answer": "C",
+      "explanation": "Snell's law states that, for two given media, the ratio sin i ÷ sin r is constant. This constant is the refractive index."
+    },
+    {
+      "id": 153,
+      "topic": "Refraction of Light",
+      "difficulty": "medium",
+      "question": "A mirage in the desert is caused by:",
+      "options": {
+        "A": "absorption of light by hot sand",
+        "B": "total internal reflection in hot air",
+        "C": "reflection of light from clouds",
+        "D": "diffraction of light"
+      },
+      "correct_answer": "B",
+      "explanation": "A mirage forms because light undergoes total internal reflection in the hot, less dense air near a hot surface."
+    },
+    {
+      "id": 154,
+      "topic": "Refraction of Light",
+      "difficulty": "medium",
+      "question": "Optical fibers work on the principle of:",
+      "options": {
+        "A": "polarization",
+        "B": "interference",
+        "C": "diffraction",
+        "D": "total internal reflection"
+      },
+      "correct_answer": "D",
+      "explanation": "Optical fibers use total internal reflection to transmit light signals along their length with minimal loss."
+    },
+    {
+      "id": 155,
+      "topic": "Mirrors",
+      "difficulty": "medium",
+      "question": "A convex mirror always forms an image that is:",
+      "options": {
+        "A": "real, upright, and diminished",
+        "B": "virtual, upright, and diminished",
+        "C": "virtual, inverted, and enlarged",
+        "D": "real, inverted, and enlarged"
+      },
+      "correct_answer": "B",
+      "explanation": "A convex (diverging) mirror always produces a virtual, erect (upright), and diminished image regardless of object position."
+    },
+    {
+      "id": 156,
+      "topic": "Mirrors",
+      "difficulty": "medium",
+      "question": "Convex mirrors are used as:",
+      "options": {
+        "A": "shaving mirrors",
+        "B": "telescope mirrors",
+        "C": "solar energy collectors",
+        "D": "rear-view mirrors in vehicles"
+      },
+      "correct_answer": "D",
+      "explanation": "Convex mirrors give a wide field of view and are used as rear-view mirrors in vehicles. Concave mirrors are used for shaving."
+    },
+    {
+      "id": 157,
+      "topic": "Mirrors",
+      "difficulty": "medium",
+      "question": "The mirror formula is 1/f = 1/v + 1/u. If an object is placed 30 cm in front of a concave mirror of focal length 20 cm, the image distance is:",
+      "options": {
+        "A": "12 cm",
+        "B": "60 cm",
+        "C": "50 cm",
+        "D": "10 cm"
+      },
+      "correct_answer": "B",
+      "explanation": "1/v = 1/f - 1/u = 1/20 - 1/30 = 3/60 - 2/60 = 1/60. So v = 60 cm (real image in front of mirror)."
+    },
+    {
+      "id": 158,
+      "topic": "Energy Sources",
+      "difficulty": "medium",
+      "question": "Which of the following is a renewable source of energy?",
+      "options": {
+        "A": "Natural gas",
+        "B": "Coal",
+        "C": "Solar energy",
+        "D": "Nuclear fuel"
+      },
+      "correct_answer": "C",
+      "explanation": "Solar energy is renewable because it is continuously replenished by the sun. Coal, gas, and nuclear fuel are non-renewable."
+    },
+    {
+      "id": 159,
+      "topic": "Energy Sources",
+      "difficulty": "medium",
+      "question": "The main disadvantage of solar cells (photovoltaic cells) is that they:",
+      "options": {
+        "A": "produce too much electricity",
+        "B": "are harmful to the environment",
+        "C": "generate radioactive waste",
+        "D": "depend on sunlight"
+      },
+      "correct_answer": "D",
+      "explanation": "Solar cells have relatively low efficiency and only generate electricity when sunlight is available."
+    },
+    {
+      "id": 160,
+      "topic": "Energy Sources",
+      "difficulty": "medium",
+      "question": "In a hydroelectric power station, the energy conversion that occurs is:",
+      "options": {
+        "A": "chemical energy to heat energy to electrical energy",
+        "B": "potential energy to kinetic energy to electrical energy",
+        "C": "nuclear energy to heat energy to electrical energy",
+        "D": "light energy to chemical energy to electrical energy"
+      },
+      "correct_answer": "B",
+      "explanation": "In hydroelectric generation, the gravitational potential energy of water is converted to kinetic energy and then to electrical energy."
+    },
+    {
+      "id": 161,
+      "topic": "Properties of Matter",
+      "difficulty": "medium",
+      "question": "The density of a substance is defined as:",
+      "options": {
+        "A": "mass per unit volume",
+        "B": "volume per unit mass",
+        "C": "force per unit area",
+        "D": "weight per unit area"
+      },
+      "correct_answer": "A",
+      "explanation": "Density ρ = m/V (mass per unit volume). Its SI unit is kg/m³."
+    },
+    {
+      "id": 162,
+      "topic": "Properties of Matter",
+      "difficulty": "medium",
+      "question": "A substance that floats on water must have a density:",
+      "options": {
+        "A": "equal to 1000 kg/m³",
+        "B": "greater than 1000 kg/m³",
+        "C": "less than 1000 kg/m³",
+        "D": "equal to 500 kg/m³"
+      },
+      "correct_answer": "C",
+      "explanation": "An object floats when its density is less than that of water (1000 kg/m³), because the upthrust equals its weight."
+    },
+    {
+      "id": 163,
+      "topic": "Properties of Matter",
+      "difficulty": "medium",
+      "question": "The relative density of a substance is the ratio of its density to the density of:",
+      "options": {
+        "A": "oil",
+        "B": "water",
+        "C": "air",
+        "D": "mercury"
+      },
+      "correct_answer": "B",
+      "explanation": "Relative density (specific gravity) = density of substance / density of water. It has no units."
+    },
+    {
+      "id": 164,
+      "topic": "Photoelectric Effect",
+      "difficulty": "medium",
+      "question": "The photoelectric effect is the emission of electrons from a metal surface when:",
+      "options": {
+        "A": "light of high enough frequency falls on it",
+        "B": "it is cooled to very low temperatures",
+        "C": "an electric current passes through it",
+        "D": "the metal is heated"
+      },
+      "correct_answer": "A",
+      "explanation": "The photoelectric effect occurs when photons of light with frequency above the threshold frequency hit the metal surface and eject electrons."
+    },
+    {
+      "id": 165,
+      "topic": "Photoelectric Effect",
+      "difficulty": "medium",
+      "question": "Einstein explained the photoelectric effect using the concept of:",
+      "options": {
+        "A": "magnetic fields",
+        "B": "nuclear force",
+        "C": "photons",
+        "D": "sound waves"
+      },
+      "correct_answer": "C",
+      "explanation": "Einstein proposed that light consists of discrete packets of energy (photons), where E = hf. This explained why a minimum frequency is needed."
+    },
+    {
+      "id": 166,
+      "topic": "Photoelectric Effect",
+      "difficulty": "medium",
+      "question": "The minimum frequency of light needed to eject electrons from a metal surface is called the:",
+      "options": {
+        "A": "natural frequency",
+        "B": "work frequency",
+        "C": "threshold frequency",
+        "D": "resonant frequency"
+      },
+      "correct_answer": "C",
+      "explanation": "The threshold frequency (f₀) is the minimum frequency of incident light below which the photoelectric effect will not occur."
+    },
+    {
+      "id": 167,
+      "topic": "Thermionic Emission",
+      "difficulty": "medium",
+      "question": "Thermionic emission is the emission of electrons from a heated metal surface. This process is used in:",
+      "options": {
+        "A": "capacitors",
+        "B": "transistors",
+        "C": "cathode ray tubes",
+        "D": "solar cells"
+      },
+      "correct_answer": "C",
+      "explanation": "Thermionic emission is the basis of cathode ray tubes (CRTs) and electron guns used in TVs and oscilloscopes."
+    },
+    {
+      "id": 168,
+      "topic": "Cathode Ray Oscilloscope",
+      "difficulty": "medium",
+      "question": "A cathode ray oscilloscope (CRO) is primarily used to:",
+      "options": {
+        "A": "convert AC to DC",
+        "B": "measure resistance",
+        "C": "display electrical waveforms",
+        "D": "amplify electrical signals"
+      },
+      "correct_answer": "C",
+      "explanation": "A CRO is an electronic instrument that displays electrical voltage variations as a waveform on a screen."
+    },
+    {
+      "id": 169,
+      "topic": "Wave Optics",
+      "difficulty": "medium",
+      "question": "When two waves superpose and their crests coincide, the result is:",
+      "options": {
+        "A": "diffraction",
+        "B": "constructive interference",
+        "C": "total internal reflection",
+        "D": "destructive interference"
+      },
+      "correct_answer": "B",
+      "explanation": "When crests of two waves coincide (in phase), constructive interference occurs, resulting in a wave of greater amplitude."
+    },
+    {
+      "id": 170,
+      "topic": "Wave Optics",
+      "difficulty": "medium",
+      "question": "Young's double-slit experiment demonstrates the:",
+      "options": {
+        "A": "photoelectric effect",
+        "B": "reflection of light",
+        "C": "particle nature of light",
+        "D": "wave nature of light"
+      },
+      "correct_answer": "D",
+      "explanation": "Young's double-slit experiment produces an interference pattern (alternate bright and dark fringes), proving the wave nature of light."
+    },
+    {
+      "id": 171,
+      "topic": "Wave Optics",
+      "difficulty": "medium",
+      "question": "Polarization of light is possible only for:",
+      "options": {
+        "A": "mechanical waves only",
+        "B": "transverse waves",
+        "C": "sound waves",
+        "D": "longitudinal waves"
+      },
+      "correct_answer": "B",
+      "explanation": "Polarization restricts oscillations to one plane. This is only possible for transverse waves (including light)."
+    },
+    {
+      "id": 172,
+      "topic": "Special Relativity",
+      "difficulty": "medium",
+      "question": "According to Einstein's mass-energy equation, E = mc², the 'c' represents:",
+      "options": {
+        "A": "the speed of sound",
+        "B": "the speed of the object",
+        "C": "a constant specific to each material",
+        "D": "the speed of light in vacuum"
+      },
+      "correct_answer": "D",
+      "explanation": "In Einstein's equation E = mc², c is the speed of light in vacuum (≈ 3 × 10⁸ m/s)."
+    },
+    {
+      "id": 173,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "Isotopes are atoms of the same element that have the same number of protons but different numbers of:",
+      "options": {
+        "A": "electrons",
+        "B": "neutrons",
+        "C": "protons",
+        "D": "positrons"
+      },
+      "correct_answer": "B",
+      "explanation": "Isotopes of an element have the same atomic number (protons) but different mass numbers, meaning different numbers of neutrons."
+    },
+    {
+      "id": 174,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "The model of the atom in which electrons orbit the nucleus in fixed shells (like planets orbiting the sun) was proposed by:",
+      "options": {
+        "A": "Dalton",
+        "B": "Thomson",
+        "C": "Rutherford",
+        "D": "Bohr"
+      },
+      "correct_answer": "D",
+      "explanation": "Niels Bohr proposed that electrons orbit the nucleus in fixed shells at specific energy levels."
+    },
+    {
+      "id": 175,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "In Rutherford's nuclear model, the atom is mostly:",
+      "options": {
+        "A": "empty space",
+        "B": "filled with electrons",
+        "C": "solid",
+        "D": "filled with protons"
+      },
+      "correct_answer": "A",
+      "explanation": "Rutherford's gold foil experiment showed that an atom is mostly empty space, with a tiny, dense, positively charged nucleus."
+    },
+    {
+      "id": 176,
+      "topic": "Communication",
+      "difficulty": "medium",
+      "question": "In AM (Amplitude Modulation) radio transmission, which property of the carrier wave is varied?",
+      "options": {
+        "A": "Speed",
+        "B": "Frequency",
+        "C": "Phase",
+        "D": "Amplitude"
+      },
+      "correct_answer": "D",
+      "explanation": "In AM radio, the amplitude of the carrier wave is varied in accordance with the audio signal."
+    },
+    {
+      "id": 177,
+      "topic": "Communication",
+      "difficulty": "medium",
+      "question": "FM (Frequency Modulation) radio has better sound quality than AM because:",
+      "options": {
+        "A": "it uses longer wavelengths",
+        "B": "it is less affected by noise",
+        "C": "it is cheaper to produce",
+        "D": "it travels faster"
+      },
+      "correct_answer": "B",
+      "explanation": "FM is less susceptible to amplitude-based noise and interference, giving better sound quality than AM."
+    },
+    {
+      "id": 178,
+      "topic": "Oscillations",
+      "difficulty": "medium",
+      "question": "Resonance occurs when the frequency of an applied force equals the ______ frequency of the system.",
+      "options": {
+        "A": "minimum",
+        "B": "natural",
+        "C": "maximum",
+        "D": "average"
+      },
+      "correct_answer": "B",
+      "explanation": "Resonance occurs when the driving frequency matches the natural (fundamental) frequency of the oscillating system, causing maximum amplitude."
+    },
+    {
+      "id": 179,
+      "topic": "Oscillations",
+      "difficulty": "medium",
+      "question": "A loaded test tube oscillating vertically in a liquid is an example of:",
+      "options": {
+        "A": "damped oscillation",
+        "B": "forced oscillation",
+        "C": "simple harmonic motion",
+        "D": "circular motion"
+      },
+      "correct_answer": "C",
+      "explanation": "A tube oscillating in a liquid (within small amplitudes) undergoes simple harmonic motion with a restoring force."
+    },
+    {
+      "id": 180,
+      "topic": "Semiconductors",
+      "difficulty": "medium",
+      "question": "The resistivity of a semiconductor:",
+      "options": {
+        "A": "is unaffected by temperature",
+        "B": "increases with temperature",
+        "C": "decreases with temperature",
+        "D": "is zero at room temperature"
+      },
+      "correct_answer": "C",
+      "explanation": "Unlike metals, the resistivity of semiconductors decreases with increasing temperature (more electron-hole pairs are created)."
+    },
+    {
+      "id": 181,
+      "topic": "Semiconductors",
+      "difficulty": "medium",
+      "question": "Silicon is preferred over germanium in making semiconductor devices mainly because:",
+      "options": {
+        "A": "it can work at higher temperatures",
+        "B": "it is cheaper",
+        "C": "it conducts electricity better",
+        "D": "it is easier to purify"
+      },
+      "correct_answer": "A",
+      "explanation": "Silicon has a larger bandgap (1.1 eV vs 0.67 eV for Ge), making it more stable at higher operating temperatures."
+    },
+    {
+      "id": 182,
+      "topic": "Diffusion",
+      "difficulty": "medium",
+      "question": "Graham's law of diffusion states that the rate of diffusion of a gas is:",
+      "options": {
+        "A": "inversely proportional to the square root of its density",
+        "B": "directly proportional to its relative molecular mass",
+        "C": "independent of its density and molecular mass",
+        "D": "directly proportional to the square root of its density"
+      },
+      "correct_answer": "A",
+      "explanation": "Graham's law: rate of diffusion ∝ 1/√M. Lighter gases diffuse faster than heavier ones."
+    },
+    {
+      "id": 183,
+      "topic": "Kinetic Theory of Gases",
+      "difficulty": "medium",
+      "question": "According to the kinetic theory of gases, temperature is a measure of the:",
+      "options": {
+        "A": "total kinetic energy of molecules",
+        "B": "average kinetic energy of molecules",
+        "C": "mass of molecules",
+        "D": "potential energy of molecules"
+      },
+      "correct_answer": "B",
+      "explanation": "Temperature is directly proportional to the average kinetic energy of the gas molecules: KE = (3/2)kT."
+    },
+    {
+      "id": 184,
+      "topic": "Kinetic Theory of Gases",
+      "difficulty": "medium",
+      "question": "The pressure exerted by an ideal gas is due to:",
+      "options": {
+        "A": "the weight of gas molecules",
+        "B": "attractive forces between gas molecules",
+        "C": "the temperature of the gas",
+        "D": "collisions of molecules with the walls"
+      },
+      "correct_answer": "D",
+      "explanation": "Gas pressure results from the force exerted by gas molecules colliding with the walls of their container."
+    },
+    {
+      "id": 185,
+      "topic": "Conduction of Electricity",
+      "difficulty": "medium",
+      "question": "The resistance of a conductor increases with length because:",
+      "options": {
+        "A": "current flows faster in a longer wire",
+        "B": "longer wires are heavier than shorter ones",
+        "C": "the voltage falls along the length of the wire",
+        "D": "electrons meet more ions along a longer path"
+      },
+      "correct_answer": "D",
+      "explanation": "R = ρL/A. Resistance is proportional to length because electrons make more collisions with ions over a longer path."
+    },
+    {
+      "id": 186,
+      "topic": "Conduction of Electricity",
+      "difficulty": "medium",
+      "question": "The resistance of a wire of resistivity ρ, length L, and cross-sectional area A is:",
+      "options": {
+        "A": "R = L/ρA",
+        "B": "R = ρA/L",
+        "C": "R = ρLA",
+        "D": "R = ρL/A"
+      },
+      "correct_answer": "D",
+      "explanation": "R = ρL/A, where ρ is resistivity (Ω·m), L is length (m), and A is cross-sectional area (m²)."
+    },
+    {
+      "id": 187,
+      "topic": "Lenses",
+      "difficulty": "medium",
+      "question": "The power of a lens is defined as:",
+      "options": {
+        "A": "the energy it transmits per second",
+        "B": "its focal length in metres",
+        "C": "the reciprocal of its focal length",
+        "D": "its magnification"
+      },
+      "correct_answer": "C",
+      "explanation": "Power P = 1/f (in metres). The SI unit of lens power is the dioptre (D)."
+    },
+    {
+      "id": 188,
+      "topic": "Lenses",
+      "difficulty": "medium",
+      "question": "A short-sighted (myopic) person is corrected using a:",
+      "options": {
+        "A": "concave lens",
+        "B": "convex lens",
+        "C": "convex mirror",
+        "D": "plane mirror"
+      },
+      "correct_answer": "A",
+      "explanation": "Myopia (short-sightedness) is corrected by a diverging (concave) lens that moves the focal point back to the retina."
+    },
+    {
+      "id": 189,
+      "topic": "Lenses",
+      "difficulty": "medium",
+      "question": "Long-sightedness (hypermetropia) is corrected using a:",
+      "options": {
+        "A": "concave lens",
+        "B": "convex lens",
+        "C": "bifocal lens only",
+        "D": "plane glass"
+      },
+      "correct_answer": "B",
+      "explanation": "Hypermetropia (long-sightedness) is corrected by a converging (convex) lens that brings the image forward to the retina."
+    },
+    {
+      "id": 190,
+      "topic": "Radioactivity",
+      "difficulty": "medium",
+      "question": "Which type of radiation is deflected toward the negative plate in an electric field?",
+      "options": {
+        "A": "Beta particles",
+        "B": "Alpha particles",
+        "C": "Gamma rays",
+        "D": "X-rays"
+      },
+      "correct_answer": "B",
+      "explanation": "Alpha particles are positively charged (2+), so they are deflected toward the negative plate in an electric field."
+    },
+    {
+      "id": 191,
+      "topic": "Radioactivity",
+      "difficulty": "medium",
+      "question": "Which of the following statements about gamma radiation is correct?",
+      "options": {
+        "A": "It is deflected by a magnetic field",
+        "B": "It has the least penetrating power",
+        "C": "It carries a positive charge",
+        "D": "It is an electromagnetic wave"
+      },
+      "correct_answer": "D",
+      "explanation": "Gamma rays are high-energy electromagnetic radiation (photons) with no charge and no mass, and they have the greatest penetrating power."
+    },
+    {
+      "id": 192,
+      "topic": "Radioactivity",
+      "difficulty": "medium",
+      "question": "When a nucleus emits an alpha particle, its atomic number:",
+      "options": {
+        "A": "increases by 2",
+        "B": "decreases by 4",
+        "C": "increases by 4",
+        "D": "decreases by 2"
+      },
+      "correct_answer": "D",
+      "explanation": "An alpha particle has 2 protons and 2 neutrons. Emission reduces the atomic number by 2 and mass number by 4."
+    },
+    {
+      "id": 193,
+      "topic": "Radioactivity",
+      "difficulty": "medium",
+      "question": "The SI unit of radioactivity (rate of decay) is the:",
+      "options": {
+        "A": "Becquerel",
+        "B": "Gray",
+        "C": "Roentgen",
+        "D": "Sievert"
+      },
+      "correct_answer": "A",
+      "explanation": "The Becquerel (Bq) is the SI unit of radioactivity, equal to one nuclear decay per second."
+    },
+    {
+      "id": 194,
+      "topic": "Nuclear Energy",
+      "difficulty": "medium",
+      "question": "The binding energy of a nucleus is the energy required to:",
+      "options": {
+        "A": "excite the nucleus to a higher energy state",
+        "B": "add a proton to the nucleus",
+        "C": "separate the nucleus into its nucleons",
+        "D": "cause nuclear fission"
+      },
+      "correct_answer": "C",
+      "explanation": "Nuclear binding energy is the energy needed to completely disassemble a nucleus into its component protons and neutrons."
+    },
+    {
+      "id": 195,
+      "topic": "Nuclear Energy",
+      "difficulty": "medium",
+      "question": "The fuel used in most nuclear power stations is:",
+      "options": {
+        "A": "Carbon-14",
+        "B": "Hydrogen-2",
+        "C": "Uranium-235",
+        "D": "Cobalt-60"
+      },
+      "correct_answer": "C",
+      "explanation": "Uranium-235 is the primary fissile material used in nuclear reactors because it can sustain a chain reaction."
+    },
+    {
+      "id": 196,
+      "topic": "Nuclear Energy",
+      "difficulty": "medium",
+      "question": "In a nuclear reactor, control rods are used to:",
+      "options": {
+        "A": "cool the reactor",
+        "B": "slow down neutrons",
+        "C": "absorb neutrons",
+        "D": "reflect neutrons back into the core"
+      },
+      "correct_answer": "C",
+      "explanation": "Control rods (made of boron or cadmium) absorb neutrons to control the rate of the nuclear chain reaction."
+    },
+    {
+      "id": 197,
+      "topic": "Electromagnetic Induction",
+      "difficulty": "medium",
+      "question": "A DC motor converts:",
+      "options": {
+        "A": "thermal energy to mechanical energy",
+        "B": "mechanical energy to electrical energy",
+        "C": "chemical energy to electrical energy",
+        "D": "electrical energy to mechanical energy"
+      },
+      "correct_answer": "D",
+      "explanation": "A DC electric motor converts electrical energy into mechanical (rotational) energy using the interaction between current and magnetic field."
+    },
+    {
+      "id": 198,
+      "topic": "Electromagnetic Induction",
+      "difficulty": "medium",
+      "question": "The quantity that determines the magnitude of the induced EMF in a coil according to Faraday's law is:",
+      "options": {
+        "A": "the number of turns of the coil only",
+        "B": "the rate of change of magnetic flux linkage",
+        "C": "the resistance of the coil",
+        "D": "the strength of the magnet only"
+      },
+      "correct_answer": "B",
+      "explanation": "By Faraday's law, EMF = -N(dΦ/dt). The induced EMF depends on the rate of change of flux linkage (NΦ)."
+    },
+    {
+      "id": 199,
+      "topic": "Equilibrium and Centre of Gravity",
+      "difficulty": "medium",
+      "question": "A body is said to be in stable equilibrium if, when slightly displaced, it:",
+      "options": {
+        "A": "moves further from its original position",
+        "B": "remains in its new position",
+        "C": "returns to its original position",
+        "D": "falls immediately"
+      },
+      "correct_answer": "C",
+      "explanation": "In stable equilibrium, the center of gravity is low and the body returns to its original position after a small displacement."
+    },
+    {
+      "id": 200,
+      "topic": "Motion and Force",
+      "difficulty": "medium",
+      "question": "A rocket propels itself forward by ejecting gases backward. This is an application of:",
+      "options": {
+        "A": "conservation of energy",
+        "B": "Newton's first law",
+        "C": "Newton's third law",
+        "D": "Newton's second law"
+      },
+      "correct_answer": "C",
+      "explanation": "By Newton's third law, the rocket exerts a backward force on gases (action) and gases exert an equal forward force on the rocket (reaction)."
+    }
+  ]
+}

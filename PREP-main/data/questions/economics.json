@@ -1,0 +1,2806 @@
+{
+  "subject": "Economics",
+  "total_questions": 200,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Basic Economic Concepts",
+      "difficulty": "medium",
+      "question": "Economics is best defined as the study of:",
+      "options": {
+        "A": "the production of goods and services only",
+        "B": "the use of scarce resources to satisfy wants",
+        "C": "the buying and selling of foreign goods",
+        "D": "the way governments prepare their budgets"
+      },
+      "correct_answer": "B",
+      "explanation": "Economics studies how individuals, firms, and governments make choices about allocating scarce resources to satisfy unlimited human wants and needs."
+    },
+    {
+      "id": 2,
+      "topic": "Basic Economic Concepts",
+      "difficulty": "medium",
+      "question": "Scarcity in economics means that:",
+      "options": {
+        "A": "only poor countries lack resources",
+        "B": "resources are limited relative to human wants",
+        "C": "all resources have been used up",
+        "D": "the prices of goods and services are always high"
+      },
+      "correct_answer": "B",
+      "explanation": "Scarcity exists because human wants are unlimited while the resources to satisfy them are limited, forcing individuals and societies to make choices."
+    },
+    {
+      "id": 3,
+      "topic": "Basic Economic Concepts",
+      "difficulty": "medium",
+      "question": "Opportunity cost is defined as:",
+      "options": {
+        "A": "the next best alternative forgone",
+        "B": "the profit earned from selling a good",
+        "C": "the total cost of producing a good",
+        "D": "the price of a good in the market"
+      },
+      "correct_answer": "A",
+      "explanation": "Opportunity cost is the value of the next best alternative sacrificed when making an economic decision. It reflects the true cost of any choice."
+    },
+    {
+      "id": 4,
+      "topic": "Basic Economic Concepts",
+      "difficulty": "medium",
+      "question": "The three fundamental economic questions every society must answer are:",
+      "options": {
+        "A": "When, where and why to trade with others",
+        "B": "What, how and for whom to produce",
+        "C": "How much, how fast and how cheaply to sell",
+        "D": "Who, when and where to sell goods"
+      },
+      "correct_answer": "B",
+      "explanation": "Every economic system must answer: What goods to produce? How to produce them (which techniques/factors)? For whom to distribute the output?"
+    },
+    {
+      "id": 5,
+      "topic": "Basic Economic Concepts",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of a free good?",
+      "options": {
+        "A": "Air",
+        "B": "Land",
+        "C": "Electricity",
+        "D": "Labour"
+      },
+      "correct_answer": "A",
+      "explanation": "Free goods are available in unlimited supply at zero price (e.g., air, sunlight). Economic goods are scarce and have a price. Water is increasingly scarce and thus an economic good."
+    },
+    {
+      "id": 6,
+      "topic": "Basic Economic Concepts",
+      "difficulty": "medium",
+      "question": "The production possibility curve (PPC) shows:",
+      "options": {
+        "A": "the quantity of goods consumers demand",
+        "B": "the spending priorities of the government",
+        "C": "the minimum output of an economy",
+        "D": "the maximum output combinations of two goods"
+      },
+      "correct_answer": "D",
+      "explanation": "The PPC (or production possibility frontier) shows all maximum possible combinations of two goods that an economy can produce given its resources and technology."
+    },
+    {
+      "id": 7,
+      "topic": "Basic Economic Concepts",
+      "difficulty": "medium",
+      "question": "A point inside the production possibility curve indicates:",
+      "options": {
+        "A": "under-use of resources",
+        "B": "full use of resources",
+        "C": "an unattainable output",
+        "D": "improvement in technology"
+      },
+      "correct_answer": "A",
+      "explanation": "A point inside the PPC shows that the economy is not using all its resources efficiently. A point on the curve is efficient; beyond it is unattainable."
+    },
+    {
+      "id": 8,
+      "topic": "Basic Economic Concepts",
+      "difficulty": "medium",
+      "question": "Microeconomics differs from macroeconomics in that microeconomics studies:",
+      "options": {
+        "A": "trade relations between countries",
+        "B": "households, firms and individual markets",
+        "C": "national income, inflation and employment",
+        "D": "government spending and taxation"
+      },
+      "correct_answer": "B",
+      "explanation": "Microeconomics studies individual decision-making units (consumers, firms, industries). Macroeconomics studies the economy as a whole (GDP, inflation, unemployment)."
+    },
+    {
+      "id": 9,
+      "topic": "Economic Systems",
+      "difficulty": "medium",
+      "question": "In a free market (capitalist) economy, economic decisions are made primarily by:",
+      "options": {
+        "A": "the central government",
+        "B": "a central planning committee",
+        "C": "the leaders of trade unions",
+        "D": "buyers and sellers through prices"
+      },
+      "correct_answer": "D",
+      "explanation": "In a free market economy, price signals coordinate the decisions of private individuals and firms through the invisible hand of the market, with minimal government intervention."
+    },
+    {
+      "id": 10,
+      "topic": "Economic Systems",
+      "difficulty": "medium",
+      "question": "In a command (planned) economy, economic decisions are made by:",
+      "options": {
+        "A": "private firms",
+        "B": "foreign investors",
+        "C": "the central government",
+        "D": "individual consumers"
+      },
+      "correct_answer": "C",
+      "explanation": "In a command economy, the government (central planning authority) makes all major economic decisions: what to produce, how to produce, and for whom."
+    },
+    {
+      "id": 11,
+      "topic": "Economic Systems",
+      "difficulty": "medium",
+      "question": "A mixed economy is one in which:",
+      "options": {
+        "A": "only private firms are allowed to operate",
+        "B": "private firms and government both take part",
+        "C": "the state owns all the means of production",
+        "D": "farming and industry are of equal size"
+      },
+      "correct_answer": "B",
+      "explanation": "A mixed economy combines elements of both market and command economies — private firms operate alongside government enterprises and regulation."
+    },
+    {
+      "id": 12,
+      "topic": "Demand",
+      "difficulty": "medium",
+      "question": "The law of demand states that, all other things being equal (ceteris paribus):",
+      "options": {
+        "A": "less is demanded as price rises",
+        "B": "price has no effect on demand",
+        "C": "more is demanded as price rises",
+        "D": "less is demanded as income rises"
+      },
+      "correct_answer": "A",
+      "explanation": "The law of demand states that there is an inverse relationship between price and quantity demanded — as price rises, quantity demanded falls, and vice versa."
+    },
+    {
+      "id": 13,
+      "topic": "Demand",
+      "difficulty": "medium",
+      "question": "Which of the following will cause the demand curve to shift to the right?",
+      "options": {
+        "A": "A rise in the price of the good itself",
+        "B": "An increase in consumers' income",
+        "C": "A rise in the price of a complementary good",
+        "D": "A fall in consumers' income"
+      },
+      "correct_answer": "B",
+      "explanation": "For a normal good, a rise in income increases demand at every price, which shifts the demand curve to the right. A rise in the price of a complementary good, or a fall in income, shifts it to the left, while a change in the price of the good itself causes a movement along the curve."
+    },
+    {
+      "id": 14,
+      "topic": "Demand",
+      "difficulty": "medium",
+      "question": "A Giffen good is one for which:",
+      "options": {
+        "A": "more is bought as incomes rise",
+        "B": "supply is perfectly elastic",
+        "C": "the quantity bought never changes",
+        "D": "more is bought as its price rises"
+      },
+      "correct_answer": "D",
+      "explanation": "A Giffen good violates the law of demand — as its price rises, quantity demanded also rises. It is typically an inferior staple good where the income effect dominates the substitution effect."
+    },
+    {
+      "id": 15,
+      "topic": "Demand",
+      "difficulty": "medium",
+      "question": "Complementary goods are goods that:",
+      "options": {
+        "A": "have perfectly elastic demand",
+        "B": "can replace each other",
+        "C": "are bought by the poor",
+        "D": "are used together"
+      },
+      "correct_answer": "D",
+      "explanation": "Complementary goods are consumed together (e.g., bread and butter, cars and petrol). A rise in the price of one reduces demand for its complement."
+    },
+    {
+      "id": 16,
+      "topic": "Demand",
+      "difficulty": "medium",
+      "question": "Substitute goods are goods that:",
+      "options": {
+        "A": "are unrelated in use",
+        "B": "can replace each other",
+        "C": "have no price",
+        "D": "must be used together"
+      },
+      "correct_answer": "B",
+      "explanation": "Substitutes can replace each other (e.g., tea and coffee, butter and margarine). A rise in price of one increases demand for its substitute."
+    },
+    {
+      "id": 17,
+      "topic": "Supply",
+      "difficulty": "medium",
+      "question": "The law of supply states that, ceteris paribus:",
+      "options": {
+        "A": "supply does not depend on price",
+        "B": "more is supplied as price rises",
+        "C": "more is supplied as price falls",
+        "D": "less is supplied as price rises"
+      },
+      "correct_answer": "B",
+      "explanation": "The law of supply states that there is a direct (positive) relationship between price and quantity supplied — as price rises, producers are willing to supply more."
+    },
+    {
+      "id": 18,
+      "topic": "Supply",
+      "difficulty": "medium",
+      "question": "Which of the following will cause the supply curve to shift to the left?",
+      "options": {
+        "A": "An increase in the number of producers",
+        "B": "A rise in the cost of production",
+        "C": "An improvement in technology",
+        "D": "A fall in the cost of raw materials"
+      },
+      "correct_answer": "B",
+      "explanation": "Higher production costs reduce profitability, causing suppliers to produce less at each price level — shifting the supply curve to the left (decrease in supply)."
+    },
+    {
+      "id": 19,
+      "topic": "Price Mechanism",
+      "difficulty": "medium",
+      "question": "Market equilibrium occurs when:",
+      "options": {
+        "A": "quantity demanded exceeds quantity supplied",
+        "B": "quantity demanded equals quantity supplied",
+        "C": "quantity supplied exceeds quantity demanded",
+        "D": "the government fixes the price of the good"
+      },
+      "correct_answer": "B",
+      "explanation": "Market equilibrium is the price at which quantity demanded equals quantity supplied, so there is no tendency for price to change. It 'clears' the market."
+    },
+    {
+      "id": 20,
+      "topic": "Price Mechanism",
+      "difficulty": "medium",
+      "question": "When the market price is above the equilibrium price, a ______ exists, causing price to fall.",
+      "options": {
+        "A": "deficit",
+        "B": "equilibrium",
+        "C": "surplus",
+        "D": "shortage"
+      },
+      "correct_answer": "C",
+      "explanation": "When price is above equilibrium, quantity supplied exceeds quantity demanded, creating a surplus (excess supply). Producers lower prices to sell excess stock."
+    },
+    {
+      "id": 21,
+      "topic": "Price Mechanism",
+      "difficulty": "medium",
+      "question": "A price ceiling is set:",
+      "options": {
+        "A": "at equilibrium to stabilise the market",
+        "B": "above equilibrium to protect consumers",
+        "C": "above equilibrium to protect producers",
+        "D": "below equilibrium to protect consumers"
+      },
+      "correct_answer": "D",
+      "explanation": "A price ceiling is a maximum price set by government below equilibrium. It makes goods more affordable but leads to shortages (quantity demanded exceeds quantity supplied)."
+    },
+    {
+      "id": 22,
+      "topic": "Price Mechanism",
+      "difficulty": "medium",
+      "question": "A price floor is set:",
+      "options": {
+        "A": "at equilibrium to prevent shortages",
+        "B": "above equilibrium to protect producers",
+        "C": "below equilibrium to create shortages",
+        "D": "below equilibrium to protect consumers"
+      },
+      "correct_answer": "B",
+      "explanation": "A price floor is a minimum price above equilibrium (e.g., minimum wage, agricultural support prices). It guarantees producers a minimum return but leads to surpluses."
+    },
+    {
+      "id": 23,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "Price elasticity of demand (PED) measures the responsiveness of:",
+      "options": {
+        "A": "quantity demanded to a change in price",
+        "B": "quantity demanded to a change in income",
+        "C": "quantity supplied to a change in price",
+        "D": "quantity demanded to more advertising"
+      },
+      "correct_answer": "A",
+      "explanation": "PED = % change in quantity demanded ÷ % change in price. It measures how sensitive consumer demand is to a change in the price of the good."
+    },
+    {
+      "id": 24,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "If the price elasticity of demand (PED) is greater than 1, demand is said to be:",
+      "options": {
+        "A": "perfectly inelastic",
+        "B": "inelastic",
+        "C": "unitary elastic",
+        "D": "elastic"
+      },
+      "correct_answer": "D",
+      "explanation": "When PED > 1, demand is elastic — quantity demanded is highly responsive to price changes. A price increase causes a proportionally larger fall in quantity demanded."
+    },
+    {
+      "id": 25,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "Which of the following goods would have highly INELASTIC demand?",
+      "options": {
+        "A": "Designer handbags",
+        "B": "Insulin for diabetics",
+        "C": "Foreign holidays",
+        "D": "Luxury cars"
+      },
+      "correct_answer": "B",
+      "explanation": "Necessities with few substitutes (like insulin) have inelastic demand — consumers must buy them regardless of price changes. Luxuries tend to have elastic demand."
+    },
+    {
+      "id": 26,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "Income elasticity of demand (YED) for a normal good is:",
+      "options": {
+        "A": "negative",
+        "B": "zero",
+        "C": "positive",
+        "D": "infinite"
+      },
+      "correct_answer": "C",
+      "explanation": "Normal goods have positive YED — as income rises, demand increases. Inferior goods have negative YED — demand falls as income rises."
+    },
+    {
+      "id": 27,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "Cross elasticity of demand (XED) between two substitute goods is:",
+      "options": {
+        "A": "infinite",
+        "B": "positive",
+        "C": "negative",
+        "D": "zero"
+      },
+      "correct_answer": "B",
+      "explanation": "Substitutes have positive XED — a rise in the price of one causes an increase in demand for the other. Complements have negative XED."
+    },
+    {
+      "id": 28,
+      "topic": "Theory of Production",
+      "difficulty": "medium",
+      "question": "The law of diminishing returns states that:",
+      "options": {
+        "A": "total output always rises when more of all the factors are used",
+        "B": "extra output eventually falls as more of a variable factor is used",
+        "C": "costs of production always rise at the same rate as output",
+        "D": "profit always falls when a firm produces more than before"
+      },
+      "correct_answer": "B",
+      "explanation": "As more units of a variable factor are added to a fixed factor, the extra output from each additional unit eventually falls. Total output may still be rising for some time."
+    },
+    {
+      "id": 29,
+      "topic": "Theory of Production",
+      "difficulty": "medium",
+      "question": "The factors of production are:",
+      "options": {
+        "A": "agriculture, industry, services, trade",
+        "B": "raw materials, workers, factories, profit",
+        "C": "land, money, machines, management",
+        "D": "land, labour, capital, enterprise"
+      },
+      "correct_answer": "D",
+      "explanation": "The four factors of production are land (natural resources), labour (human effort), capital (man-made productive resources), and enterprise (entrepreneurship)."
+    },
+    {
+      "id": 30,
+      "topic": "Theory of Production",
+      "difficulty": "medium",
+      "question": "The reward for capital as a factor of production is:",
+      "options": {
+        "A": "Interest",
+        "B": "Rent",
+        "C": "Profit",
+        "D": "Wages"
+      },
+      "correct_answer": "A",
+      "explanation": "Rewards for factors of production: Land → Rent; Labour → Wages/Salary; Capital → Interest; Enterprise → Profit."
+    },
+    {
+      "id": 31,
+      "topic": "Costs of Production",
+      "difficulty": "medium",
+      "question": "Fixed costs are costs that:",
+      "options": {
+        "A": "rise and fall with the level of output",
+        "B": "do not change with output in the short run",
+        "C": "are zero when nothing is produced",
+        "D": "are always greater than variable costs"
+      },
+      "correct_answer": "B",
+      "explanation": "Fixed costs (e.g., rent, insurance, loan repayments) do not vary with output in the short run. They exist even when output is zero."
+    },
+    {
+      "id": 32,
+      "topic": "Costs of Production",
+      "difficulty": "medium",
+      "question": "Variable costs are costs that:",
+      "options": {
+        "A": "change with the level of output",
+        "B": "are fixed in the long run",
+        "C": "consist of wages only",
+        "D": "remain the same at all levels of output"
+      },
+      "correct_answer": "A",
+      "explanation": "Variable costs (e.g., raw materials, wages of hourly workers) increase as output increases and fall to zero when output is zero."
+    },
+    {
+      "id": 33,
+      "topic": "Costs of Production",
+      "difficulty": "medium",
+      "question": "Marginal cost is defined as:",
+      "options": {
+        "A": "the lowest average cost of production",
+        "B": "the sum of fixed cost and variable cost",
+        "C": "total cost divided by total output",
+        "D": "the cost of one extra unit of output"
+      },
+      "correct_answer": "D",
+      "explanation": "Marginal cost (MC) is the additional cost of producing one more unit of output. MC = ΔTC/ΔQ. Profit-maximizing firms produce where MC = MR."
+    },
+    {
+      "id": 34,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "Perfect competition is a market structure characterized by:",
+      "options": {
+        "A": "one seller who controls the whole market",
+        "B": "many buyers and sellers of an identical product",
+        "C": "few sellers and high barriers to the entry of new firms",
+        "D": "advertising and differences in products"
+      },
+      "correct_answer": "B",
+      "explanation": "Perfect competition has: many buyers and sellers, homogeneous (identical) products, perfect information, free entry/exit, and price-taking behavior."
+    },
+    {
+      "id": 35,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "A monopoly exists when:",
+      "options": {
+        "A": "there are two firms in the market",
+        "B": "new firms can enter the market freely",
+        "C": "all the firms sell identical products",
+        "D": "there is only one seller of a good"
+      },
+      "correct_answer": "D",
+      "explanation": "A monopoly is a market with one seller who controls supply of a unique product. High barriers to entry prevent competitors from entering."
+    },
+    {
+      "id": 36,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "An oligopoly is a market structure dominated by:",
+      "options": {
+        "A": "one large firm",
+        "B": "many small firms",
+        "C": "a few large firms",
+        "D": "exactly two firms"
+      },
+      "correct_answer": "C",
+      "explanation": "An oligopoly has a few dominant firms (e.g., Nigerian telecommunications — MTN, Airtel, Glo). Firms are interdependent and may collude or compete aggressively."
+    },
+    {
+      "id": 37,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "Price discrimination occurs when a firm:",
+      "options": {
+        "A": "fixes its price by adding up its costs",
+        "B": "lowers its price to attract more buyers",
+        "C": "charges every customer the same price",
+        "D": "sells the same good at different prices"
+      },
+      "correct_answer": "D",
+      "explanation": "Price discrimination is when a seller charges different prices to different consumers for the same good or service (e.g., senior citizen discounts, first/economy class airfares)."
+    },
+    {
+      "id": 38,
+      "topic": "National Income",
+      "difficulty": "medium",
+      "question": "Gross Domestic Product (GDP) measures:",
+      "options": {
+        "A": "the value of final goods and services produced in a country",
+        "B": "the difference between the exports and imports of a country",
+        "C": "the income earned by citizens living in other countries",
+        "D": "the total amount spent by a government in a financial year"
+      },
+      "correct_answer": "A",
+      "explanation": "GDP measures the total monetary value of all final goods and services produced within a country's borders in a specific time period (usually one year)."
+    },
+    {
+      "id": 39,
+      "topic": "National Income",
+      "difficulty": "medium",
+      "question": "The expenditure approach to measuring GDP uses the formula:",
+      "options": {
+        "A": "GDP = Wages + Rent + Interest + Profit",
+        "B": "GDP = NNP + Depreciation",
+        "C": "GDP = C + I + G + (X – M)",
+        "D": "GDP = Total Revenue – Total Cost"
+      },
+      "correct_answer": "C",
+      "explanation": "Expenditure approach: GDP = C (consumption) + I (investment) + G (government spending) + (X – M) (net exports = exports minus imports)."
+    },
+    {
+      "id": 40,
+      "topic": "National Income",
+      "difficulty": "medium",
+      "question": "Gross National Product (GNP) differs from GDP in that GNP:",
+      "options": {
+        "A": "measures agricultural output only",
+        "B": "is always smaller than GDP",
+        "C": "leaves out government spending",
+        "D": "includes citizens' income from abroad"
+      },
+      "correct_answer": "D",
+      "explanation": "GNP = GDP + Net Factor Income from Abroad. GNP counts production by a country's citizens/firms regardless of location; GDP counts production within a country's borders."
+    },
+    {
+      "id": 41,
+      "topic": "National Income",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT included in GDP calculations?",
+      "options": {
+        "A": "Government purchase of goods",
+        "B": "Private business investment",
+        "C": "Sale of second-hand cars",
+        "D": "Consumer spending on services"
+      },
+      "correct_answer": "C",
+      "explanation": "GDP counts only current production of final goods and services. Second-hand sales involve goods already counted in previous GDP; adding them again would cause double counting."
+    },
+    {
+      "id": 42,
+      "topic": "National Income",
+      "difficulty": "medium",
+      "question": "Per capita income is calculated as:",
+      "options": {
+        "A": "Total exports ÷ Total imports",
+        "B": "GDP ÷ Government expenditure",
+        "C": "Total national income ÷ Population",
+        "D": "Total income × Population"
+      },
+      "correct_answer": "C",
+      "explanation": "Per capita income = National Income ÷ Population. It represents average income per person and is used as a rough indicator of living standards."
+    },
+    {
+      "id": 43,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "The primary functions of money include all of the following EXCEPT:",
+      "options": {
+        "A": "Source of profit for banks",
+        "B": "Store of value",
+        "C": "Unit of account",
+        "D": "Medium of exchange for goods"
+      },
+      "correct_answer": "A",
+      "explanation": "The four primary functions of money are: medium of exchange, store of value, unit of account (measure of value), and standard of deferred payment."
+    },
+    {
+      "id": 44,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "Inflation is defined as:",
+      "options": {
+        "A": "an increase in the value of a currency",
+        "B": "a general increase in the production of goods",
+        "C": "a continuous rise in the general price level",
+        "D": "a sudden fall in the level of unemployment"
+      },
+      "correct_answer": "C",
+      "explanation": "Inflation is a sustained rise in the general price level over time, resulting in a fall in the purchasing power of money."
+    },
+    {
+      "id": 45,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "Demand-pull inflation is caused by:",
+      "options": {
+        "A": "too much money chasing too few goods",
+        "B": "a fall in the supply of raw materials",
+        "C": "an increase in the wages of workers",
+        "D": "a rise in the price of imported goods"
+      },
+      "correct_answer": "A",
+      "explanation": "Demand-pull inflation occurs when aggregate demand exceeds aggregate supply — 'too much money chasing too few goods.' It often occurs in boom periods."
+    },
+    {
+      "id": 46,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "Cost-push inflation is caused by:",
+      "options": {
+        "A": "excess spending by consumers",
+        "B": "increases in wages and raw material prices",
+        "C": "falling interest rates on bank loans",
+        "D": "a reduction in taxes by the government"
+      },
+      "correct_answer": "B",
+      "explanation": "Cost-push inflation occurs when rising input costs (wages, energy, raw materials) increase production costs, which firms pass on as higher prices."
+    },
+    {
+      "id": 47,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "The Central Bank of Nigeria (CBN) is responsible for all of the following EXCEPT:",
+      "options": {
+        "A": "issuing the national currency",
+        "B": "acting as banker to the government",
+        "C": "collecting income tax",
+        "D": "managing monetary policy"
+      },
+      "correct_answer": "C",
+      "explanation": "The CBN issues currency, manages monetary policy, supervises commercial banks, manages foreign reserves, and acts as banker to the government. Tax collection is the responsibility of FIRS."
+    },
+    {
+      "id": 48,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "The cash reserve ratio (CRR) is:",
+      "options": {
+        "A": "ratio of a country's exports to its imports",
+        "B": "interest charged on loans to commercial banks",
+        "C": "share of deposits kept with the central bank",
+        "D": "budget deficit as a share of national income"
+      },
+      "correct_answer": "C",
+      "explanation": "The CRR is a monetary policy tool — the minimum fraction of deposits commercial banks must hold as reserves with the central bank, reducing the money available for lending."
+    },
+    {
+      "id": 49,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "Open market operations (OMO) refer to the central bank's:",
+      "options": {
+        "A": "printing and distribution of new notes",
+        "B": "fixing of the exchange rate for the naira",
+        "C": "inspection of the accounts of commercial banks",
+        "D": "buying and selling of government securities"
+      },
+      "correct_answer": "D",
+      "explanation": "OMO involves the central bank buying or selling government bonds. Buying bonds injects money into the economy (expansionary); selling bonds withdraws money (contractionary)."
+    },
+    {
+      "id": 50,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "The Monetary Policy Rate (MPR) is:",
+      "options": {
+        "A": "the interest paid to customers on savings accounts",
+        "B": "the rate at which taxes are collected",
+        "C": "the rate at which prices are expected to rise",
+        "D": "the rate that guides other interest rates"
+      },
+      "correct_answer": "D",
+      "explanation": "The MPR (or discount rate) is the interest rate at which the central bank lends to commercial banks. It is the key policy rate that influences interest rates throughout the economy."
+    },
+    {
+      "id": 51,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "Commercial banks create money through:",
+      "options": {
+        "A": "collecting taxes for government",
+        "B": "printing notes and minting coins",
+        "C": "granting loans out of deposits",
+        "D": "investing in the stock market"
+      },
+      "correct_answer": "C",
+      "explanation": "Commercial banks create credit (money) by accepting deposits and lending out a fraction (keeping reserves). This multiple deposit expansion (money multiplier) creates new money."
+    },
+    {
+      "id": 52,
+      "topic": "Public Finance",
+      "difficulty": "medium",
+      "question": "A budget deficit occurs when:",
+      "options": {
+        "A": "revenue is equal to expenditure",
+        "B": "expenditure is greater than revenue",
+        "C": "exports are greater than imports",
+        "D": "revenue is greater than expenditure"
+      },
+      "correct_answer": "B",
+      "explanation": "A budget deficit occurs when government spending exceeds its revenue in a given period. The deficit is financed by borrowing."
+    },
+    {
+      "id": 53,
+      "topic": "Public Finance",
+      "difficulty": "medium",
+      "question": "A progressive tax system is one in which:",
+      "options": {
+        "A": "everyone pays the same amount of tax",
+        "B": "only the goods people buy are taxed",
+        "C": "the rate of tax rises with income",
+        "D": "the rate of tax falls as income rises"
+      },
+      "correct_answer": "C",
+      "explanation": "A progressive tax takes a larger percentage from higher incomes (e.g., income tax with rising bands). It is designed to reduce income inequality."
+    },
+    {
+      "id": 54,
+      "topic": "Public Finance",
+      "difficulty": "medium",
+      "question": "A regressive tax is one where:",
+      "options": {
+        "A": "low earners pay a higher share of their income",
+        "B": "everyone pays the same share of income",
+        "C": "high earners pay a higher share of their income",
+        "D": "only the wealthy are required to pay"
+      },
+      "correct_answer": "A",
+      "explanation": "A regressive tax takes a higher proportion from lower incomes (e.g., VAT on basic goods) because lower earners spend a higher share of income on consumption."
+    },
+    {
+      "id": 55,
+      "topic": "Public Finance",
+      "difficulty": "medium",
+      "question": "Value Added Tax (VAT) is an example of a:",
+      "options": {
+        "A": "progressive tax",
+        "B": "direct tax",
+        "C": "indirect tax",
+        "D": "proportional tax"
+      },
+      "correct_answer": "C",
+      "explanation": "VAT is an indirect tax levied on goods and services at each stage of production/distribution. It is collected by businesses on behalf of the government."
+    },
+    {
+      "id": 56,
+      "topic": "Public Finance",
+      "difficulty": "medium",
+      "question": "Fiscal policy refers to the use of:",
+      "options": {
+        "A": "the rate of foreign exchange",
+        "B": "tariffs and import quotas",
+        "C": "government spending and taxation",
+        "D": "interest rates and money supply"
+      },
+      "correct_answer": "C",
+      "explanation": "Fiscal policy uses government spending and taxation to influence aggregate demand, economic growth, employment, and inflation."
+    },
+    {
+      "id": 57,
+      "topic": "Public Finance",
+      "difficulty": "medium",
+      "question": "Monetary policy refers to the use of:",
+      "options": {
+        "A": "interest rates and money supply",
+        "B": "tariffs and import quotas",
+        "C": "controls on foreign exchange",
+        "D": "government spending and taxation"
+      },
+      "correct_answer": "A",
+      "explanation": "Monetary policy involves the central bank using interest rates, money supply, and reserve requirements to control inflation and support economic stability."
+    },
+    {
+      "id": 58,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "The theory of comparative advantage states that countries should specialize in producing goods:",
+      "options": {
+        "A": "at the highest money cost",
+        "B": "at the lowest opportunity cost",
+        "C": "that other countries cannot produce",
+        "D": "that are most expensive to produce"
+      },
+      "correct_answer": "B",
+      "explanation": "David Ricardo's comparative advantage: a country should specialize in goods where its opportunity cost is lowest relative to other countries, even if it is less efficient at producing everything."
+    },
+    {
+      "id": 59,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "The balance of trade is the difference between:",
+      "options": {
+        "A": "money supply and money demand",
+        "B": "exports and imports of goods",
+        "C": "gross and net national product",
+        "D": "government revenue and expenditure"
+      },
+      "correct_answer": "B",
+      "explanation": "The balance of trade (visible trade balance) = Exports of goods – Imports of goods. A positive balance is a trade surplus; negative is a trade deficit."
+    },
+    {
+      "id": 60,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "The balance of payments records:",
+      "options": {
+        "A": "the investments made in a country by foreigners only",
+        "B": "the yearly revenue and expenditure of a government",
+        "C": "a country's imports and exports of goods only",
+        "D": "all transactions between a country and the rest of the world"
+      },
+      "correct_answer": "D",
+      "explanation": "The balance of payments (BOP) is a comprehensive record of all economic transactions between residents of a country and the rest of the world over a period."
+    },
+    {
+      "id": 61,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "A tariff is:",
+      "options": {
+        "A": "a limit on the quantity of imports",
+        "B": "a payment made to exporters",
+        "C": "a tax on imported goods",
+        "D": "a ban on certain imports"
+      },
+      "correct_answer": "C",
+      "explanation": "A tariff is a tax on imports (sometimes exports). It raises the price of imported goods, making domestic goods more competitive and generating government revenue."
+    },
+    {
+      "id": 62,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "An import quota is:",
+      "options": {
+        "A": "a payment made to domestic producers",
+        "B": "a tax on goods that are coming into a country",
+        "C": "a complete ban on all foreign goods",
+        "D": "a limit on the quantity of a good imported"
+      },
+      "correct_answer": "D",
+      "explanation": "An import quota restricts the quantity of a good that can be imported into a country in a given period, protecting domestic industries from foreign competition."
+    },
+    {
+      "id": 63,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "Exchange rate is the price at which:",
+      "options": {
+        "A": "government bonds are sold to the public",
+        "B": "goods are sold in the domestic market",
+        "C": "the central bank lends to other banks",
+        "D": "one currency is exchanged for another"
+      },
+      "correct_answer": "D",
+      "explanation": "The exchange rate is the rate at which one currency converts to another. For example, if ₦1,500 = $1, that is the naira/dollar exchange rate."
+    },
+    {
+      "id": 64,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "When a country's currency depreciates, its exports become:",
+      "options": {
+        "A": "cheaper to foreign buyers",
+        "B": "dearer to foreign buyers",
+        "C": "heavily taxed abroad",
+        "D": "fewer in variety"
+      },
+      "correct_answer": "A",
+      "explanation": "Currency depreciation makes exports cheaper for foreign buyers (they need less of their currency to buy the same goods), potentially boosting export volumes."
+    },
+    {
+      "id": 65,
+      "topic": "Development Economics",
+      "difficulty": "medium",
+      "question": "Economic development differs from economic growth in that economic development:",
+      "options": {
+        "A": "is concerned only with industries",
+        "B": "includes improvements in living standards",
+        "C": "refers only to an increase in output",
+        "D": "is measured by the growth of exports"
+      },
+      "correct_answer": "B",
+      "explanation": "Economic growth is an increase in real GDP/output. Economic development is a broader concept including improvements in quality of life, reduced poverty, better health, education, and equity."
+    },
+    {
+      "id": 66,
+      "topic": "Development Economics",
+      "difficulty": "medium",
+      "question": "The Human Development Index (HDI) measures development using:",
+      "options": {
+        "A": "literacy, population and employment",
+        "B": "life expectancy, education and income",
+        "C": "military strength, technology and trade",
+        "D": "national income, exports and savings"
+      },
+      "correct_answer": "B",
+      "explanation": "The HDI (UNDP) combines three dimensions: health (life expectancy), education (mean/expected years of schooling), and standard of living (GNI per capita)."
+    },
+    {
+      "id": 67,
+      "topic": "Development Economics",
+      "difficulty": "medium",
+      "question": "Subsistence farming is characterized by:",
+      "options": {
+        "A": "producing on a large scale for export",
+        "B": "growing food mainly for the farmer's family",
+        "C": "using modern machines on large farms",
+        "D": "growing cash crops for the world market"
+      },
+      "correct_answer": "B",
+      "explanation": "Subsistence farming involves producing just enough food for the farmer and their family, with little or no surplus for commercial sale. It dominates in many developing countries."
+    },
+    {
+      "id": 68,
+      "topic": "Development Economics",
+      "difficulty": "medium",
+      "question": "Foreign direct investment (FDI) refers to:",
+      "options": {
+        "A": "setting up or buying businesses in another country",
+        "B": "giving relief materials to a foreign country",
+        "C": "exchanging one currency for another in a bank",
+        "D": "lending money to the government of another country"
+      },
+      "correct_answer": "A",
+      "explanation": "FDI involves a firm or individual in one country establishing or acquiring business operations (factories, companies) in another country, representing long-term productive investment."
+    },
+    {
+      "id": 69,
+      "topic": "Labour Market",
+      "difficulty": "medium",
+      "question": "Unemployment rate is calculated as:",
+      "options": {
+        "A": "(Unemployed / Total population) × 100",
+        "B": "(Unemployed / Labour force) × 100",
+        "C": "(Labour force / Total population) × 100",
+        "D": "(Employed / Labour force) × 100"
+      },
+      "correct_answer": "B",
+      "explanation": "Unemployment rate = (Number unemployed ÷ Labour force) × 100. The labour force includes both employed and unemployed people actively seeking work."
+    },
+    {
+      "id": 70,
+      "topic": "Labour Market",
+      "difficulty": "medium",
+      "question": "Frictional unemployment occurs when:",
+      "options": {
+        "A": "an industry declines permanently",
+        "B": "demand falls after a festive season",
+        "C": "workers are moving between jobs",
+        "D": "firms dismiss workers in a recession"
+      },
+      "correct_answer": "C",
+      "explanation": "Frictional unemployment is short-term unemployment resulting from the time it takes workers to find new jobs or move between jobs. It is considered a natural part of a dynamic economy."
+    },
+    {
+      "id": 71,
+      "topic": "Labour Market",
+      "difficulty": "medium",
+      "question": "Structural unemployment is caused by:",
+      "options": {
+        "A": "workers searching for better jobs",
+        "B": "changes in the weather during the year",
+        "C": "workers' skills not matching available jobs",
+        "D": "a general fall in spending"
+      },
+      "correct_answer": "C",
+      "explanation": "Structural unemployment arises from changes in the structure of the economy (technology, shifting industries) that make some workers' skills obsolete, requiring retraining."
+    },
+    {
+      "id": 72,
+      "topic": "Labour Market",
+      "difficulty": "medium",
+      "question": "The minimum wage is an example of a:",
+      "options": {
+        "A": "equilibrium wage",
+        "B": "price floor",
+        "C": "price ceiling",
+        "D": "market-determined wage"
+      },
+      "correct_answer": "B",
+      "explanation": "A minimum wage is a price floor set above the market equilibrium wage. It ensures workers receive at least a minimum income but may cause unemployment if set too high."
+    },
+    {
+      "id": 73,
+      "topic": "Population",
+      "difficulty": "medium",
+      "question": "The Malthusian theory of population states that:",
+      "options": {
+        "A": "population grows faster than food supply",
+        "B": "population growth raises everyone's income",
+        "C": "food supply grows faster than population",
+        "D": "population and food supply grow equally"
+      },
+      "correct_answer": "A",
+      "explanation": "Thomas Malthus argued that population grows geometrically (1,2,4,8...) while food supply grows arithmetically (1,2,3,4...), leading to poverty and misery as population outstrips food."
+    },
+    {
+      "id": 74,
+      "topic": "Population",
+      "difficulty": "medium",
+      "question": "An optimum population is the population that:",
+      "options": {
+        "A": "is the smallest a country can have",
+        "B": "is the largest a country can feed",
+        "C": "leaves nobody without a job",
+        "D": "gives the highest output per head"
+      },
+      "correct_answer": "D",
+      "explanation": "Optimum population is the size that, combined with the country's resources and technology, yields the highest output per person (maximum productivity per capita)."
+    },
+    {
+      "id": 75,
+      "topic": "Population",
+      "difficulty": "medium",
+      "question": "Overpopulation means that a country's population:",
+      "options": {
+        "A": "is growing faster than its neighbours'",
+        "B": "is too small for its resources",
+        "C": "is exactly equal to the optimum",
+        "D": "is too large for its resources"
+      },
+      "correct_answer": "D",
+      "explanation": "A country is overpopulated if its population exceeds the optimum — additional population reduces output per head because resources are stretched beyond optimal use."
+    },
+    {
+      "id": 76,
+      "topic": "Population",
+      "difficulty": "medium",
+      "question": "The dependency ratio measures the proportion of:",
+      "options": {
+        "A": "dependants to the working-age population",
+        "B": "unemployed workers to employed workers",
+        "C": "literate people to illiterate people",
+        "D": "rural dwellers to urban dwellers"
+      },
+      "correct_answer": "A",
+      "explanation": "The dependency ratio = (Population under 15 + Population over 65) ÷ Working-age population (15-64). A high ratio means more people depend on each working-age person."
+    },
+    {
+      "id": 77,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "The agricultural sector in Nigeria is important because it:",
+      "options": {
+        "A": "makes use of modern machines on every farm",
+        "B": "employs many people and supplies food",
+        "C": "is the only source of foreign exchange",
+        "D": "provides most of the government's revenue"
+      },
+      "correct_answer": "B",
+      "explanation": "Agriculture remains crucial in Nigeria, employing over 70% of the rural labour force, providing food security, supplying raw materials to industry, and generating export earnings."
+    },
+    {
+      "id": 78,
+      "topic": "Poverty",
+      "difficulty": "medium",
+      "question": "Absolute poverty is defined as:",
+      "options": {
+        "A": "income lower than that of last year",
+        "B": "income below the national average",
+        "C": "inability to buy luxury goods",
+        "D": "lack of the basic needs of life"
+      },
+      "correct_answer": "D",
+      "explanation": "Absolute poverty means lacking sufficient resources to meet basic human needs. The World Bank uses $2.15/day as the international extreme poverty line."
+    },
+    {
+      "id": 79,
+      "topic": "Poverty",
+      "difficulty": "medium",
+      "question": "Relative poverty is defined as:",
+      "options": {
+        "A": "having no income of any kind",
+        "B": "being unable to afford luxury goods",
+        "C": "having much less than others in the society",
+        "D": "lacking the food and shelter needed to stay alive"
+      },
+      "correct_answer": "C",
+      "explanation": "Relative poverty measures poverty in relation to the living standards in a society — being significantly poorer than the average or median income level."
+    },
+    {
+      "id": 80,
+      "topic": "Economic Planning",
+      "difficulty": "medium",
+      "question": "The Nigerian National Development Plan that was associated with the post-civil war reconstruction period was:",
+      "options": {
+        "A": "Second Plan (1970-74)",
+        "B": "First Plan (1962-68)",
+        "C": "Third Plan (1975-80)",
+        "D": "Fourth Plan (1981-85)"
+      },
+      "correct_answer": "A",
+      "explanation": "The Second National Development Plan (1970-1974) focused on post-civil war reconstruction under Gowon's government, emphasizing unity and infrastructure rebuilding."
+    },
+    {
+      "id": 81,
+      "topic": "Privatization",
+      "difficulty": "medium",
+      "question": "Privatization refers to the process of:",
+      "options": {
+        "A": "setting up new state-owned enterprises",
+        "B": "taking over companies owned by foreigners",
+        "C": "selling state enterprises to private owners",
+        "D": "placing limits on private businesses"
+      },
+      "correct_answer": "C",
+      "explanation": "Privatization transfers government-owned enterprises to private ownership, aiming to improve efficiency, reduce government burden, and introduce market competition."
+    },
+    {
+      "id": 82,
+      "topic": "Privatization",
+      "difficulty": "medium",
+      "question": "Nationalization is the process of:",
+      "options": {
+        "A": "the removal of controls from an industry",
+        "B": "the sale of state assets to private investors",
+        "C": "the setting up of firms by foreign investors",
+        "D": "the takeover of private firms by the state"
+      },
+      "correct_answer": "D",
+      "explanation": "Nationalization involves government acquisition of private businesses, usually in strategic sectors. It is the opposite of privatization."
+    },
+    {
+      "id": 83,
+      "topic": "Consumer Theory",
+      "difficulty": "medium",
+      "question": "The law of diminishing marginal utility states that:",
+      "options": {
+        "A": "consumers always prefer more of a good to less",
+        "B": "each extra unit consumed gives less satisfaction",
+        "C": "satisfaction rises at the same rate as consumption",
+        "D": "total satisfaction falls with every unit consumed"
+      },
+      "correct_answer": "B",
+      "explanation": "Diminishing marginal utility: each successive unit of a good consumed gives less additional satisfaction (utility) than the previous unit."
+    },
+    {
+      "id": 84,
+      "topic": "Consumer Theory",
+      "difficulty": "medium",
+      "question": "A consumer is in equilibrium when:",
+      "options": {
+        "A": "total utility is at its lowest level",
+        "B": "all income has been saved",
+        "C": "the last naira spent on each good gives equal utility",
+        "D": "all income is spent on the good with the lowest price"
+      },
+      "correct_answer": "C",
+      "explanation": "Consumer equilibrium (equimarginal principle): utility is maximized when MU of good A/Price A = MU of good B/Price B = ... for all goods purchased."
+    },
+    {
+      "id": 85,
+      "topic": "Wages",
+      "difficulty": "medium",
+      "question": "Real wages differ from nominal wages in that real wages:",
+      "options": {
+        "A": "are always higher than nominal wages",
+        "B": "consist of payments made in cash only",
+        "C": "show the purchasing power of money wages",
+        "D": "are fixed by the government every year"
+      },
+      "correct_answer": "C",
+      "explanation": "Real wages adjust nominal (money) wages for inflation to show the actual purchasing power. Real wage = Nominal wage ÷ Price index × 100."
+    },
+    {
+      "id": 86,
+      "topic": "Interest",
+      "difficulty": "medium",
+      "question": "The liquidity preference theory of interest, propounded by Keynes, states that the interest rate is determined by:",
+      "options": {
+        "A": "level of savings and investment",
+        "B": "demand for and supply of money",
+        "C": "decision of commercial banks",
+        "D": "rate of inflation in the country"
+      },
+      "correct_answer": "B",
+      "explanation": "Keynes' liquidity preference theory: the interest rate is determined by the demand for money (liquidity preference) and the supply of money set by the central bank."
+    },
+    {
+      "id": 87,
+      "topic": "Rent",
+      "difficulty": "medium",
+      "question": "Economic rent is defined as:",
+      "options": {
+        "A": "interest paid on money borrowed from a bank",
+        "B": "payment to a factor above its transfer earnings",
+        "C": "payment made to workers for extra hours",
+        "D": "payment made for living in a house or flat"
+      },
+      "correct_answer": "B",
+      "explanation": "Economic rent is a surplus payment to any factor of production above its opportunity cost (transfer earnings). It was originally applied to land by Ricardo."
+    },
+    {
+      "id": 88,
+      "topic": "Entrepreneurship",
+      "difficulty": "medium",
+      "question": "An entrepreneur is a person who:",
+      "options": {
+        "A": "owns land and collects rent",
+        "B": "lends money in return for interest",
+        "C": "provides labour in return for wages",
+        "D": "organises production and bears risks"
+      },
+      "correct_answer": "D",
+      "explanation": "An entrepreneur organizes land, labour, and capital in productive activity, bears the financial risk of the business, and receives profit as the reward for risk-taking."
+    },
+    {
+      "id": 89,
+      "topic": "Market Failure",
+      "difficulty": "medium",
+      "question": "A public good is characterised by:",
+      "options": {
+        "A": "a high price and a limited supply",
+        "B": "use by one person not reducing use by others",
+        "C": "production by private firms only",
+        "D": "demand that changes greatly when the price changes"
+      },
+      "correct_answer": "B",
+      "explanation": "Public goods are non-excludable (cannot prevent people from consuming them) and non-rival (one person's consumption doesn't reduce others'). Examples: national defence, street lights."
+    },
+    {
+      "id": 90,
+      "topic": "Market Failure",
+      "difficulty": "medium",
+      "question": "An externality occurs when:",
+      "options": {
+        "A": "earns a firm more than normal profit",
+        "B": "leads to more imports than exports",
+        "C": "is controlled by the government",
+        "D": "affects people outside the transaction"
+      },
+      "correct_answer": "D",
+      "explanation": "An externality is a cost or benefit imposed on third parties not party to the transaction. Pollution is a negative externality; education benefits are positive externalities."
+    },
+    {
+      "id": 91,
+      "topic": "Market Failure",
+      "difficulty": "medium",
+      "question": "The free rider problem occurs when:",
+      "options": {
+        "A": "consumers pay more than a good is worth",
+        "B": "workers use public transport to their offices",
+        "C": "people enjoy a public good without paying for it",
+        "D": "firms without competitors charge high prices"
+      },
+      "correct_answer": "C",
+      "explanation": "The free rider problem arises with public goods — since people cannot be excluded from using them, individuals have an incentive to consume without paying, leading to underprovision."
+    },
+    {
+      "id": 92,
+      "topic": "Economic Integration",
+      "difficulty": "medium",
+      "question": "A customs union differs from a free trade area in that a customs union also has:",
+      "options": {
+        "A": "a common external tariff",
+        "B": "a common currency",
+        "C": "a common parliament",
+        "D": "a common army"
+      },
+      "correct_answer": "A",
+      "explanation": "A customs union eliminates tariffs between members AND adopts a common external tariff against non-members. A free trade area only eliminates internal tariffs."
+    },
+    {
+      "id": 93,
+      "topic": "Economic Integration",
+      "difficulty": "medium",
+      "question": "ECOWAS was established primarily to:",
+      "options": {
+        "A": "promote economic integration in West Africa",
+        "B": "share foreign aid among African states",
+        "C": "create a common army for West Africa",
+        "D": "settle boundary disputes in Africa"
+      },
+      "correct_answer": "A",
+      "explanation": "ECOWAS (1975) aims to promote economic cooperation, integration, and development among West African states through free movement of goods, people, and services."
+    },
+    {
+      "id": 94,
+      "topic": "National Income",
+      "difficulty": "medium",
+      "question": "The multiplier effect in economics means that:",
+      "options": {
+        "A": "prices always rise faster than incomes",
+        "B": "a rise in spending raises income by a larger amount",
+        "C": "government debt increases every year",
+        "D": "a tax reduces income by exactly the same amount"
+      },
+      "correct_answer": "B",
+      "explanation": "The Keynesian multiplier: an initial increase in spending (injection) leads to a larger overall increase in national income as money circulates through the economy."
+    },
+    {
+      "id": 95,
+      "topic": "National Income",
+      "difficulty": "medium",
+      "question": "The marginal propensity to consume (MPC) is defined as:",
+      "options": {
+        "A": "total consumption divided by total income",
+        "B": "share of total income that is saved",
+        "C": "rate at which prices rise with income",
+        "D": "share of extra income that is spent"
+      },
+      "correct_answer": "D",
+      "explanation": "MPC = ΔC/ΔY — the change in consumption due to a change in income. If MPC = 0.8, 80 kobo of each additional naira of income is spent on consumption."
+    },
+    {
+      "id": 96,
+      "topic": "Capital and Investment",
+      "difficulty": "medium",
+      "question": "Capital formation (investment) in economics refers to:",
+      "options": {
+        "A": "additions to the stock of machines and buildings",
+        "B": "money raised by the government through taxes",
+        "C": "shares bought and sold on the stock exchange",
+        "D": "deposits kept by customers in commercial banks"
+      },
+      "correct_answer": "A",
+      "explanation": "Capital formation is the addition to a country's stock of physical capital — factories, machinery, roads, schools. It is essential for long-run economic growth."
+    },
+    {
+      "id": 97,
+      "topic": "Business Organisation",
+      "difficulty": "medium",
+      "question": "A cooperative society is an enterprise owned and operated by:",
+      "options": {
+        "A": "foreign investors",
+        "B": "one entrepreneur",
+        "C": "the government",
+        "D": "its members"
+      },
+      "correct_answer": "D",
+      "explanation": "A cooperative is a member-owned organization where members pool resources, work together, and share benefits/surpluses. Examples include consumer cooperatives and agricultural cooperatives."
+    },
+    {
+      "id": 98,
+      "topic": "Business Organisation",
+      "difficulty": "medium",
+      "question": "A sole proprietorship is a business owned and managed by:",
+      "options": {
+        "A": "one individual",
+        "B": "partners",
+        "C": "shareholders",
+        "D": "the government"
+      },
+      "correct_answer": "A",
+      "explanation": "A sole proprietorship (sole trader) is owned and run by one person who has unlimited liability, keeps all profits, but also bears all losses and debts personally."
+    },
+    {
+      "id": 99,
+      "topic": "Business Organisation",
+      "difficulty": "medium",
+      "question": "Limited liability in a public limited company means that:",
+      "options": {
+        "A": "the profits of the company are fixed by law",
+        "B": "the company may owe only a fixed amount",
+        "C": "shareholders can lose only what they invested",
+        "D": "only a few people may buy shares"
+      },
+      "correct_answer": "C",
+      "explanation": "Limited liability protects shareholders — they can only lose the amount they invested in shares and cannot be required to pay company debts from personal assets."
+    },
+    {
+      "id": 100,
+      "topic": "Business Organisation",
+      "difficulty": "medium",
+      "question": "Economies of scale are reductions in average costs that occur when:",
+      "options": {
+        "A": "a firm reduces its level of output",
+        "B": "the prices of raw materials fall",
+        "C": "the government pays part of a firm's costs",
+        "D": "a firm increases its scale of production"
+      },
+      "correct_answer": "D",
+      "explanation": "Economies of scale are cost advantages that arise as a firm increases its scale of production — e.g., bulk buying discounts, specialization of labour, spreading fixed costs."
+    },
+    {
+      "id": 101,
+      "topic": "Nigerian Economy",
+      "difficulty": "medium",
+      "question": "The Nigerian economy is best classified as:",
+      "options": {
+        "A": "a planned command economy",
+        "B": "a purely capitalist economy",
+        "C": "a subsistence economy",
+        "D": "a mixed economy"
+      },
+      "correct_answer": "D",
+      "explanation": "Nigeria operates a mixed economy where private enterprise exists alongside significant government involvement in key sectors like oil, communications, and utilities."
+    },
+    {
+      "id": 102,
+      "topic": "Nigerian Economy",
+      "difficulty": "medium",
+      "question": "The Nigerian economy is most dependent on which sector for government revenue?",
+      "options": {
+        "A": "Manufacturing",
+        "B": "Agriculture",
+        "C": "Tourism",
+        "D": "Oil and gas"
+      },
+      "correct_answer": "D",
+      "explanation": "Nigeria's government revenue depends heavily on oil and gas receipts (crude oil sales, petroleum profit tax), making the economy vulnerable to oil price fluctuations."
+    },
+    {
+      "id": 103,
+      "topic": "Nigerian Economy",
+      "difficulty": "medium",
+      "question": "The body that regulates upstream petroleum operations in Nigeria is the:",
+      "options": {
+        "A": "Central Bank of Nigeria",
+        "B": "Nigerian Upstream Petroleum Regulatory Commission",
+        "C": "Nigerian Electricity Regulatory Commission",
+        "D": "National Planning Commission"
+      },
+      "correct_answer": "B",
+      "explanation": "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) was created by the Petroleum Industry Act of 2021 to regulate upstream petroleum operations."
+    },
+    {
+      "id": 104,
+      "topic": "Economic Growth",
+      "difficulty": "medium",
+      "question": "Economic growth is measured by changes in:",
+      "options": {
+        "A": "population size",
+        "B": "share prices",
+        "C": "real GDP",
+        "D": "nominal wages"
+      },
+      "correct_answer": "C",
+      "explanation": "Economic growth is the increase in real GDP (nominal GDP adjusted for inflation) over time. Real GDP growth indicates an actual increase in the economy's output."
+    },
+    {
+      "id": 105,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "Price elasticity of supply (PES) measures the responsiveness of:",
+      "options": {
+        "A": "quantity supplied to a change in income",
+        "B": "quantity demanded to a change in price",
+        "C": "producers' profit to a change in cost",
+        "D": "quantity supplied to a change in price"
+      },
+      "correct_answer": "D",
+      "explanation": "PES = % change in quantity supplied ÷ % change in price. It measures the responsiveness of producers to price changes."
+    },
+    {
+      "id": 106,
+      "topic": "Elasticity",
+      "difficulty": "medium",
+      "question": "Which of the following would make supply MORE elastic?",
+      "options": {
+        "A": "A shorter time for producers to respond",
+        "B": "Goods that are difficult to store",
+        "C": "Highly specialised production processes",
+        "D": "Unused production capacity"
+      },
+      "correct_answer": "D",
+      "explanation": "Supply is more elastic when firms can easily increase production — spare capacity, readily available inputs, and simple production processes all increase supply elasticity."
+    },
+    {
+      "id": 107,
+      "topic": "Taxation",
+      "difficulty": "medium",
+      "question": "A proportional tax system is one in which:",
+      "options": {
+        "A": "everyone pays the same amount of money",
+        "B": "the percentage paid falls as income rises",
+        "C": "everyone pays the same percentage of income",
+        "D": "the percentage paid rises with income"
+      },
+      "correct_answer": "C",
+      "explanation": "A proportional (flat) tax charges the same percentage rate to all income levels. For example, a 20% flat income tax — everyone pays 20% regardless of income."
+    },
+    {
+      "id": 108,
+      "topic": "Taxation",
+      "difficulty": "medium",
+      "question": "Which of the following is a direct tax?",
+      "options": {
+        "A": "Personal income tax",
+        "B": "Customs duty",
+        "C": "Value Added Tax (VAT)",
+        "D": "Excise duty"
+      },
+      "correct_answer": "A",
+      "explanation": "Direct taxes are levied directly on income or wealth and cannot be passed to others (e.g., income tax, company tax, capital gains tax). Indirect taxes are on goods/services."
+    },
+    {
+      "id": 109,
+      "topic": "Inflation",
+      "difficulty": "medium",
+      "question": "Hyperinflation refers to:",
+      "options": {
+        "A": "a yearly price rise of about 5%",
+        "B": "a rise in the prices of farm produce only",
+        "C": "a continuous fall in prices",
+        "D": "an extremely rapid rise in prices"
+      },
+      "correct_answer": "D",
+      "explanation": "Hyperinflation is extremely high and typically accelerating inflation (often defined as >50% per month), causing money to lose value so rapidly that it becomes nearly worthless."
+    },
+    {
+      "id": 110,
+      "topic": "Inflation",
+      "difficulty": "medium",
+      "question": "Deflation refers to:",
+      "options": {
+        "A": "a continuous fall in the general price level",
+        "B": "a fall in the rate at which prices rise",
+        "C": "an increase in the supply of money",
+        "D": "a decrease in government spending"
+      },
+      "correct_answer": "A",
+      "explanation": "Deflation is a sustained decrease in the general price level (negative inflation rate). While lower prices seem good, deflation can harm the economy by reducing spending and investment."
+    },
+    {
+      "id": 111,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "The stock exchange is a market where:",
+      "options": {
+        "A": "loans are given to small businesses",
+        "B": "farm produce and minerals are traded",
+        "C": "foreign currencies are exchanged",
+        "D": "existing shares and securities are traded"
+      },
+      "correct_answer": "D",
+      "explanation": "The stock exchange (e.g., Nigerian Exchange Group — NGX) is a secondary market where existing shares and securities are bought and sold between investors."
+    },
+    {
+      "id": 112,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "A share (equity) is a unit of:",
+      "options": {
+        "A": "ownership in a company",
+        "B": "currency",
+        "C": "debt owed by a company",
+        "D": "government debt"
+      },
+      "correct_answer": "A",
+      "explanation": "A share represents a unit of ownership in a company. Shareholders are part-owners entitled to dividends (share of profits) and voting rights."
+    },
+    {
+      "id": 113,
+      "topic": "Business Finance",
+      "difficulty": "medium",
+      "question": "A debenture is:",
+      "options": {
+        "A": "a type of insurance for businesses",
+        "B": "a grant given by government to a firm",
+        "C": "a share in the ownership of a company",
+        "D": "a long-term loan raised by a company"
+      },
+      "correct_answer": "D",
+      "explanation": "A debenture is a long-term fixed-interest loan (debt) issued by a company. Debenture holders are creditors, not owners, and receive fixed interest regardless of profits."
+    },
+    {
+      "id": 114,
+      "topic": "International Economics",
+      "difficulty": "medium",
+      "question": "The International Monetary Fund (IMF) was established to:",
+      "options": {
+        "A": "issue a single currency for the whole world",
+        "B": "settle trade disputes between countries",
+        "C": "help countries with balance of payments problems",
+        "D": "give long-term loans for building projects"
+      },
+      "correct_answer": "C",
+      "explanation": "The IMF (established 1944, Bretton Woods) promotes global monetary cooperation, exchange rate stability, and provides short-term financial assistance to countries with balance of payments difficulties."
+    },
+    {
+      "id": 115,
+      "topic": "International Economics",
+      "difficulty": "medium",
+      "question": "The World Bank was established primarily to:",
+      "options": {
+        "A": "settle trade disputes between countries",
+        "B": "fix the interest rates of all countries",
+        "C": "give long-term loans for development",
+        "D": "control the exchange rates of currencies"
+      },
+      "correct_answer": "C",
+      "explanation": "The World Bank provides long-term loans and grants to developing countries for infrastructure, education, health, and poverty reduction programs."
+    },
+    {
+      "id": 116,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "In monopolistic competition, firms compete on the basis of:",
+      "options": {
+        "A": "product differentiation",
+        "B": "agreements with rivals",
+        "C": "identical products",
+        "D": "government-fixed prices"
+      },
+      "correct_answer": "A",
+      "explanation": "Monopolistic competition has many firms selling differentiated products. Firms compete through product differentiation, advertising, quality, and branding rather than price alone."
+    },
+    {
+      "id": 117,
+      "topic": "Market Structures",
+      "difficulty": "medium",
+      "question": "A cartel is an agreement between firms in an oligopoly to:",
+      "options": {
+        "A": "merge into a single company",
+        "B": "leave the market at the same time",
+        "C": "fix prices or output together",
+        "D": "compete strongly on price"
+      },
+      "correct_answer": "C",
+      "explanation": "A cartel is a formal agreement among competing firms to coordinate prices and output to reduce competition and increase collective profits. OPEC is a famous example."
+    },
+    {
+      "id": 118,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Disguised unemployment occurs when:",
+      "options": {
+        "A": "workers want full-time but have part-time jobs",
+        "B": "workers refuse the jobs that are offered",
+        "C": "more workers are employed than are needed",
+        "D": "workers lose their jobs in a recession"
+      },
+      "correct_answer": "C",
+      "explanation": "Disguised (hidden) unemployment occurs when excess workers are employed with zero marginal productivity — removing some would not reduce output. Common in subsistence agriculture."
+    },
+    {
+      "id": 119,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Brain drain refers to:",
+      "options": {
+        "A": "the retirement of old workers",
+        "B": "a fall in spending on education",
+        "C": "the emigration of skilled people",
+        "D": "a decline in standards of education"
+      },
+      "correct_answer": "C",
+      "explanation": "Brain drain is the emigration of qualified, educated, and skilled workers from their home country (usually developing) to other countries (usually developed) for better opportunities."
+    },
+    {
+      "id": 120,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Capital flight refers to:",
+      "options": {
+        "A": "the movement of funds out of a country",
+        "B": "the destruction of property during a war",
+        "C": "the transfer of a capital city",
+        "D": "the migration of workers to urban areas"
+      },
+      "correct_answer": "A",
+      "explanation": "Capital flight is the rapid transfer of money and financial assets from one country to others due to political instability, economic uncertainty, currency collapse, or tax avoidance."
+    },
+    {
+      "id": 121,
+      "topic": "Theory of Production",
+      "difficulty": "medium",
+      "question": "In the long run, all costs are:",
+      "options": {
+        "A": "zero",
+        "B": "variable",
+        "C": "constant",
+        "D": "fixed"
+      },
+      "correct_answer": "B",
+      "explanation": "In the long run, all factors of production (and therefore all costs) are variable — firms can adjust all inputs including factory size, equipment, and workforce."
+    },
+    {
+      "id": 122,
+      "topic": "Theory of Production",
+      "difficulty": "medium",
+      "question": "Returns to scale refers to what happens to output when:",
+      "options": {
+        "A": "labour alone is increased",
+        "B": "capital alone is increased",
+        "C": "all inputs are increased in the same proportion",
+        "D": "fixed costs are reduced"
+      },
+      "correct_answer": "C",
+      "explanation": "Returns to scale describes how output changes when all inputs are increased proportionally. Increasing returns to scale: output rises more than proportionally; decreasing: less than proportionally."
+    },
+    {
+      "id": 123,
+      "topic": "Demand",
+      "difficulty": "medium",
+      "question": "An inferior good is one for which:",
+      "options": {
+        "A": "supply is always limited",
+        "B": "demand rises as income rises",
+        "C": "price is always above equilibrium",
+        "D": "demand falls as income rises"
+      },
+      "correct_answer": "D",
+      "explanation": "Inferior goods have negative income elasticity of demand — as income rises, consumers switch to superior alternatives and demand for the inferior good falls."
+    },
+    {
+      "id": 124,
+      "topic": "Revenue",
+      "difficulty": "medium",
+      "question": "Total revenue of a firm is calculated as:",
+      "options": {
+        "A": "average revenue – average cost",
+        "B": "marginal revenue × marginal cost",
+        "C": "total cost – total profit",
+        "D": "price × quantity sold"
+      },
+      "correct_answer": "D",
+      "explanation": "Total Revenue (TR) = Price (P) × Quantity sold (Q). Average Revenue (AR) = TR/Q = P. Marginal Revenue (MR) = ΔTR/ΔQ."
+    },
+    {
+      "id": 125,
+      "topic": "Revenue",
+      "difficulty": "medium",
+      "question": "A profit-maximizing firm produces at the output level where:",
+      "options": {
+        "A": "Marginal Cost = Marginal Revenue",
+        "B": "Total Revenue = Total Cost",
+        "C": "Average Cost is minimum",
+        "D": "Total Revenue is maximum"
+      },
+      "correct_answer": "A",
+      "explanation": "Profit maximization occurs where MC = MR. Producing beyond this point (MC > MR) reduces profit; producing less (MC < MR) means profit is not maximized."
+    },
+    {
+      "id": 126,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "The terms of trade measure the ratio of a country's:",
+      "options": {
+        "A": "visible trade to invisible trade",
+        "B": "foreign loans to foreign grants",
+        "C": "export volume to import volume",
+        "D": "export prices to import prices"
+      },
+      "correct_answer": "D",
+      "explanation": "Terms of Trade = (Index of export prices ÷ Index of import prices) × 100. Improving terms of trade means exports buy more imports; deteriorating terms mean less."
+    },
+    {
+      "id": 127,
+      "topic": "Economic Development",
+      "difficulty": "medium",
+      "question": "Import substitution industrialization (ISI) is a development strategy that involves:",
+      "options": {
+        "A": "attracting foreign firms to produce exports",
+        "B": "promoting the export of raw materials",
+        "C": "removing all barriers to foreign trade",
+        "D": "producing at home goods that were imported"
+      },
+      "correct_answer": "D",
+      "explanation": "ISI is a development strategy that promotes domestic manufacturing to replace imported goods, using protective tariffs and subsidies. Nigeria pursued ISI in the 1960s-70s."
+    },
+    {
+      "id": 128,
+      "topic": "Economic Development",
+      "difficulty": "medium",
+      "question": "The structural adjustment programme (SAP) introduced in Nigeria in 1986 was designed to:",
+      "options": {
+        "A": "devalue the currency and remove subsidies",
+        "B": "bring foreign companies under state control",
+        "C": "raise the level of food subsidies",
+        "D": "increase the number of public enterprises"
+      },
+      "correct_answer": "A",
+      "explanation": "Nigeria's SAP (1986, under Babangida) involved: devaluation of the naira, removal of subsidies, trade liberalization, deregulation, and privatization to correct economic imbalances."
+    },
+    {
+      "id": 129,
+      "topic": "Public Finance",
+      "difficulty": "medium",
+      "question": "Public expenditure refers to government spending on:",
+      "options": {
+        "A": "public purposes",
+        "B": "roads and bridges only",
+        "C": "private businesses only",
+        "D": "defence and security only"
+      },
+      "correct_answer": "A",
+      "explanation": "Public expenditure includes government spending on goods and services (health, education, defence, roads) and transfer payments (pensions, subsidies, debt interest)."
+    },
+    {
+      "id": 130,
+      "topic": "Public Finance",
+      "difficulty": "medium",
+      "question": "National debt is the total amount of money:",
+      "options": {
+        "A": "kept in the central bank",
+        "B": "owed by the government",
+        "C": "owed by citizens to banks",
+        "D": "invested in private firms"
+      },
+      "correct_answer": "B",
+      "explanation": "National (public) debt is the total accumulated stock of government debt from past budget deficits. It includes domestic and external borrowings."
+    },
+    {
+      "id": 131,
+      "topic": "Supply",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT a determinant of supply?",
+      "options": {
+        "A": "Consumer preferences",
+        "B": "Technology",
+        "C": "Cost of production inputs",
+        "D": "Number of producers in the market"
+      },
+      "correct_answer": "A",
+      "explanation": "Consumer preferences determine demand, not supply. Supply is determined by: production costs, technology, number of sellers, prices of related goods, government policy, and expectations."
+    },
+    {
+      "id": 132,
+      "topic": "Demand",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT a determinant of demand?",
+      "options": {
+        "A": "Consumer income",
+        "B": "Cost of production",
+        "C": "Price of related goods",
+        "D": "Tastes and preferences"
+      },
+      "correct_answer": "B",
+      "explanation": "Cost of production is a supply-side factor. Demand determinants include: consumer income, tastes/preferences, price of substitutes/complements, expectations, and population."
+    },
+    {
+      "id": 133,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Stagflation refers to a situation where:",
+      "options": {
+        "A": "rising exports and stable prices",
+        "B": "rapid growth and high inflation",
+        "C": "falling prices and rapid growth",
+        "D": "high inflation and high unemployment"
+      },
+      "correct_answer": "D",
+      "explanation": "Stagflation is the combination of stagnant economic growth (or recession), high unemployment, and high inflation simultaneously — a challenging policy dilemma."
+    },
+    {
+      "id": 134,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The business cycle (trade cycle) refers to:",
+      "options": {
+        "A": "the yearly budget of the government",
+        "B": "seasonal changes in farm output",
+        "C": "rises and falls in economic activity",
+        "D": "the life of a business from start to close"
+      },
+      "correct_answer": "C",
+      "explanation": "The business (trade) cycle is the fluctuation of economic activity over time, cycling through phases: expansion (boom), peak, contraction (recession), and trough (depression)."
+    },
+    {
+      "id": 135,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Depreciation of capital (in the economic sense) refers to:",
+      "options": {
+        "A": "repayment of the debts of government",
+        "B": "loss in value of capital goods over time",
+        "C": "a fall in the prices of company shares",
+        "D": "a fall in the value of a currency"
+      },
+      "correct_answer": "B",
+      "explanation": "Capital depreciation is the reduction in value of physical capital (machines, buildings) due to wear and tear or obsolescence. It must be replaced to maintain the capital stock."
+    },
+    {
+      "id": 136,
+      "topic": "National Income",
+      "difficulty": "medium",
+      "question": "Net National Product (NNP) is calculated as:",
+      "options": {
+        "A": "GDP – subsidies",
+        "B": "GNP + income from abroad",
+        "C": "GNP – depreciation",
+        "D": "GDP + depreciation"
+      },
+      "correct_answer": "C",
+      "explanation": "NNP = GNP – Depreciation. It represents the net output after accounting for the wearing out of capital used in production."
+    },
+    {
+      "id": 137,
+      "topic": "Money Supply",
+      "difficulty": "medium",
+      "question": "The quantity theory of money is expressed as MV = PT, where M is money supply, V is velocity, P is price level, and T is:",
+      "options": {
+        "A": "total savings",
+        "B": "balance of trade",
+        "C": "rate of tax",
+        "D": "volume of transactions"
+      },
+      "correct_answer": "D",
+      "explanation": "In the Fisher equation MV = PT (or MV = PQ), T/Q represents the volume of transactions or real output. The theory implies that increasing M leads to higher P if V and T are constant."
+    },
+    {
+      "id": 138,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "A natural monopoly arises when:",
+      "options": {
+        "A": "one firm owns all the natural resources",
+        "B": "the government gives a firm the sole right to sell",
+        "C": "one firm can supply the market most cheaply",
+        "D": "a firm holds the patent for an invention"
+      },
+      "correct_answer": "C",
+      "explanation": "A natural monopoly exists where the most efficient structure is a single supplier due to very high fixed costs and economies of scale (e.g., water distribution, electricity transmission)."
+    },
+    {
+      "id": 139,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The Gini coefficient measures the level of:",
+      "options": {
+        "A": "balance of trade",
+        "B": "cost of living",
+        "C": "economic growth",
+        "D": "income inequality"
+      },
+      "correct_answer": "D",
+      "explanation": "The Gini coefficient ranges from 0 (perfect equality) to 1 (perfect inequality). It is the most common measure of income or wealth distribution inequality."
+    },
+    {
+      "id": 140,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The Lorenz curve is used to illustrate the:",
+      "options": {
+        "A": "output of two goods",
+        "B": "rate of economic growth",
+        "C": "distribution of income",
+        "D": "effect of price on demand"
+      },
+      "correct_answer": "C",
+      "explanation": "The Lorenz curve plots the cumulative share of income against the cumulative share of population. The farther the curve from the 45° line of equality, the greater the inequality."
+    },
+    {
+      "id": 141,
+      "topic": "Labour Market",
+      "difficulty": "medium",
+      "question": "Cyclical (demand-deficient) unemployment occurs during:",
+      "options": {
+        "A": "the end of the harvest season",
+        "B": "the introduction of new machines",
+        "C": "periods of rapid economic growth",
+        "D": "recessions, when total demand falls"
+      },
+      "correct_answer": "D",
+      "explanation": "Cyclical (Keynesian) unemployment occurs during economic downturns — falling aggregate demand leads firms to reduce output and lay off workers."
+    },
+    {
+      "id": 142,
+      "topic": "Fiscal Policy",
+      "difficulty": "medium",
+      "question": "Expansionary fiscal policy involves:",
+      "options": {
+        "A": "raising government spending or cutting taxes",
+        "B": "raising taxes and cutting government spending",
+        "C": "raising the interest rates charged by banks",
+        "D": "reducing the quantity of money in circulation"
+      },
+      "correct_answer": "A",
+      "explanation": "Expansionary fiscal policy stimulates aggregate demand by increasing government spending and/or cutting taxes, typically used during recessions."
+    },
+    {
+      "id": 143,
+      "topic": "Fiscal Policy",
+      "difficulty": "medium",
+      "question": "Contractionary fiscal policy involves:",
+      "options": {
+        "A": "cutting government spending or raising taxes",
+        "B": "lowering the interest rates charged by banks",
+        "C": "raising government spending and cutting taxes",
+        "D": "printing more money for the public"
+      },
+      "correct_answer": "A",
+      "explanation": "Contractionary (tight) fiscal policy reduces aggregate demand by cutting government spending and/or raising taxes, typically used to combat inflation."
+    },
+    {
+      "id": 144,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "A subsidy is:",
+      "options": {
+        "A": "a tax on goods sold to consumers",
+        "B": "a limit placed on the quantity of goods imported",
+        "C": "a government payment that lowers producers' costs",
+        "D": "a tax on the incomes of producers"
+      },
+      "correct_answer": "C",
+      "explanation": "A subsidy is government financial assistance to producers, reducing their costs and encouraging them to increase supply or lower prices for consumers."
+    },
+    {
+      "id": 145,
+      "topic": "Capital Market",
+      "difficulty": "medium",
+      "question": "The primary market in the capital market is where:",
+      "options": {
+        "A": "foreign currencies are bought and sold",
+        "B": "treasury bills are paid back",
+        "C": "existing shares change hands",
+        "D": "new securities are sold for the first time"
+      },
+      "correct_answer": "D",
+      "explanation": "The primary market is where new securities (shares, bonds) are issued and sold for the first time through Initial Public Offerings (IPOs) or rights issues. The secondary market is for trading existing securities."
+    },
+    {
+      "id": 146,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Division of labour refers to:",
+      "options": {
+        "A": "dividing the workers of a country among industries",
+        "B": "splitting production into tasks for different workers",
+        "C": "sharing the profits of a firm among its workers",
+        "D": "dividing the working day into morning and night"
+      },
+      "correct_answer": "B",
+      "explanation": "Division of labour is the specialization of workers in specific tasks within the production process. Adam Smith showed it greatly increases productivity and efficiency."
+    },
+    {
+      "id": 147,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Specialization in economics means:",
+      "options": {
+        "A": "restricting production to one factory",
+        "B": "producing only luxury goods",
+        "C": "producing every good within the country",
+        "D": "concentrating on what one produces best"
+      },
+      "correct_answer": "D",
+      "explanation": "Specialization means concentrating resources on producing goods/services where one is most efficient or has comparative advantage, then trading for other needed goods."
+    },
+    {
+      "id": 148,
+      "topic": "Market Failure",
+      "difficulty": "medium",
+      "question": "Information asymmetry is a form of market failure that occurs when:",
+      "options": {
+        "A": "the market is too large to control",
+        "B": "there are too many buyers",
+        "C": "one party knows more than the other",
+        "D": "prices are fixed by the government"
+      },
+      "correct_answer": "C",
+      "explanation": "Information asymmetry occurs when one party in a transaction has more or better information than the other (e.g., used car sellers knowing more than buyers), leading to market inefficiency."
+    },
+    {
+      "id": 149,
+      "topic": "Economic Growth",
+      "difficulty": "medium",
+      "question": "Supply-side economic policies aim to:",
+      "options": {
+        "A": "increase the quantity of money in circulation",
+        "B": "increase the productive capacity of the economy",
+        "C": "increase government spending to raise demand",
+        "D": "increase the taxes paid by high earners"
+      },
+      "correct_answer": "B",
+      "explanation": "Supply-side policies aim to increase the productive potential of the economy by improving efficiency, incentives, and resource allocation (e.g., deregulation, tax cuts, education investment)."
+    },
+    {
+      "id": 150,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "Barter is a system of exchange in which:",
+      "options": {
+        "A": "goods are bought on credit",
+        "B": "goods are exchanged directly for goods",
+        "C": "government shares goods among citizens",
+        "D": "goods are sold for coins and notes"
+      },
+      "correct_answer": "B",
+      "explanation": "Barter is the direct exchange of goods and services for other goods and services without the use of money. It requires a 'double coincidence of wants' and is inefficient."
+    },
+    {
+      "id": 151,
+      "topic": "Price Mechanism",
+      "difficulty": "medium",
+      "question": "The 'invisible hand' concept, introduced by Adam Smith, refers to:",
+      "options": {
+        "A": "the control of prices by a monopoly",
+        "B": "the way markets regulate themselves",
+        "C": "government control of the economy",
+        "D": "secret agreements between countries"
+      },
+      "correct_answer": "B",
+      "explanation": "Adam Smith's 'invisible hand' suggests that self-interested individuals pursuing their own goals unintentionally promote the economic good of society through the price mechanism."
+    },
+    {
+      "id": 152,
+      "topic": "Factor Markets",
+      "difficulty": "medium",
+      "question": "Transfer earnings (opportunity cost of a factor) is the minimum payment needed to:",
+      "options": {
+        "A": "train new workers in an industry",
+        "B": "keep a factor in its present use",
+        "C": "keep a firm in the market",
+        "D": "produce goods at the lowest cost"
+      },
+      "correct_answer": "B",
+      "explanation": "Transfer earnings is the minimum payment a factor must receive to keep it in its current use — equivalent to its opportunity cost (what it could earn in its next best use)."
+    },
+    {
+      "id": 153,
+      "topic": "Business Organisation",
+      "difficulty": "medium",
+      "question": "A public corporation in Nigeria is an enterprise that is:",
+      "options": {
+        "A": "owned and controlled by the government",
+        "B": "owned jointly by two or more partners",
+        "C": "managed by foreign investors",
+        "D": "owned by shareholders on the stock exchange"
+      },
+      "correct_answer": "A",
+      "explanation": "Public corporations are wholly government-owned enterprises (parastatals) that operate as separate legal entities. Examples in Nigeria include NNPC, NEPA (now PHCN), and NRC."
+    },
+    {
+      "id": 154,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Economic efficiency means producing goods and services:",
+      "options": {
+        "A": "for wealthy people only",
+        "B": "at the highest possible cost",
+        "C": "with the least waste of resources",
+        "D": "without considering the cost to society"
+      },
+      "correct_answer": "C",
+      "explanation": "Economic efficiency means getting the maximum output from available resources (productive efficiency) and producing the combination of goods most valued by society (allocative efficiency)."
+    },
+    {
+      "id": 155,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "Dumping in international trade refers to:",
+      "options": {
+        "A": "selling abroad below the home price or cost",
+        "B": "sending waste materials to other countries",
+        "C": "refusing to import certain goods",
+        "D": "exporting too many raw materials"
+      },
+      "correct_answer": "A",
+      "explanation": "Dumping is when a firm sells products in a foreign market below the cost of production or below the domestic price, often to drive out competitors. WTO rules prohibit harmful dumping."
+    },
+    {
+      "id": 156,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "An embargo is a trade restriction that:",
+      "options": {
+        "A": "bans trade with a country or in certain goods",
+        "B": "limits the quantity of goods imported",
+        "C": "places a tax on goods entering a country",
+        "D": "gives financial support to local producers"
+      },
+      "correct_answer": "A",
+      "explanation": "An embargo is a complete ban on trade with a specific country or on specific goods. It is the most severe form of trade restriction (e.g., US embargo on Cuba)."
+    },
+    {
+      "id": 157,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "The lender of last resort function of the central bank means that:",
+      "options": {
+        "A": "lends to banks that are in difficulty",
+        "B": "lends money to the government only",
+        "C": "lends to individuals refused by other banks",
+        "D": "is the last bank to close each day"
+      },
+      "correct_answer": "A",
+      "explanation": "As lender of last resort, the central bank provides emergency loans to solvent but illiquid commercial banks to prevent bank runs and financial system collapse."
+    },
+    {
+      "id": 158,
+      "topic": "Development Economics",
+      "difficulty": "medium",
+      "question": "Sustainable development is defined as development that:",
+      "options": {
+        "A": "is paid for entirely by foreign aid",
+        "B": "does not harm the prospects of future generations",
+        "C": "keeps the present level of inequality",
+        "D": "depends on rapid growth in the output of industries"
+      },
+      "correct_answer": "B",
+      "explanation": "Sustainable development (Brundtland Report, 1987) is development that meets the needs of the present without compromising the ability of future generations to meet their needs."
+    },
+    {
+      "id": 159,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Price elasticity of demand is unitary (PED = 1) when:",
+      "options": {
+        "A": "price and quantity change by the same percentage",
+        "B": "the quantity demanded is infinite",
+        "C": "a change in price has no effect on demand",
+        "D": "the demand curve is a vertical line"
+      },
+      "correct_answer": "A",
+      "explanation": "Unitary elasticity (PED = 1) means a 1% change in price leads to exactly a 1% change in quantity demanded. Total revenue remains constant when price changes."
+    },
+    {
+      "id": 160,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "Which of the following is a cash crop grown mainly for export in Nigeria?",
+      "options": {
+        "A": "Yam",
+        "B": "Cocoa",
+        "C": "Maize",
+        "D": "Cassava"
+      },
+      "correct_answer": "B",
+      "explanation": "Cocoa is Nigeria's major traditional export cash crop, grown mainly in southwestern states. Nigeria was once the world's largest cocoa producer."
+    },
+    {
+      "id": 161,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Goods with perfectly inelastic demand have a demand curve that is:",
+      "options": {
+        "A": "upward sloping",
+        "B": "vertical",
+        "C": "horizontal",
+        "D": "downward sloping"
+      },
+      "correct_answer": "B",
+      "explanation": "Perfectly inelastic demand (PED = 0) shows a vertical demand curve — quantity demanded does not change regardless of price. This is theoretical; very few real goods have perfectly inelastic demand."
+    },
+    {
+      "id": 162,
+      "topic": "Price Mechanism",
+      "difficulty": "medium",
+      "question": "Consumer surplus is the difference between:",
+      "options": {
+        "A": "what a consumer will pay and what is actually paid",
+        "B": "the market price and the least a producer will accept",
+        "C": "the total revenue and the total cost of a firm",
+        "D": "the price paid and the cost of production"
+      },
+      "correct_answer": "A",
+      "explanation": "Consumer surplus = Maximum Willingness to Pay – Actual Price Paid. It represents the benefit consumers receive by paying less than they were willing to pay."
+    },
+    {
+      "id": 163,
+      "topic": "Price Mechanism",
+      "difficulty": "medium",
+      "question": "Producer surplus is the difference between:",
+      "options": {
+        "A": "the price received and the least a producer will accept",
+        "B": "the total revenue and the total cost of a firm",
+        "C": "the export price and the home price of a good",
+        "D": "the most a consumer will pay for a good and the price paid"
+      },
+      "correct_answer": "A",
+      "explanation": "Producer surplus = Market Price Received – Minimum Supply Price (cost). It represents the benefit producers get by selling above their minimum acceptable price."
+    },
+    {
+      "id": 164,
+      "topic": "International Economics",
+      "difficulty": "medium",
+      "question": "Devaluation of a currency differs from depreciation in that devaluation is:",
+      "options": {
+        "A": "the result of market forces",
+        "B": "caused by a rise in the price level",
+        "C": "a deliberate decision of the government",
+        "D": "a rise in the value of a currency"
+      },
+      "correct_answer": "C",
+      "explanation": "Devaluation is an intentional downward adjustment of a fixed exchange rate by the government/central bank. Depreciation is a market-driven fall in a floating exchange rate."
+    },
+    {
+      "id": 165,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Positive economics deals with:",
+      "options": {
+        "A": "the growth of poor countries",
+        "B": "what is, was or will be",
+        "C": "what ought to be",
+        "D": "the benefits of a good policy"
+      },
+      "correct_answer": "B",
+      "explanation": "Positive economics deals with objective, factual statements (can be tested/verified). Normative economics involves value judgments about what should be."
+    },
+    {
+      "id": 166,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Normative economics deals with:",
+      "options": {
+        "A": "the facts about past events",
+        "B": "the normal working of markets",
+        "C": "what ought to be",
+        "D": "what is, was or will be"
+      },
+      "correct_answer": "C",
+      "explanation": "Normative economics involves value judgments (what ought to be), opinions, and recommendations about economic policy (e.g., 'taxes on the rich should be higher')."
+    },
+    {
+      "id": 167,
+      "topic": "Money and Banking",
+      "difficulty": "medium",
+      "question": "The money multiplier is calculated as:",
+      "options": {
+        "A": "deposits × reserve ratio",
+        "B": "GDP ÷ money supply",
+        "C": "money supply × interest rate",
+        "D": "1 ÷ cash reserve ratio"
+      },
+      "correct_answer": "D",
+      "explanation": "Money Multiplier = 1 ÷ Reserve Ratio (CRR). If the CRR is 10% (0.1), the multiplier is 10 — an initial deposit of ₦1,000 can create up to ₦10,000 in total money supply."
+    },
+    {
+      "id": 168,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The paradox of thrift (Keynes) states that:",
+      "options": {
+        "A": "saving always increases national income",
+        "B": "thrift always leads to more investment",
+        "C": "total savings may fall if everyone saves more",
+        "D": "savings and investment are never equal"
+      },
+      "correct_answer": "C",
+      "explanation": "The paradox of thrift: if all individuals try to save more, aggregate demand falls, causing recession and lower national income — so total savings may actually decrease."
+    },
+    {
+      "id": 169,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Say's Law in classical economics states that:",
+      "options": {
+        "A": "supply creates its own demand",
+        "B": "bad money drives out good",
+        "C": "prices never change in the short run",
+        "D": "demand creates its own supply"
+      },
+      "correct_answer": "A",
+      "explanation": "Say's Law (J.B. Say): 'Supply creates its own demand' — the act of production generates income which is then spent on goods produced, so general overproduction is impossible."
+    },
+    {
+      "id": 170,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The circular flow of income in a two-sector economy shows:",
+      "options": {
+        "A": "banks lending the money deposited by customers",
+        "B": "exports of a country being equal to its imports",
+        "C": "firms paying part of their income as taxes",
+        "D": "households supplying factors to firms for income"
+      },
+      "correct_answer": "D",
+      "explanation": "In a two-sector circular flow, households supply factors of production (labour, capital) to firms and receive income (wages, rent, interest, profit); firms sell goods to households."
+    },
+    {
+      "id": 171,
+      "topic": "Nigerian Economy",
+      "difficulty": "medium",
+      "question": "The Nigeria Revenue Service (NRS), which replaced the Federal Inland Revenue Service (FIRS), is responsible for:",
+      "options": {
+        "A": "managing foreign exchange",
+        "B": "collecting federal taxes",
+        "C": "issuing the currency",
+        "D": "regulating banks"
+      },
+      "correct_answer": "B",
+      "explanation": "The Nigeria Revenue Service took over from the FIRS under the tax reform laws signed in 2025. It collects federal taxes such as company income tax and value added tax."
+    },
+    {
+      "id": 172,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The concept of ceteris paribus means:",
+      "options": {
+        "A": "after the event",
+        "B": "at the same time",
+        "C": "all other things being equal",
+        "D": "all other things changing"
+      },
+      "correct_answer": "C",
+      "explanation": "Ceteris paribus (Latin: 'all other things being equal') is an assumption economists use to isolate the effect of one variable while holding all others constant."
+    },
+    {
+      "id": 173,
+      "topic": "Agricultural Economics",
+      "difficulty": "medium",
+      "question": "The Green Revolution refers to:",
+      "options": {
+        "A": "the replacement of forests with farmland",
+        "B": "a large rise in food output from improved methods",
+        "C": "a campaign to protect the environment",
+        "D": "the return to farming without the use of chemicals"
+      },
+      "correct_answer": "B",
+      "explanation": "The Green Revolution (1960s-70s) was a period of agricultural innovation involving high-yield crop varieties, fertilizers, pesticides, and irrigation that dramatically increased food production in developing countries."
+    },
+    {
+      "id": 174,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Which of the following is a withdrawal (leakage) from the circular flow of income?",
+      "options": {
+        "A": "Exports",
+        "B": "Investment by firms",
+        "C": "Government spending",
+        "D": "Savings by households"
+      },
+      "correct_answer": "D",
+      "explanation": "Withdrawals (leakages) from the circular flow are: Savings (S), Taxes (T), and Imports (M). Injections are: Investment (I), Government Spending (G), and Exports (X)."
+    },
+    {
+      "id": 175,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Which of the following is an injection into the circular flow of income?",
+      "options": {
+        "A": "Imports",
+        "B": "Savings",
+        "C": "Taxes",
+        "D": "Exports"
+      },
+      "correct_answer": "D",
+      "explanation": "Injections add money into the circular flow: Investment (I), Government Spending (G), and Exports (X). Withdrawals remove money: Savings (S), Taxes (T), Imports (M)."
+    },
+    {
+      "id": 176,
+      "topic": "Economic Growth",
+      "difficulty": "medium",
+      "question": "Human capital refers to the:",
+      "options": {
+        "A": "knowledge and skills of the workforce",
+        "B": "number of people in a country",
+        "C": "roads, bridges and ports of a country",
+        "D": "money raised by selling shares"
+      },
+      "correct_answer": "A",
+      "explanation": "Human capital is the accumulated knowledge, skills, experience, and health of the labour force, developed through education, training, and healthcare. It is a key driver of economic growth."
+    },
+    {
+      "id": 177,
+      "topic": "Development Economics",
+      "difficulty": "medium",
+      "question": "The dual economy theory in development economics describes:",
+      "options": {
+        "A": "a country with exactly two industries",
+        "B": "trade between two neighbouring countries",
+        "C": "a modern sector beside a traditional sector",
+        "D": "a country that uses two currencies"
+      },
+      "correct_answer": "C",
+      "explanation": "The dual economy (Lewis model) describes the coexistence of a modern industrial sector (with high wages, technology) and a traditional subsistence sector in many developing countries."
+    },
+    {
+      "id": 178,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Economies of scale in production arise when:",
+      "options": {
+        "A": "average cost rises as output rises",
+        "B": "marginal cost rises with output",
+        "C": "average cost falls as output rises",
+        "D": "fixed cost rises with output"
+      },
+      "correct_answer": "C",
+      "explanation": "Economies of scale occur when long-run average costs decrease as output increases, due to factors like bulk buying, specialization of labour, and spreading fixed costs."
+    },
+    {
+      "id": 179,
+      "topic": "Nigerian Economy",
+      "difficulty": "medium",
+      "question": "The Nigerian sovereign wealth fund (NSWF) was established to:",
+      "options": {
+        "A": "save oil revenue for the future",
+        "B": "lend money to individual citizens",
+        "C": "finance political campaigns",
+        "D": "pay the salaries of civil servants"
+      },
+      "correct_answer": "A",
+      "explanation": "The Nigeria Sovereign Investment Authority (NSIA) manages the sovereign wealth fund, with mandates to: save for future generations, stabilize the economy during oil price shocks, and invest in infrastructure."
+    },
+    {
+      "id": 180,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The Phillips curve illustrates the relationship between:",
+      "options": {
+        "A": "exports and imports",
+        "B": "the price level and output",
+        "C": "unemployment and inflation",
+        "D": "investment and savings"
+      },
+      "correct_answer": "C",
+      "explanation": "The Phillips curve shows an inverse relationship between unemployment and inflation — lower unemployment is associated with higher inflation and vice versa (trade-off)."
+    },
+    {
+      "id": 181,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Gross investment differs from net investment in that gross investment:",
+      "options": {
+        "A": "is always smaller than net investment",
+        "B": "measures spending on new machines only",
+        "C": "leaves out all spending on buildings",
+        "D": "includes the replacement of worn-out capital"
+      },
+      "correct_answer": "D",
+      "explanation": "Gross Investment = Net Investment + Depreciation. Net Investment is the actual addition to the capital stock (gross investment minus depreciation/replacement of worn-out capital)."
+    },
+    {
+      "id": 182,
+      "topic": "Banking",
+      "difficulty": "medium",
+      "question": "A commercial bank makes most of its profit by:",
+      "options": {
+        "A": "printing money for the use of its customers",
+        "B": "collecting taxes on behalf of the government",
+        "C": "issuing bonds on behalf of the government",
+        "D": "charging more on loans than it pays on deposits"
+      },
+      "correct_answer": "D",
+      "explanation": "Commercial banks profit mainly from the interest rate spread — borrowing at lower rates (from depositors) and lending at higher rates. The difference is their profit margin."
+    },
+    {
+      "id": 183,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Negative externalities (social costs) exist when:",
+      "options": {
+        "A": "firms sell identical products at one price",
+        "B": "a firm bears all the costs of its production",
+        "C": "other people bear costs without being compensated",
+        "D": "the government is unable to collect enough taxes"
+      },
+      "correct_answer": "C",
+      "explanation": "Negative externalities occur when production/consumption harms third parties who are not compensated (e.g., factory pollution harming nearby residents). Social cost > private cost."
+    },
+    {
+      "id": 184,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The Keynesian theory holds that during a recession, the government should:",
+      "options": {
+        "A": "reduce the money supply",
+        "B": "spend more or reduce taxes",
+        "C": "raise interest rates",
+        "D": "spend less and raise taxes"
+      },
+      "correct_answer": "B",
+      "explanation": "Keynes argued that during recessions, the government should use expansionary fiscal policy (spend more, tax less) to boost aggregate demand and return the economy to full employment."
+    },
+    {
+      "id": 185,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "The World Trade Organization (WTO) was established to:",
+      "options": {
+        "A": "fix the prices of goods worldwide",
+        "B": "provide loans for development projects",
+        "C": "reduce barriers to trade between countries",
+        "D": "control the exchange rates of currencies"
+      },
+      "correct_answer": "C",
+      "explanation": "The WTO (established 1995, replacing GATT) promotes free and fair international trade, provides a forum for trade negotiations, and resolves trade disputes between member countries."
+    },
+    {
+      "id": 186,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The Real Business Cycle (RBC) theory attributes economic fluctuations to:",
+      "options": {
+        "A": "changes in total demand",
+        "B": "changes in money supply",
+        "C": "changes in technology",
+        "D": "mistakes in government policy"
+      },
+      "correct_answer": "C",
+      "explanation": "RBC theory attributes economic cycles to real supply-side factors (technological shocks, productivity changes) rather than demand-side or monetary factors."
+    },
+    {
+      "id": 187,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Market equilibrium is 'stable' when:",
+      "options": {
+        "A": "the price of the good never changes",
+        "B": "demand and supply are both perfectly inelastic",
+        "C": "the government fixes the price of the good",
+        "D": "market forces return the price to equilibrium"
+      },
+      "correct_answer": "D",
+      "explanation": "A stable equilibrium is one where automatic market forces (price changes causing supply/demand adjustments) return the market to equilibrium after a disturbance."
+    },
+    {
+      "id": 188,
+      "topic": "Nigerian Economy",
+      "difficulty": "medium",
+      "question": "The Economic Recovery and Growth Plan (ERGP) was a Nigerian government plan introduced in:",
+      "options": {
+        "A": "2017",
+        "B": "1999",
+        "C": "2007",
+        "D": "2020"
+      },
+      "correct_answer": "A",
+      "explanation": "The ERGP (2017-2020) was introduced by the Buhari administration to pull Nigeria out of the 2016 recession, focusing on economic diversification, infrastructure, and oil sector recovery."
+    },
+    {
+      "id": 189,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Capital goods (producer goods) are:",
+      "options": {
+        "A": "goods used to produce other goods",
+        "B": "goods bought for personal use",
+        "C": "goods imported from abroad",
+        "D": "goods produced by the government"
+      },
+      "correct_answer": "A",
+      "explanation": "Capital goods (producer goods) are used in production rather than consumed directly — machines, equipment, buildings, and tools used to produce other goods and services."
+    },
+    {
+      "id": 190,
+      "topic": "Development Economics",
+      "difficulty": "medium",
+      "question": "Microfinance institutions primarily serve:",
+      "options": {
+        "A": "large multinational companies",
+        "B": "low-income people and small businesses",
+        "C": "wealthy people and foreign investors",
+        "D": "ministries and government agencies"
+      },
+      "correct_answer": "B",
+      "explanation": "Microfinance provides small loans, savings, and financial services to low-income individuals and micro-enterprises that lack access to traditional banking."
+    },
+    {
+      "id": 191,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Asymmetric information in insurance markets leads to the problem of:",
+      "options": {
+        "A": "perfect competition",
+        "B": "adverse selection",
+        "C": "lower premiums for all",
+        "D": "full employment"
+      },
+      "correct_answer": "B",
+      "explanation": "In insurance, people who know that they are high risks are more likely to buy cover. This is adverse selection, and it happens because the insurer has less information than the buyer."
+    },
+    {
+      "id": 192,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Which of the following best describes an oligopsony?",
+      "options": {
+        "A": "A market with few buyers",
+        "B": "A market with few sellers",
+        "C": "A market with one buyer",
+        "D": "A market with many buyers and sellers"
+      },
+      "correct_answer": "A",
+      "explanation": "An oligopsony is a market dominated by a few buyers (e.g., few supermarkets buying from many farmers). A monopsony has one buyer. These are the buyer-side equivalents of oligopoly and monopoly."
+    },
+    {
+      "id": 193,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The concept of revealed preference (Samuelson) suggests that:",
+      "options": {
+        "A": "choices show what consumers prefer",
+        "B": "firms decide what consumers prefer",
+        "C": "income decides what consumers prefer",
+        "D": "consumers never know what they prefer"
+      },
+      "correct_answer": "A",
+      "explanation": "Revealed preference theory holds that consumer preferences can be determined by observing their actual choices (what they buy) rather than asking them what they prefer."
+    },
+    {
+      "id": 194,
+      "topic": "Nigerian Economy",
+      "difficulty": "medium",
+      "question": "The development finance institution established to provide long-term funds to Nigerian industries is the:",
+      "options": {
+        "A": "Bank of Industry",
+        "B": "Federal Mortgage Bank",
+        "C": "Nigeria Revenue Service",
+        "D": "Central Bank of Nigeria"
+      },
+      "correct_answer": "A",
+      "explanation": "The Bank of Industry (BOI) is Nigeria's leading development finance institution, providing long-term loans to micro, small, and medium enterprises and industrial projects."
+    },
+    {
+      "id": 195,
+      "topic": "Costs of Production",
+      "difficulty": "medium",
+      "question": "When a firm's average total cost is at its minimum, the marginal cost curve passes through it. This is because:",
+      "options": {
+        "A": "the firm always makes the greatest profit at that level of output",
+        "B": "fixed costs have been fully paid at that level of output",
+        "C": "average cost falls when MC is below it and rises when MC is above it",
+        "D": "variable costs become zero when average cost is at its minimum"
+      },
+      "correct_answer": "C",
+      "explanation": "MC always intersects ATC at its minimum point — when MC < ATC, ATC is pulled down; when MC > ATC, ATC is pulled up. At minimum ATC, MC = ATC."
+    },
+    {
+      "id": 196,
+      "topic": "International Trade",
+      "difficulty": "medium",
+      "question": "A favourable balance of trade (trade surplus) exists when a country's:",
+      "options": {
+        "A": "revenue exceeds expenditure",
+        "B": "imports exceed exports",
+        "C": "exports exceed imports",
+        "D": "savings exceed investment"
+      },
+      "correct_answer": "C",
+      "explanation": "A trade surplus (favourable balance) occurs when the value of exports exceeds the value of imports. A trade deficit (unfavourable balance) is when imports exceed exports."
+    },
+    {
+      "id": 197,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "Marginal propensity to save (MPS) is related to MPC by the equation:",
+      "options": {
+        "A": "MPS + MPC = 1",
+        "B": "MPS = 1 + MPC",
+        "C": "MPS × MPC = 1",
+        "D": "MPS = MPC - 1"
+      },
+      "correct_answer": "A",
+      "explanation": "Since any additional income is either consumed or saved: MPC + MPS = 1. If MPC = 0.75 (75% spent), then MPS = 0.25 (25% saved)."
+    },
+    {
+      "id": 198,
+      "topic": "Price Mechanism",
+      "difficulty": "medium",
+      "question": "When supply increases (shifts right) while demand remains constant, the equilibrium price:",
+      "options": {
+        "A": "falls",
+        "B": "becomes indeterminate",
+        "C": "rises",
+        "D": "remains unchanged"
+      },
+      "correct_answer": "A",
+      "explanation": "An increase in supply with constant demand creates excess supply at the old price. Competition among sellers drives the price down to a new lower equilibrium."
+    },
+    {
+      "id": 199,
+      "topic": "Economic Concepts",
+      "difficulty": "medium",
+      "question": "The accelerator theory in economics states that investment depends on:",
+      "options": {
+        "A": "changes in national income",
+        "B": "the rate of government taxation",
+        "C": "the size of the population",
+        "D": "the quantity of money in circulation"
+      },
+      "correct_answer": "A",
+      "explanation": "The accelerator principle: investment depends on the rate of change of output/income, not its level. Firms invest to expand capacity when output is growing."
+    },
+    {
+      "id": 200,
+      "topic": "Development Economics",
+      "difficulty": "medium",
+      "question": "Foreign aid (Official Development Assistance) refers to:",
+      "options": {
+        "A": "private investment by foreign companies",
+        "B": "money sent home by citizens working abroad",
+        "C": "commercial loans between private banks",
+        "D": "assistance given on easy terms for development"
+      },
+      "correct_answer": "D",
+      "explanation": "Foreign aid (ODA) consists of grants or concessional loans (below market interest rates) provided by governments of developed countries or international organizations to developing countries for development."
+    }
+  ]
+}

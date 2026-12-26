@@ -1,0 +1,1574 @@
+{
+  "subject": "Civic Education",
+  "total_questions": 112,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Citizenship",
+      "difficulty": "medium",
+      "question": "A person born in Nigeria whose parents are both Nigerian citizens is a citizen by",
+      "options": {
+        "A": "honorary award",
+        "B": "naturalization",
+        "C": "registration",
+        "D": "birth"
+      },
+      "correct_answer": "D",
+      "explanation": "Section 25 of the 1999 Constitution makes a person citizen by birth where a parent or grandparent is a Nigerian citizen."
+    },
+    {
+      "id": 2,
+      "topic": "Citizenship",
+      "difficulty": "medium",
+      "question": "A foreign woman married to a Nigerian man may become a Nigerian citizen by",
+      "options": {
+        "A": "conquest",
+        "B": "birth",
+        "C": "registration",
+        "D": "descent"
+      },
+      "correct_answer": "C",
+      "explanation": "Section 26 of the 1999 Constitution allows a woman who is or has been married to a Nigerian citizen to apply for registration."
+    },
+    {
+      "id": 3,
+      "topic": "Citizenship",
+      "difficulty": "medium",
+      "question": "For how many continuous years must a foreigner normally live in Nigeria before applying for naturalization?",
+      "options": {
+        "A": "10 years",
+        "B": "15 years",
+        "C": "25 years",
+        "D": "5 years"
+      },
+      "correct_answer": "B",
+      "explanation": "Section 27 of the 1999 Constitution requires a continuous residence of 15 years before application, subject to its stated alternatives."
+    },
+    {
+      "id": 4,
+      "topic": "Citizenship",
+      "difficulty": "medium",
+      "question": "A person who holds the citizenship of two countries at the same time is said to have",
+      "options": {
+        "A": "diplomatic immunity",
+        "B": "a double franchise",
+        "C": "honorary citizenship",
+        "D": "dual citizenship"
+      },
+      "correct_answer": "D",
+      "explanation": "Dual citizenship means being legally recognised as a citizen by two countries at once."
+    },
+    {
+      "id": 5,
+      "topic": "Citizenship",
+      "difficulty": "medium",
+      "question": "A country may award honorary citizenship to a foreigner mainly in recognition of",
+      "options": {
+        "A": "payment of taxes to government",
+        "B": "marriage to one of its citizens",
+        "C": "long residence in the country",
+        "D": "outstanding service or achievement"
+      },
+      "correct_answer": "D",
+      "explanation": "Honorary citizenship is a mark of respect for distinguished service or achievement."
+    },
+    {
+      "id": 6,
+      "topic": "Citizenship",
+      "difficulty": "medium",
+      "question": "Which of these is a duty rather than a right of a citizen?",
+      "options": {
+        "A": "Fair hearing in court",
+        "B": "Freedom of worship",
+        "C": "Paying taxes",
+        "D": "Freedom of movement"
+      },
+      "correct_answer": "C",
+      "explanation": "Section 24 of the 1999 Constitution lists declaring income honestly and paying tax promptly among the duties of citizens."
+    },
+    {
+      "id": 7,
+      "topic": "Citizenship",
+      "difficulty": "medium",
+      "question": "Reporting a planned crime to the police is an example of a citizen's",
+      "options": {
+        "A": "economic freedom",
+        "B": "political right",
+        "C": "civic responsibility",
+        "D": "legal immunity"
+      },
+      "correct_answer": "C",
+      "explanation": "Helping law enforcement agencies to maintain law and order is a duty of every citizen."
+    },
+    {
+      "id": 8,
+      "topic": "Citizenship",
+      "difficulty": "medium",
+      "question": "A Nigerian citizen by birth cannot be",
+      "options": {
+        "A": "made to obey traffic laws",
+        "B": "deprived of that citizenship by the government",
+        "C": "tried in a court of law",
+        "D": "asked to pay tax on income earned"
+      },
+      "correct_answer": "B",
+      "explanation": "The power to deprive a person of citizenship in Section 30 applies to citizens by registration or naturalization, not by birth."
+    },
+    {
+      "id": 9,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "A value is best described as",
+      "options": {
+        "A": "the price of goods in a market",
+        "B": "a punishment for wrongdoing",
+        "C": "a law passed by the legislature",
+        "D": "a belief about what is important or desirable"
+      },
+      "correct_answer": "D",
+      "explanation": "Values are the principles and beliefs that guide how people judge conduct."
+    },
+    {
+      "id": 10,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "A student who finds money in class and hands it to the teacher has shown",
+      "options": {
+        "A": "humility",
+        "B": "honesty",
+        "C": "tolerance",
+        "D": "courage"
+      },
+      "correct_answer": "B",
+      "explanation": "Honesty means being truthful and not taking what belongs to someone else."
+    },
+    {
+      "id": 11,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "The quality of being firm in moral principles even when nobody is watching is called",
+      "options": {
+        "A": "ambition",
+        "B": "integrity",
+        "C": "popularity",
+        "D": "sympathy"
+      },
+      "correct_answer": "B",
+      "explanation": "Integrity is consistency between a person's principles and actions."
+    },
+    {
+      "id": 12,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "Accepting that other people may hold different religious beliefs is an example of",
+      "options": {
+        "A": "contentment",
+        "B": "obedience",
+        "C": "tolerance",
+        "D": "patriotism"
+      },
+      "correct_answer": "C",
+      "explanation": "Tolerance is respect for views and practices that differ from one's own."
+    },
+    {
+      "id": 13,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "Being satisfied with what one has while working honestly for more is",
+      "options": {
+        "A": "envy",
+        "B": "contentment",
+        "C": "selfishness",
+        "D": "laziness"
+      },
+      "correct_answer": "B",
+      "explanation": "Contentment discourages greed and the desire to get rich by unlawful means."
+    },
+    {
+      "id": 14,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "The fair and equal treatment of all persons in society is called",
+      "options": {
+        "A": "diplomacy",
+        "B": "loyalty",
+        "C": "charity",
+        "D": "justice"
+      },
+      "correct_answer": "D",
+      "explanation": "Justice requires that people be treated fairly and given what they are due."
+    },
+    {
+      "id": 15,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "Which of the following best shows selflessness?",
+      "options": {
+        "A": "Giving up personal time to help flood victims",
+        "B": "Buying new clothes for a party",
+        "C": "Voting only for a relative",
+        "D": "Asking for a reward before helping"
+      },
+      "correct_answer": "A",
+      "explanation": "Selflessness means putting the needs of others before one's own interest."
+    },
+    {
+      "id": 16,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "Rules that guide the behaviour of members of a profession are called",
+      "options": {
+        "A": "an electoral act",
+        "B": "a code of ethics",
+        "C": "a manifesto",
+        "D": "a treaty"
+      },
+      "correct_answer": "B",
+      "explanation": "Professional bodies use codes of ethics to define acceptable conduct."
+    },
+    {
+      "id": 17,
+      "topic": "Values",
+      "difficulty": "medium",
+      "question": "Discipline in a school is best shown when students",
+      "options": {
+        "A": "avoid taking part in all activities",
+        "B": "report to school whenever they like",
+        "C": "obey the rules even without supervision",
+        "D": "obey the rules only when watched"
+      },
+      "correct_answer": "C",
+      "explanation": "Discipline is self-control and orderly conduct that does not depend on supervision."
+    },
+    {
+      "id": 18,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "The Universal Declaration of Human Rights was adopted by the United Nations in",
+      "options": {
+        "A": "1979",
+        "B": "1960",
+        "C": "1945",
+        "D": "1948"
+      },
+      "correct_answer": "D",
+      "explanation": "The UN General Assembly adopted the declaration on 10 December 1948."
+    },
+    {
+      "id": 19,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "Human Rights Day is observed every year on",
+      "options": {
+        "A": "1 October",
+        "B": "12 June",
+        "C": "10 December",
+        "D": "29 May"
+      },
+      "correct_answer": "C",
+      "explanation": "The date marks the adoption of the Universal Declaration of Human Rights on 10 December 1948."
+    },
+    {
+      "id": 20,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "Fundamental human rights are found in which chapter of the 1999 Constitution of Nigeria?",
+      "options": {
+        "A": "Chapter II",
+        "B": "Chapter IV",
+        "C": "Chapter VI",
+        "D": "Chapter I"
+      },
+      "correct_answer": "B",
+      "explanation": "Chapter IV, covering Sections 33 to 46, contains the fundamental rights."
+    },
+    {
+      "id": 21,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "Human rights are described as inalienable because they",
+      "options": {
+        "A": "cannot rightly be taken away or given up",
+        "B": "must be paid for by citizens",
+        "C": "are granted only by the president",
+        "D": "apply to adults alone"
+      },
+      "correct_answer": "A",
+      "explanation": "Inalienable means that the rights belong to a person by virtue of being human."
+    },
+    {
+      "id": 22,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "Holding a suspect in custody for months without taking the person to court violates the right to",
+      "options": {
+        "A": "personal liberty",
+        "B": "freedom of worship",
+        "C": "peaceful assembly",
+        "D": "private property"
+      },
+      "correct_answer": "A",
+      "explanation": "Section 35 of the 1999 Constitution protects personal liberty and requires that arrested persons be taken to court within a reasonable time."
+    },
+    {
+      "id": 23,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "The principle that an accused person is innocent until proved guilty is part of the right to",
+      "options": {
+        "A": "freedom of association",
+        "B": "fair hearing",
+        "C": "dignity of the person",
+        "D": "freedom of movement"
+      },
+      "correct_answer": "B",
+      "explanation": "Section 36(5) of the 1999 Constitution presumes a person charged with an offence innocent until proved guilty."
+    },
+    {
+      "id": 24,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "Torture of a suspect by a security officer violates the right to",
+      "options": {
+        "A": "dignity of the human person",
+        "B": "freedom of expression",
+        "C": "own immovable property",
+        "D": "vote in an election"
+      },
+      "correct_answer": "A",
+      "explanation": "Section 34 of the 1999 Constitution forbids torture and inhuman or degrading treatment."
+    },
+    {
+      "id": 25,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "Which of these is a political right?",
+      "options": {
+        "A": "The right to contest an election",
+        "B": "The right to fair wages",
+        "C": "The right to health care",
+        "D": "The right to education"
+      },
+      "correct_answer": "A",
+      "explanation": "Voting, being voted for and joining a political party are political rights."
+    },
+    {
+      "id": 26,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "The right to work and to receive fair wages belongs to the group known as",
+      "options": {
+        "A": "religious rights",
+        "B": "economic rights",
+        "C": "political rights",
+        "D": "environmental rights"
+      },
+      "correct_answer": "B",
+      "explanation": "Economic rights concern a person's work, income and livelihood."
+    },
+    {
+      "id": 27,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "A person whose fundamental right has been violated should first seek redress in",
+      "options": {
+        "A": "a High Court",
+        "B": "the National Assembly",
+        "C": "the Electoral Commission",
+        "D": "a political party"
+      },
+      "correct_answer": "A",
+      "explanation": "Section 46 of the 1999 Constitution lets such a person apply to a High Court in the state concerned."
+    },
+    {
+      "id": 28,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "Human rights may be lawfully limited during",
+      "options": {
+        "A": "a public holiday",
+        "B": "a state of emergency",
+        "C": "a football competition",
+        "D": "a school vacation"
+      },
+      "correct_answer": "B",
+      "explanation": "Section 45 allows some rights to be restricted by measures that are reasonably justifiable during a period of emergency."
+    },
+    {
+      "id": 29,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "An order of court commanding that a detained person be brought before it is a writ of",
+      "options": {
+        "A": "certiorari",
+        "B": "prohibition",
+        "C": "mandamus",
+        "D": "habeas corpus"
+      },
+      "correct_answer": "D",
+      "explanation": "Habeas corpus protects personal liberty by making the authority justify the detention."
+    },
+    {
+      "id": 30,
+      "topic": "Human Rights",
+      "difficulty": "medium",
+      "question": "Which body was set up in Nigeria to promote and protect human rights?",
+      "options": {
+        "A": "National Human Rights Commission",
+        "B": "Federal Character Commission",
+        "C": "National Population Commission",
+        "D": "Revenue Mobilisation Commission"
+      },
+      "correct_answer": "A",
+      "explanation": "The National Human Rights Commission was established in 1995 to promote, protect and enforce human rights."
+    },
+    {
+      "id": 31,
+      "topic": "Law and Order",
+      "difficulty": "medium",
+      "question": "The main purpose of law in a society is to",
+      "options": {
+        "A": "reduce the number of courts",
+        "B": "increase the wealth of rulers",
+        "C": "regulate conduct and maintain order",
+        "D": "prevent people from travelling"
+      },
+      "correct_answer": "C",
+      "explanation": "Law sets rules of conduct so that people can live together peacefully."
+    },
+    {
+      "id": 32,
+      "topic": "Law and Order",
+      "difficulty": "medium",
+      "question": "Rules made by a local government council are called",
+      "options": {
+        "A": "bye-laws",
+        "B": "acts",
+        "C": "edicts",
+        "D": "decrees"
+      },
+      "correct_answer": "A",
+      "explanation": "Acts are made by the National Assembly, while bye-laws are made by local councils."
+    },
+    {
+      "id": 33,
+      "topic": "Law and Order",
+      "difficulty": "medium",
+      "question": "A law passed by the National Assembly and assented to by the president is called",
+      "options": {
+        "A": "an edict",
+        "B": "a bye-law",
+        "C": "an act",
+        "D": "a bill"
+      },
+      "correct_answer": "C",
+      "explanation": "A proposal is a bill until it is passed and assented to, when it becomes an act."
+    },
+    {
+      "id": 34,
+      "topic": "Law and Order",
+      "difficulty": "medium",
+      "question": "Laws made by a military government at the federal level were known as",
+      "options": {
+        "A": "conventions",
+        "B": "bye-laws",
+        "C": "decrees",
+        "D": "acts"
+      },
+      "correct_answer": "C",
+      "explanation": "Federal military governments ruled by decrees and military governors of states issued edicts."
+    },
+    {
+      "id": 35,
+      "topic": "Law and Order",
+      "difficulty": "medium",
+      "question": "Which body is responsible for interpreting the law?",
+      "options": {
+        "A": "The executive",
+        "B": "The civil service",
+        "C": "The judiciary",
+        "D": "The legislature"
+      },
+      "correct_answer": "C",
+      "explanation": "Courts interpret the law, the legislature makes it and the executive carries it out."
+    },
+    {
+      "id": 36,
+      "topic": "Law and Order",
+      "difficulty": "medium",
+      "question": "The highest court in Nigeria is the",
+      "options": {
+        "A": "Customary Court",
+        "B": "Court of Appeal",
+        "C": "Federal High Court",
+        "D": "Supreme Court"
+      },
+      "correct_answer": "D",
+      "explanation": "Decisions of the Supreme Court are final and bind all other courts."
+    },
+    {
+      "id": 37,
+      "topic": "Law and Order",
+      "difficulty": "medium",
+      "question": "A constitution is best defined as",
+      "options": {
+        "A": "a list of all the crimes in a country",
+        "B": "the basic law by which a country is governed",
+        "C": "a record of debates in parliament",
+        "D": "the programme of a political party"
+      },
+      "correct_answer": "B",
+      "explanation": "The constitution sets out the structure and powers of government and the rights of citizens."
+    },
+    {
+      "id": 38,
+      "topic": "Law and Order",
+      "difficulty": "medium",
+      "question": "If any other law conflicts with the constitution of Nigeria, that law is",
+      "options": {
+        "A": "void to the extent of the conflict",
+        "B": "valid for only four years",
+        "C": "superior to the constitution",
+        "D": "referred to the police"
+      },
+      "correct_answer": "A",
+      "explanation": "Section 1(3) of the 1999 Constitution makes the constitution supreme over any inconsistent law."
+    },
+    {
+      "id": 39,
+      "topic": "Rule of Law",
+      "difficulty": "medium",
+      "question": "The writer most closely associated with the modern idea of the rule of law is",
+      "options": {
+        "A": "Lord Lugard",
+        "B": "Karl Marx",
+        "C": "A. V. Dicey",
+        "D": "Adam Smith"
+      },
+      "correct_answer": "C",
+      "explanation": "Dicey explained the concept in his 1885 work on the law of the constitution."
+    },
+    {
+      "id": 40,
+      "topic": "Rule of Law",
+      "difficulty": "medium",
+      "question": "The rule of law means that",
+      "options": {
+        "A": "everyone is subject to the law",
+        "B": "judges make all the laws",
+        "C": "only the poor obey the law",
+        "D": "leaders are above the law"
+      },
+      "correct_answer": "A",
+      "explanation": "No person, whatever the rank, is above the law."
+    },
+    {
+      "id": 41,
+      "topic": "Rule of Law",
+      "difficulty": "medium",
+      "question": "Which of these is a principle of the rule of law?",
+      "options": {
+        "A": "Unlimited power of the ruler",
+        "B": "Secret trial of opponents",
+        "C": "Equality before the law",
+        "D": "Censorship of the press"
+      },
+      "correct_answer": "C",
+      "explanation": "Dicey's principles include supremacy of the law, equality before the law and protection of individual rights."
+    },
+    {
+      "id": 42,
+      "topic": "Rule of Law",
+      "difficulty": "medium",
+      "question": "Which of the following weakens the rule of law?",
+      "options": {
+        "A": "Disobedience of court orders by government",
+        "B": "An independent judiciary",
+        "C": "A free and responsible press",
+        "D": "Regular elections"
+      },
+      "correct_answer": "A",
+      "explanation": "The rule of law fails when those in power ignore the decisions of courts."
+    },
+    {
+      "id": 43,
+      "topic": "Rule of Law",
+      "difficulty": "medium",
+      "question": "The immunity granted to a serving president or governor is regarded as",
+      "options": {
+        "A": "a form of citizenship",
+        "B": "a type of franchise",
+        "C": "a breach of the constitution",
+        "D": "a limitation to the rule of law"
+      },
+      "correct_answer": "D",
+      "explanation": "Section 308 of the 1999 Constitution protects them from being sued or prosecuted while in office, which limits equality before the law."
+    },
+    {
+      "id": 44,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "The word democracy comes from Greek words meaning",
+      "options": {
+        "A": "rule by the rich",
+        "B": "rule by the people",
+        "C": "rule by one person",
+        "D": "rule by soldiers"
+      },
+      "correct_answer": "B",
+      "explanation": "Demos means people and kratos means power or rule."
+    },
+    {
+      "id": 45,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "Who described democracy as government of the people, by the people, for the people?",
+      "options": {
+        "A": "Nnamdi Azikiwe",
+        "B": "Abraham Lincoln",
+        "C": "Winston Churchill",
+        "D": "Nelson Mandela"
+      },
+      "correct_answer": "B",
+      "explanation": "Lincoln used the words in his Gettysburg Address of 1863."
+    },
+    {
+      "id": 46,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "Democracy in which citizens elect people to take decisions for them is called",
+      "options": {
+        "A": "direct democracy",
+        "B": "military rule",
+        "C": "absolute monarchy",
+        "D": "representative democracy"
+      },
+      "correct_answer": "D",
+      "explanation": "Large modern states use representative or indirect democracy."
+    },
+    {
+      "id": 47,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "Direct democracy was practised in the ancient city-state of",
+      "options": {
+        "A": "Timbuktu",
+        "B": "Cairo",
+        "C": "Babylon",
+        "D": "Athens"
+      },
+      "correct_answer": "D",
+      "explanation": "Male citizens of Athens met in an assembly to decide public matters."
+    },
+    {
+      "id": 48,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "Which of these is a feature of democracy?",
+      "options": {
+        "A": "A ban on opposition parties",
+        "B": "Periodic free and fair elections",
+        "C": "Life tenure for the president",
+        "D": "Rule by decree"
+      },
+      "correct_answer": "B",
+      "explanation": "Regular elections let the people choose and remove their leaders."
+    },
+    {
+      "id": 49,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "Nigeria's present civilian government, the Fourth Republic, began on",
+      "options": {
+        "A": "29 May 1999",
+        "B": "1 October 1960",
+        "C": "1 October 1979",
+        "D": "12 June 1993"
+      },
+      "correct_answer": "A",
+      "explanation": "Power passed from the military to an elected civilian government on 29 May 1999."
+    },
+    {
+      "id": 50,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "Democracy Day is now celebrated in Nigeria on",
+      "options": {
+        "A": "1 May",
+        "B": "12 June",
+        "C": "1 October",
+        "D": "29 May"
+      },
+      "correct_answer": "B",
+      "explanation": "The date was moved from 29 May to 12 June to honour the presidential election of 12 June 1993."
+    },
+    {
+      "id": 51,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "An organised group that seeks to win political power through elections is a",
+      "options": {
+        "A": "town council",
+        "B": "trade union",
+        "C": "political party",
+        "D": "pressure group"
+      },
+      "correct_answer": "C",
+      "explanation": "Pressure groups try to influence government but do not contest elections themselves."
+    },
+    {
+      "id": 52,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "A group that tries to influence government policy without seeking to rule is a",
+      "options": {
+        "A": "cabinet",
+        "B": "political party",
+        "C": "pressure group",
+        "D": "legislature"
+      },
+      "correct_answer": "C",
+      "explanation": "The Nigeria Labour Congress and the Nigerian Bar Association are examples."
+    },
+    {
+      "id": 53,
+      "topic": "Democracy",
+      "difficulty": "medium",
+      "question": "A written statement of what a political party plans to do in office is called a",
+      "options": {
+        "A": "gazette",
+        "B": "ballot",
+        "C": "constitution",
+        "D": "manifesto"
+      },
+      "correct_answer": "D",
+      "explanation": "Voters can use manifestos to compare parties and to hold them to account."
+    },
+    {
+      "id": 54,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "The minimum voting age in Nigeria is",
+      "options": {
+        "A": "16 years",
+        "B": "25 years",
+        "C": "21 years",
+        "D": "18 years"
+      },
+      "correct_answer": "D",
+      "explanation": "The 1999 Constitution gives the right to register and vote to citizens who have reached 18 years."
+    },
+    {
+      "id": 55,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "The body that conducts federal and state elections in Nigeria is",
+      "options": {
+        "A": "INEC",
+        "B": "EFCC",
+        "C": "NYSC",
+        "D": "NAFDAC"
+      },
+      "correct_answer": "A",
+      "explanation": "The Independent National Electoral Commission organises these elections, while state commissions conduct local government polls."
+    },
+    {
+      "id": 56,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "Local government elections in the states of Nigeria are conducted by",
+      "options": {
+        "A": "the Nigeria Police Force",
+        "B": "the National Assembly",
+        "C": "State Independent Electoral Commissions",
+        "D": "the National Population Commission"
+      },
+      "correct_answer": "C",
+      "explanation": "Each state has its own Independent Electoral Commission for local government elections."
+    },
+    {
+      "id": 57,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "The right to vote in public elections is known as",
+      "options": {
+        "A": "manifesto",
+        "B": "plebiscite",
+        "C": "quorum",
+        "D": "franchise"
+      },
+      "correct_answer": "D",
+      "explanation": "Franchise is also called suffrage."
+    },
+    {
+      "id": 58,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "When all qualified adult citizens can vote regardless of sex, wealth or religion, there is",
+      "options": {
+        "A": "proportional taxation",
+        "B": "a one-party state",
+        "C": "universal adult suffrage",
+        "D": "limited franchise"
+      },
+      "correct_answer": "C",
+      "explanation": "Universal adult suffrage removes barriers such as property, sex and education."
+    },
+    {
+      "id": 59,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "An election held to fill a seat that becomes vacant between general elections is a",
+      "options": {
+        "A": "by-election",
+        "B": "primary election",
+        "C": "run-off election",
+        "D": "referendum"
+      },
+      "correct_answer": "A",
+      "explanation": "A by-election may follow the death, resignation or removal of the holder of the seat."
+    },
+    {
+      "id": 60,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "An election in which members of a party choose their candidate is called a",
+      "options": {
+        "A": "primary election",
+        "B": "general election",
+        "C": "run-off election",
+        "D": "by-election"
+      },
+      "correct_answer": "A",
+      "explanation": "Party primaries take place before the general election."
+    },
+    {
+      "id": 61,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "A direct vote by the people on a single important issue is a",
+      "options": {
+        "A": "referendum",
+        "B": "caucus",
+        "C": "census",
+        "D": "coalition"
+      },
+      "correct_answer": "A",
+      "explanation": "A referendum lets citizens decide a specific question themselves."
+    },
+    {
+      "id": 62,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "Which of the following is an electoral malpractice?",
+      "options": {
+        "A": "Checking the voters' register",
+        "B": "Educating voters",
+        "C": "Buying of votes",
+        "D": "Counting votes in public"
+      },
+      "correct_answer": "C",
+      "explanation": "Vote buying corrupts the free choice of voters and is an offence."
+    },
+    {
+      "id": 63,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "The practice of drawing electoral boundaries to favour one party is called",
+      "options": {
+        "A": "lobbying",
+        "B": "gerrymandering",
+        "C": "zoning",
+        "D": "canvassing"
+      },
+      "correct_answer": "B",
+      "explanation": "The term comes from Governor Elbridge Gerry of Massachusetts in the United States."
+    },
+    {
+      "id": 64,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "Secret voting is important mainly because it",
+      "options": {
+        "A": "makes counting of votes unnecessary",
+        "B": "protects voters from intimidation",
+        "C": "removes the need for party agents",
+        "D": "allows people to vote many times"
+      },
+      "correct_answer": "B",
+      "explanation": "When a choice is secret, a voter is less likely to be threatened or punished for it."
+    },
+    {
+      "id": 65,
+      "topic": "Elections",
+      "difficulty": "medium",
+      "question": "After the Not Too Young To Run amendment, the minimum age for election as President of Nigeria is",
+      "options": {
+        "A": "35 years",
+        "B": "45 years",
+        "C": "40 years",
+        "D": "30 years"
+      },
+      "correct_answer": "A",
+      "explanation": "The 2018 amendment reduced the minimum age from 40 to 35 years."
+    },
+    {
+      "id": 66,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "Nigeria operates a system of government in which power is shared between federal and state governments. This is",
+      "options": {
+        "A": "confederation",
+        "B": "unitarism",
+        "C": "monarchy",
+        "D": "federalism"
+      },
+      "correct_answer": "D",
+      "explanation": "In a federation the constitution divides powers between the central and component governments."
+    },
+    {
+      "id": 67,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "The three arms of government are the legislature, the executive and the",
+      "options": {
+        "A": "press",
+        "B": "police",
+        "C": "civil service",
+        "D": "judiciary"
+      },
+      "correct_answer": "D",
+      "explanation": "The judiciary interprets the law and settles disputes."
+    },
+    {
+      "id": 68,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "The main function of the legislature is to",
+      "options": {
+        "A": "interpret laws",
+        "B": "make laws",
+        "C": "enforce laws",
+        "D": "punish offenders"
+      },
+      "correct_answer": "B",
+      "explanation": "The National Assembly and State Houses of Assembly make laws."
+    },
+    {
+      "id": 69,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "Nigeria's National Assembly is made up of the Senate and the",
+      "options": {
+        "A": "Council of State",
+        "B": "House of Representatives",
+        "C": "House of Chiefs",
+        "D": "Federal Executive Council"
+      },
+      "correct_answer": "B",
+      "explanation": "It is bicameral, which means that it has two chambers."
+    },
+    {
+      "id": 70,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "How many senators are in the Nigerian Senate?",
+      "options": {
+        "A": "36",
+        "B": "109",
+        "C": "774",
+        "D": "360"
+      },
+      "correct_answer": "B",
+      "explanation": "There are three senators from each of the 36 states and one from the Federal Capital Territory."
+    },
+    {
+      "id": 71,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "How many members are in the House of Representatives of Nigeria?",
+      "options": {
+        "A": "360",
+        "B": "300",
+        "C": "109",
+        "D": "774"
+      },
+      "correct_answer": "A",
+      "explanation": "Section 49 of the 1999 Constitution fixes the number at 360."
+    },
+    {
+      "id": 72,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "How many local government areas are recognised in the 1999 Constitution of Nigeria?",
+      "options": {
+        "A": "36",
+        "B": "768",
+        "C": "360",
+        "D": "109"
+      },
+      "correct_answer": "B",
+      "explanation": "Section 3(6) recognises 768 local government areas. The often quoted figure of 774 adds the six area councils of the FCT."
+    },
+    {
+      "id": 73,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "The principle that prevents one arm of government from holding all power is",
+      "options": {
+        "A": "separation of powers",
+        "B": "rule by decree",
+        "C": "collective responsibility",
+        "D": "delegated legislation"
+      },
+      "correct_answer": "A",
+      "explanation": "Separation of powers was popularised by the French writer Montesquieu."
+    },
+    {
+      "id": 74,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "When the legislature must approve ministers nominated by the president, this is an example of",
+      "options": {
+        "A": "universal suffrage",
+        "B": "devolution of powers",
+        "C": "judicial review",
+        "D": "checks and balances"
+      },
+      "correct_answer": "D",
+      "explanation": "Checks and balances let each arm limit the excesses of the others."
+    },
+    {
+      "id": 75,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "The power of a court to declare an act of government unconstitutional is called",
+      "options": {
+        "A": "prerogative of mercy",
+        "B": "assent",
+        "C": "judicial review",
+        "D": "impeachment"
+      },
+      "correct_answer": "C",
+      "explanation": "Judicial review allows courts to keep other arms within the constitution."
+    },
+    {
+      "id": 76,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "Matters on which only the federal government can make laws are on the",
+      "options": {
+        "A": "Residual List",
+        "B": "Order Paper",
+        "C": "Concurrent Legislative List",
+        "D": "Exclusive Legislative List"
+      },
+      "correct_answer": "D",
+      "explanation": "Defence, currency and foreign affairs are examples."
+    },
+    {
+      "id": 77,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "Subjects on which both federal and state governments can make laws are on the",
+      "options": {
+        "A": "Concurrent Legislative List",
+        "B": "Residual List",
+        "C": "Exclusive Legislative List",
+        "D": "Order Paper"
+      },
+      "correct_answer": "A",
+      "explanation": "Where a federal law and a state law conflict on such a subject, the federal law prevails."
+    },
+    {
+      "id": 78,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "Government departments staffed by career officers who carry out government policy form the",
+      "options": {
+        "A": "civil service",
+        "B": "cabinet",
+        "C": "judiciary",
+        "D": "legislature"
+      },
+      "correct_answer": "A",
+      "explanation": "Civil servants remain in office when elected governments change."
+    },
+    {
+      "id": 79,
+      "topic": "Government",
+      "difficulty": "medium",
+      "question": "Which quality requires civil servants to serve any government without taking sides in party politics?",
+      "options": {
+        "A": "Neutrality",
+        "B": "Permanence",
+        "C": "Anonymity",
+        "D": "Seniority"
+      },
+      "correct_answer": "A",
+      "explanation": "Political neutrality lets civil servants serve different governments faithfully."
+    },
+    {
+      "id": 80,
+      "topic": "Nationalism",
+      "difficulty": "medium",
+      "question": "Nigeria gained independence from Britain on",
+      "options": {
+        "A": "29 May 1999",
+        "B": "1 October 1960",
+        "C": "1 January 1914",
+        "D": "1 October 1963"
+      },
+      "correct_answer": "B",
+      "explanation": "Nigeria became independent on 1 October 1960 and a republic on 1 October 1963."
+    },
+    {
+      "id": 81,
+      "topic": "Nationalism",
+      "difficulty": "medium",
+      "question": "The Northern and Southern Protectorates of Nigeria were amalgamated in",
+      "options": {
+        "A": "1900",
+        "B": "1946",
+        "C": "1914",
+        "D": "1922"
+      },
+      "correct_answer": "C",
+      "explanation": "Lord Lugard carried out the amalgamation on 1 January 1914."
+    },
+    {
+      "id": 82,
+      "topic": "Nationalism",
+      "difficulty": "medium",
+      "question": "The Nigerian national flag was designed by",
+      "options": {
+        "A": "Wole Soyinka",
+        "B": "Herbert Macaulay",
+        "C": "Ben Enwonwu",
+        "D": "Taiwo Akinkunmi"
+      },
+      "correct_answer": "D",
+      "explanation": "Taiwo Akinkunmi won the design competition as a student in 1959."
+    },
+    {
+      "id": 83,
+      "topic": "National Symbols",
+      "difficulty": "medium",
+      "question": "The green colour in the Nigerian flag stands for",
+      "options": {
+        "A": "peace",
+        "B": "industry",
+        "C": "agriculture",
+        "D": "the rivers"
+      },
+      "correct_answer": "C",
+      "explanation": "Green represents the agricultural wealth of the land and white represents peace and unity."
+    },
+    {
+      "id": 84,
+      "topic": "National Symbols",
+      "difficulty": "medium",
+      "question": "The white colour in the Nigerian flag stands for",
+      "options": {
+        "A": "education",
+        "B": "mineral wealth",
+        "C": "military strength",
+        "D": "peace and unity"
+      },
+      "correct_answer": "D",
+      "explanation": "White represents peace and unity, while green represents agriculture."
+    },
+    {
+      "id": 85,
+      "topic": "National Symbols",
+      "difficulty": "medium",
+      "question": "The black shield on the Nigerian coat of arms represents",
+      "options": {
+        "A": "the fertile soil",
+        "B": "the night sky",
+        "C": "the armed forces",
+        "D": "the crude oil"
+      },
+      "correct_answer": "A",
+      "explanation": "The shield stands for fertile soil and the wavy white bands stand for the Rivers Niger and Benue."
+    },
+    {
+      "id": 86,
+      "topic": "National Symbols",
+      "difficulty": "medium",
+      "question": "The eagle on the Nigerian coat of arms stands for",
+      "options": {
+        "A": "dignity",
+        "B": "peace",
+        "C": "strength",
+        "D": "fertility"
+      },
+      "correct_answer": "C",
+      "explanation": "The eagle represents strength and the two horses represent dignity."
+    },
+    {
+      "id": 87,
+      "topic": "National Unity",
+      "difficulty": "medium",
+      "question": "The National Youth Service Corps was established in 1973 mainly to",
+      "options": {
+        "A": "conduct national elections",
+        "B": "provide jobs for retired workers",
+        "C": "promote national unity among graduates",
+        "D": "train soldiers for the army"
+      },
+      "correct_answer": "C",
+      "explanation": "NYSC began after the civil war to encourage reconciliation and integration."
+    },
+    {
+      "id": 88,
+      "topic": "National Unity",
+      "difficulty": "medium",
+      "question": "The federal character principle is intended to",
+      "options": {
+        "A": "give all posts to the largest group",
+        "B": "abolish the state governments",
+        "C": "ensure fair representation in public appointments",
+        "D": "select workers by age alone"
+      },
+      "correct_answer": "C",
+      "explanation": "Section 14(3) of the 1999 Constitution guards against domination by persons from a few states or groups."
+    },
+    {
+      "id": 89,
+      "topic": "National Unity",
+      "difficulty": "medium",
+      "question": "Love for one's country and willingness to serve it is called",
+      "options": {
+        "A": "imperialism",
+        "B": "tribalism",
+        "C": "nepotism",
+        "D": "patriotism"
+      },
+      "correct_answer": "D",
+      "explanation": "A patriotic citizen puts the interest of the nation first."
+    },
+    {
+      "id": 90,
+      "topic": "National Unity",
+      "difficulty": "medium",
+      "question": "Giving jobs to relatives without regard to merit is called",
+      "options": {
+        "A": "philanthropy",
+        "B": "nepotism",
+        "C": "patriotism",
+        "D": "federalism"
+      },
+      "correct_answer": "B",
+      "explanation": "Nepotism harms national unity because it denies others a fair chance."
+    },
+    {
+      "id": 91,
+      "topic": "Corruption",
+      "difficulty": "medium",
+      "question": "Which agency was set up in 2003 to investigate financial crimes in Nigeria?",
+      "options": {
+        "A": "NDLEA",
+        "B": "NAFDAC",
+        "C": "FRSC",
+        "D": "EFCC"
+      },
+      "correct_answer": "D",
+      "explanation": "The Economic and Financial Crimes Commission deals with offences such as money laundering and advance fee fraud."
+    },
+    {
+      "id": 92,
+      "topic": "Corruption",
+      "difficulty": "medium",
+      "question": "The ICPC was established to fight",
+      "options": {
+        "A": "drug abuse",
+        "B": "fake drugs",
+        "C": "corruption",
+        "D": "road accidents"
+      },
+      "correct_answer": "C",
+      "explanation": "The Independent Corrupt Practices and Other Related Offences Commission was set up in 2000."
+    },
+    {
+      "id": 93,
+      "topic": "Corruption",
+      "difficulty": "medium",
+      "question": "Transparency in public office means that officials",
+      "options": {
+        "A": "carry out public business openly",
+        "B": "hide records from citizens",
+        "C": "spend funds without a budget",
+        "D": "answer only to their friends"
+      },
+      "correct_answer": "A",
+      "explanation": "Openness allows citizens to see how decisions are made and how money is spent."
+    },
+    {
+      "id": 94,
+      "topic": "Corruption",
+      "difficulty": "medium",
+      "question": "When public officers are required to explain how they used public funds, this is",
+      "options": {
+        "A": "censorship",
+        "B": "delegation",
+        "C": "immunity",
+        "D": "accountability"
+      },
+      "correct_answer": "D",
+      "explanation": "Accountability makes office holders answerable for their actions."
+    },
+    {
+      "id": 95,
+      "topic": "Drug Abuse",
+      "difficulty": "medium",
+      "question": "The agency responsible for fighting the trade in hard drugs in Nigeria is",
+      "options": {
+        "A": "NAFDAC",
+        "B": "INEC",
+        "C": "ICPC",
+        "D": "NDLEA"
+      },
+      "correct_answer": "D",
+      "explanation": "The National Drug Law Enforcement Agency handles illicit drugs, while NAFDAC regulates food, medicines and similar products."
+    },
+    {
+      "id": 96,
+      "topic": "Drug Abuse",
+      "difficulty": "medium",
+      "question": "Drug abuse is best described as",
+      "options": {
+        "A": "selling drugs in a registered pharmacy",
+        "B": "storing medicine in a cool place",
+        "C": "taking medicine as the doctor directs",
+        "D": "using drugs in a harmful or wrong way"
+      },
+      "correct_answer": "D",
+      "explanation": "Taking drugs without need, in excess or without medical advice counts as abuse."
+    },
+    {
+      "id": 97,
+      "topic": "Drug Abuse",
+      "difficulty": "medium",
+      "question": "NAFDAC protects the public mainly by",
+      "options": {
+        "A": "regulating food and drugs",
+        "B": "arresting traffic offenders",
+        "C": "registering voters",
+        "D": "collecting income tax"
+      },
+      "correct_answer": "A",
+      "explanation": "The National Agency for Food and Drug Administration and Control checks the safety and quality of these products."
+    },
+    {
+      "id": 98,
+      "topic": "Human Trafficking",
+      "difficulty": "medium",
+      "question": "The agency set up in 2003 to fight human trafficking in Nigeria is",
+      "options": {
+        "A": "FRSC",
+        "B": "NAPTIP",
+        "C": "NIMASA",
+        "D": "NAFDAC"
+      },
+      "correct_answer": "B",
+      "explanation": "NAPTIP is the National Agency for the Prohibition of Trafficking in Persons."
+    },
+    {
+      "id": 99,
+      "topic": "Human Trafficking",
+      "difficulty": "medium",
+      "question": "A common method used by human traffickers to trap victims is",
+      "options": {
+        "A": "free vocational training by government",
+        "B": "public health campaigns",
+        "C": "issuing national identity cards",
+        "D": "false promises of good jobs abroad"
+      },
+      "correct_answer": "D",
+      "explanation": "Traffickers deceive victims with offers of work, study or marriage and then exploit them."
+    },
+    {
+      "id": 100,
+      "topic": "HIV and AIDS",
+      "difficulty": "medium",
+      "question": "HIV cannot be contracted through",
+      "options": {
+        "A": "sharing unsterilised needles",
+        "B": "unprotected sex with an infected person",
+        "C": "shaking hands",
+        "D": "transfusion of infected blood"
+      },
+      "correct_answer": "C",
+      "explanation": "HIV is not spread by casual contact such as handshakes, hugging or sharing plates."
+    },
+    {
+      "id": 101,
+      "topic": "HIV and AIDS",
+      "difficulty": "medium",
+      "question": "The best way to know one's HIV status is by",
+      "options": {
+        "A": "asking one's friends",
+        "B": "taking a medical test",
+        "C": "checking one's weight",
+        "D": "observing one's skin"
+      },
+      "correct_answer": "B",
+      "explanation": "A person may carry the virus for years without symptoms, so only a test can show it."
+    },
+    {
+      "id": 102,
+      "topic": "Social Issues",
+      "difficulty": "medium",
+      "question": "Rivalry and violence between secret student groups in schools is known as",
+      "options": {
+        "A": "activism",
+        "B": "unionism",
+        "C": "volunteerism",
+        "D": "cultism"
+      },
+      "correct_answer": "D",
+      "explanation": "Cultism leads to violence, expulsion and loss of life."
+    },
+    {
+      "id": 103,
+      "topic": "Social Issues",
+      "difficulty": "medium",
+      "question": "Which is the most peaceful way to resolve a community conflict?",
+      "options": {
+        "A": "Forced eviction",
+        "B": "Dialogue",
+        "C": "Boycott of talks",
+        "D": "Reprisal attack"
+      },
+      "correct_answer": "B",
+      "explanation": "Dialogue lets the parties explain their grievances and reach agreement without violence."
+    },
+    {
+      "id": 104,
+      "topic": "Social Issues",
+      "difficulty": "medium",
+      "question": "A neutral person who helps two sides in a dispute to reach their own agreement is a",
+      "options": {
+        "A": "mediator",
+        "B": "legislator",
+        "C": "plaintiff",
+        "D": "prosecutor"
+      },
+      "correct_answer": "A",
+      "explanation": "A mediator guides the discussion but does not impose a decision."
+    },
+    {
+      "id": 105,
+      "topic": "Youth Empowerment",
+      "difficulty": "medium",
+      "question": "Youth empowerment mainly aims to",
+      "options": {
+        "A": "give young people skills to support themselves",
+        "B": "keep young people out of school",
+        "C": "replace elders in every office",
+        "D": "stop young people from voting"
+      },
+      "correct_answer": "A",
+      "explanation": "Skills, education and access to resources help young people to become self-reliant."
+    },
+    {
+      "id": 106,
+      "topic": "Youth Empowerment",
+      "difficulty": "medium",
+      "question": "A person who sets up and manages a business while bearing its risks is",
+      "options": {
+        "A": "a civil servant",
+        "B": "an entrepreneur",
+        "C": "an apprentice",
+        "D": "a legislator"
+      },
+      "correct_answer": "B",
+      "explanation": "Entrepreneurs create jobs for themselves and others."
+    },
+    {
+      "id": 107,
+      "topic": "Civil Society",
+      "difficulty": "medium",
+      "question": "Popular participation in government is increased when citizens",
+      "options": {
+        "A": "ignore public affairs",
+        "B": "refuse to register to vote",
+        "C": "vote and attend town hall meetings",
+        "D": "leave all decisions to officials"
+      },
+      "correct_answer": "C",
+      "explanation": "Taking part in elections and public discussion lets citizens influence decisions."
+    },
+    {
+      "id": 108,
+      "topic": "Civil Society",
+      "difficulty": "medium",
+      "question": "Refusal by citizens to take part in elections is called political",
+      "options": {
+        "A": "apathy",
+        "B": "legitimacy",
+        "C": "socialisation",
+        "D": "mobilisation"
+      },
+      "correct_answer": "A",
+      "explanation": "Political apathy is a lack of interest in political activity."
+    },
+    {
+      "id": 109,
+      "topic": "Civil Society",
+      "difficulty": "medium",
+      "question": "Organisations that work for the public good without being part of government or seeking profit are",
+      "options": {
+        "A": "public corporations",
+        "B": "government ministries",
+        "C": "non-governmental organisations",
+        "D": "limited liability companies"
+      },
+      "correct_answer": "C",
+      "explanation": "NGOs often support education, health, human rights and the monitoring of elections."
+    },
+    {
+      "id": 110,
+      "topic": "Road Safety",
+      "difficulty": "medium",
+      "question": "The body responsible for safety on Nigerian highways is the",
+      "options": {
+        "A": "NDLEA",
+        "B": "NIMASA",
+        "C": "FRSC",
+        "D": "NAPTIP"
+      },
+      "correct_answer": "C",
+      "explanation": "The Federal Road Safety Corps was established in 1988 to prevent and reduce road accidents."
+    },
+    {
+      "id": 111,
+      "topic": "Road Safety",
+      "difficulty": "medium",
+      "question": "A red traffic light instructs a driver to",
+      "options": {
+        "A": "turn right",
+        "B": "stop",
+        "C": "speed up",
+        "D": "move with care"
+      },
+      "correct_answer": "B",
+      "explanation": "Red means stop, amber means get ready and green means go when the way is clear."
+    },
+    {
+      "id": 112,
+      "topic": "Rule of Law",
+      "difficulty": "medium",
+      "question": "An independent judiciary is one in which judges",
+      "options": {
+        "A": "belong to the ruling party",
+        "B": "take orders from the governor",
+        "C": "are elected by the police",
+        "D": "decide cases without outside control"
+      },
+      "correct_answer": "D",
+      "explanation": "Judges must be free from pressure so that they can decide cases fairly."
+    }
+  ]
+}

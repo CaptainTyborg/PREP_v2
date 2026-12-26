@@ -1,0 +1,2806 @@
+{
+  "subject": "Chemistry",
+  "total_questions": 200,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "The atomic number of an element is defined as the number of:",
+      "options": {
+        "A": "protons in the nucleus",
+        "B": "neutrons in the nucleus",
+        "C": "nucleons in the nucleus",
+        "D": "electrons in the outermost shell"
+      },
+      "correct_answer": "A",
+      "explanation": "The atomic number (Z) is the number of protons in the nucleus of an atom. In a neutral atom, it equals the number of electrons."
+    },
+    {
+      "id": 2,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "An element has atomic number 17 and mass number 35. How many neutrons does it have?",
+      "options": {
+        "A": "35",
+        "B": "18",
+        "C": "17",
+        "D": "52"
+      },
+      "correct_answer": "B",
+      "explanation": "Number of neutrons = Mass number - Atomic number = 35 - 17 = 18."
+    },
+    {
+      "id": 3,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "Isotopes are atoms of the same element that have the same number of protons but different numbers of:",
+      "options": {
+        "A": "protons",
+        "B": "electrons",
+        "C": "neutrons",
+        "D": "energy levels"
+      },
+      "correct_answer": "C",
+      "explanation": "Isotopes have the same atomic number (protons) but different mass numbers due to different numbers of neutrons."
+    },
+    {
+      "id": 4,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "The maximum number of electrons that can be accommodated in the second shell (n=2) is:",
+      "options": {
+        "A": "18",
+        "B": "2",
+        "C": "4",
+        "D": "8"
+      },
+      "correct_answer": "D",
+      "explanation": "Maximum electrons in a shell = 2n². For n=2: 2×4 = 8 electrons."
+    },
+    {
+      "id": 5,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "The electron configuration of chlorine (atomic number 17) is:",
+      "options": {
+        "A": "2, 7, 8",
+        "B": "2, 8, 8",
+        "C": "2, 9, 6",
+        "D": "2, 8, 7"
+      },
+      "correct_answer": "D",
+      "explanation": "Chlorine (Z=17) has configuration 2, 8, 7. It has 7 electrons in its outermost shell."
+    },
+    {
+      "id": 6,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "Which of the following particles has negligible mass and carries a negative charge?",
+      "options": {
+        "A": "Electron",
+        "B": "Proton",
+        "C": "Neutron",
+        "D": "Alpha particle"
+      },
+      "correct_answer": "A",
+      "explanation": "Electrons have negligible mass (1/1836 of a proton) and carry a negative charge of -1."
+    },
+    {
+      "id": 7,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "The nucleus of an atom contains which of the following particles?",
+      "options": {
+        "A": "Electrons and protons",
+        "B": "Electrons and neutrons",
+        "C": "Protons and neutrons",
+        "D": "Electrons only"
+      },
+      "correct_answer": "C",
+      "explanation": "The nucleus contains protons (positive charge) and neutrons (no charge). Electrons orbit outside the nucleus."
+    },
+    {
+      "id": 8,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "An ion X²⁺ has 18 electrons. What is the atomic number of element X?",
+      "options": {
+        "A": "18",
+        "B": "16",
+        "C": "20",
+        "D": "22"
+      },
+      "correct_answer": "C",
+      "explanation": "X²⁺ has lost 2 electrons. So neutral X has 18 + 2 = 20 electrons = 20 protons. Atomic number = 20 (Calcium)."
+    },
+    {
+      "id": 9,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "Elements in the same group of the periodic table have the same:",
+      "options": {
+        "A": "atomic mass",
+        "B": "number of valence electrons",
+        "C": "number of neutrons",
+        "D": "number of electron shells"
+      },
+      "correct_answer": "B",
+      "explanation": "Elements in the same group have the same number of valence (outermost shell) electrons and therefore similar chemical properties."
+    },
+    {
+      "id": 10,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "As you move across a period from left to right in the periodic table, atomic radius generally:",
+      "options": {
+        "A": "decreases",
+        "B": "first increases then decreases",
+        "C": "remains the same",
+        "D": "increases"
+      },
+      "correct_answer": "A",
+      "explanation": "Across a period, nuclear charge increases while electrons are added to the same shell, so atomic radius decreases due to increased nuclear attraction."
+    },
+    {
+      "id": 11,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "The noble gases are placed in Group:",
+      "options": {
+        "A": "VII",
+        "B": "0",
+        "C": "I",
+        "D": "IV"
+      },
+      "correct_answer": "B",
+      "explanation": "Noble gases (He, Ne, Ar, Kr, Xe, Rn) are in Group 0 (or Group VIII/18) of the periodic table."
+    },
+    {
+      "id": 12,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "Which of the following elements is a halogen?",
+      "options": {
+        "A": "Potassium",
+        "B": "Argon",
+        "C": "Sodium",
+        "D": "Bromine"
+      },
+      "correct_answer": "D",
+      "explanation": "Bromine (Br) is a halogen in Group VII. Halogens include F, Cl, Br, I, and At."
+    },
+    {
+      "id": 13,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "The first ionization energy generally increases across a period because:",
+      "options": {
+        "A": "nuclear charge increases",
+        "B": "atomic radius increases",
+        "C": "the number of electron shells increases",
+        "D": "valence electrons are further from the nucleus"
+      },
+      "correct_answer": "A",
+      "explanation": "Across a period, increasing nuclear charge with decreasing atomic radius means valence electrons are held more tightly, requiring more energy to remove."
+    },
+    {
+      "id": 14,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "Electronegativity generally increases:",
+      "options": {
+        "A": "up a group and across a period from right to left",
+        "B": "down a group and across a period from left to right",
+        "C": "down a group and across a period from right to left",
+        "D": "up a group and across a period from left to right"
+      },
+      "correct_answer": "D",
+      "explanation": "Electronegativity increases up a group (smaller atoms hold electrons more tightly) and across a period from left to right (increasing nuclear charge)."
+    },
+    {
+      "id": 15,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "Elements in Period 3 have electrons in how many shells?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4"
+      },
+      "correct_answer": "B",
+      "explanation": "Elements in Period 3 have electrons in 3 shells (n=1, 2, 3). The period number corresponds to the outermost shell."
+    },
+    {
+      "id": 16,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "An ionic bond is formed by the:",
+      "options": {
+        "A": "sharing of electrons between two atoms",
+        "B": "transfer of electrons from one atom to another",
+        "C": "sharing of protons between two atoms",
+        "D": "attraction between two non-metal atoms"
+      },
+      "correct_answer": "B",
+      "explanation": "Ionic bonds form when electrons are transferred from a metal to a non-metal, creating oppositely charged ions that attract each other."
+    },
+    {
+      "id": 17,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "Which of the following compounds contains a covalent bond?",
+      "options": {
+        "A": "H₂O",
+        "B": "MgO",
+        "C": "KBr",
+        "D": "NaCl"
+      },
+      "correct_answer": "A",
+      "explanation": "H₂O is a covalent compound — oxygen and hydrogen share electrons. NaCl, KBr, and MgO are ionic compounds."
+    },
+    {
+      "id": 18,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "A co-ordinate (dative) bond is formed when:",
+      "options": {
+        "A": "both shared electrons come from one atom",
+        "B": "electrons are transferred completely",
+        "C": "each atom contributes one electron to the bond",
+        "D": "two atoms share four electrons"
+      },
+      "correct_answer": "A",
+      "explanation": "In a dative (coordinate) bond, both electrons of the shared pair come from one atom (donor), as in NH₄⁺ formation."
+    },
+    {
+      "id": 19,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "The type of bonding present in a metal is called:",
+      "options": {
+        "A": "metallic bonding",
+        "B": "hydrogen bonding",
+        "C": "covalent bonding",
+        "D": "ionic bonding"
+      },
+      "correct_answer": "A",
+      "explanation": "Metallic bonding involves a lattice of positive ions surrounded by a 'sea' of delocalized electrons, which explains metals' conductivity and malleability."
+    },
+    {
+      "id": 20,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "Hydrogen bonding occurs between molecules that contain hydrogen bonded to a highly electronegative atom such as:",
+      "options": {
+        "A": "phosphorus or bromine",
+        "B": "oxygen",
+        "C": "carbon or hydrogen",
+        "D": "sulfur or chlorine"
+      },
+      "correct_answer": "B",
+      "explanation": "Hydrogen bonding forms when H is bonded to a highly electronegative atom (N, O, or F), which creates a strong dipole."
+    },
+    {
+      "id": 21,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "Which of the following has the highest melting point?",
+      "options": {
+        "A": "Sodium chloride",
+        "B": "Iodine",
+        "C": "Methane",
+        "D": "Ice"
+      },
+      "correct_answer": "A",
+      "explanation": "Ionic solids like NaCl have strong electrostatic attractions between ions and require more energy (higher melting point) to break down than molecular solids."
+    },
+    {
+      "id": 22,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "The shape of a water molecule (H₂O) is:",
+      "options": {
+        "A": "linear",
+        "B": "trigonal planar",
+        "C": "bent (V-shaped)",
+        "D": "tetrahedral"
+      },
+      "correct_answer": "C",
+      "explanation": "Water has 2 bonding pairs and 2 lone pairs. The lone pairs repel the bonding pairs, giving a bent (V-shaped) geometry with a bond angle of ~104.5°."
+    },
+    {
+      "id": 23,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "The molar mass of calcium carbonate (CaCO₃) is: (Ca=40, C=12, O=16)",
+      "options": {
+        "A": "100 g/mol",
+        "B": "84 g/mol",
+        "C": "68 g/mol",
+        "D": "116 g/mol"
+      },
+      "correct_answer": "A",
+      "explanation": "Molar mass of CaCO₃ = 40 + 12 + (16×3) = 40 + 12 + 48 = 100 g/mol."
+    },
+    {
+      "id": 24,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "How many moles are present in 22 g of carbon dioxide (CO₂)? (C=12, O=16)",
+      "options": {
+        "A": "2 mol",
+        "B": "0.5 mol",
+        "C": "1 mol",
+        "D": "0.25 mol"
+      },
+      "correct_answer": "B",
+      "explanation": "Molar mass of CO₂ = 12 + 32 = 44 g/mol. Moles = 22/44 = 0.5 mol."
+    },
+    {
+      "id": 25,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "Avogadro's number (constant) is approximately:",
+      "options": {
+        "A": "6.02 × 10²³",
+        "B": "3.01 × 10²³",
+        "C": "6.02 × 10²²",
+        "D": "1.66 × 10⁻²⁴"
+      },
+      "correct_answer": "A",
+      "explanation": "Avogadro's constant Nₐ = 6.02 × 10²³ mol⁻¹. It is the number of particles in one mole of a substance."
+    },
+    {
+      "id": 26,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "What volume does 2 moles of an ideal gas occupy at STP?",
+      "options": {
+        "A": "22.4 L",
+        "B": "44.8 L",
+        "C": "11.2 L",
+        "D": "33.6 L"
+      },
+      "correct_answer": "B",
+      "explanation": "At STP, 1 mole of gas = 22.4 L. Therefore 2 moles = 2 × 22.4 = 44.8 L."
+    },
+    {
+      "id": 27,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "In the reaction: 2H₂ + O₂ → 2H₂O, how many moles of water are produced from 4 moles of H₂?",
+      "options": {
+        "A": "6 mol",
+        "B": "2 mol",
+        "C": "8 mol",
+        "D": "4 mol"
+      },
+      "correct_answer": "D",
+      "explanation": "From the equation, 2 mol H₂ produces 2 mol H₂O. Therefore 4 mol H₂ produces 4 mol H₂O (1:1 ratio)."
+    },
+    {
+      "id": 28,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "The empirical formula of a compound with 40% carbon, 6.7% hydrogen, and 53.3% oxygen is: (C=12, H=1, O=16)",
+      "options": {
+        "A": "C₂H₄O₂",
+        "B": "CHO",
+        "C": "CH₂O",
+        "D": "C₂H₂O"
+      },
+      "correct_answer": "C",
+      "explanation": "Mole ratios: C=40/12=3.33, H=6.7/1=6.7, O=53.3/16=3.33. Dividing by 3.33 gives C:H:O = 1:2:1, so CH₂O."
+    },
+    {
+      "id": 29,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "The percentage by mass of nitrogen in ammonium nitrate (NH₄NO₃) is: (N=14, H=1, O=16)",
+      "options": {
+        "A": "17.5%",
+        "B": "35%",
+        "C": "28%",
+        "D": "14%"
+      },
+      "correct_answer": "B",
+      "explanation": "Molar mass of NH₄NO₃ = 14+4+14+48 = 80 g/mol. Mass of N = 2×14 = 28. % N = (28/80)×100 = 35%."
+    },
+    {
+      "id": 30,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "A solution containing 0.5 moles of solute in 500 cm³ of solution has a concentration of:",
+      "options": {
+        "A": "0.25 mol/L",
+        "B": "2.0 mol/L",
+        "C": "0.5 mol/L",
+        "D": "1.0 mol/L"
+      },
+      "correct_answer": "D",
+      "explanation": "Concentration = moles/volume(L) = 0.5/0.5 = 1.0 mol/L. (500 cm³ = 0.5 L)"
+    },
+    {
+      "id": 31,
+      "topic": "States of Matter",
+      "difficulty": "medium",
+      "question": "Which of the following best describes the arrangement of particles in a solid?",
+      "options": {
+        "A": "Far apart and completely at rest",
+        "B": "Far apart and moving at random",
+        "C": "Close together and vibrating in fixed positions",
+        "D": "Close together and sliding past one another"
+      },
+      "correct_answer": "C",
+      "explanation": "In solids, particles are closely packed in a regular arrangement and only vibrate about their fixed positions."
+    },
+    {
+      "id": 32,
+      "topic": "States of Matter",
+      "difficulty": "medium",
+      "question": "The process by which a solid changes directly to a gas without passing through the liquid state is called:",
+      "options": {
+        "A": "evaporation",
+        "B": "condensation",
+        "C": "sublimation",
+        "D": "melting"
+      },
+      "correct_answer": "C",
+      "explanation": "Sublimation is the direct conversion of a solid to a gas. Examples include iodine, naphthalene, and dry ice (CO₂)."
+    },
+    {
+      "id": 33,
+      "topic": "States of Matter",
+      "difficulty": "medium",
+      "question": "Which of the following substances undergoes sublimation?",
+      "options": {
+        "A": "Sugar",
+        "B": "Candle wax",
+        "C": "Common salt",
+        "D": "Iodine"
+      },
+      "correct_answer": "D",
+      "explanation": "Iodine undergoes sublimation — it converts directly from a purple solid to a purple vapour when heated."
+    },
+    {
+      "id": 34,
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "Boyle's Law states that at constant temperature, pressure and volume of a fixed gas are:",
+      "options": {
+        "A": "equal",
+        "B": "directly proportional",
+        "C": "independent",
+        "D": "inversely proportional"
+      },
+      "correct_answer": "D",
+      "explanation": "Boyle's Law: PV = constant (at constant T). Pressure and volume are inversely proportional."
+    },
+    {
+      "id": 35,
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "A gas has a volume of 300 cm³ at 27°C. What is its volume at 127°C at constant pressure?",
+      "options": {
+        "A": "225 cm³",
+        "B": "600 cm³",
+        "C": "400 cm³",
+        "D": "150 cm³"
+      },
+      "correct_answer": "C",
+      "explanation": "Charles' Law: V₁/T₁ = V₂/T₂. T₁=300K, T₂=400K. V₂ = 300×400/300 = 400 cm³."
+    },
+    {
+      "id": 36,
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "Graham's Law of diffusion states that the rate of diffusion of a gas is inversely proportional to the square root of its:",
+      "options": {
+        "A": "pressure",
+        "B": "temperature",
+        "C": "molar mass",
+        "D": "volume"
+      },
+      "correct_answer": "C",
+      "explanation": "Graham's Law: rate ∝ 1/√M. Lighter gases diffuse faster than heavier gases at the same temperature and pressure."
+    },
+    {
+      "id": 37,
+      "topic": "Gas Laws",
+      "difficulty": "medium",
+      "question": "At STP (Standard Temperature and Pressure), what is the temperature in Kelvin?",
+      "options": {
+        "A": "273 K",
+        "B": "100 K",
+        "C": "373 K",
+        "D": "0 K"
+      },
+      "correct_answer": "A",
+      "explanation": "STP is defined as 0°C (273 K) and 1 atm (101.325 kPa) pressure."
+    },
+    {
+      "id": 38,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "According to the Arrhenius definition, an acid is a substance that:",
+      "options": {
+        "A": "produces OH⁻ ions in aqueous solution",
+        "B": "produces H⁺ ions in aqueous solution",
+        "C": "donates electrons",
+        "D": "accepts protons"
+      },
+      "correct_answer": "B",
+      "explanation": "Arrhenius acids produce H⁺ (or H₃O⁺) ions when dissolved in water. Arrhenius bases produce OH⁻ ions."
+    },
+    {
+      "id": 39,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "According to the Brønsted-Lowry definition, a base is a substance that:",
+      "options": {
+        "A": "accepts protons (H⁺)",
+        "B": "produces OH⁻ ions in water",
+        "C": "donates electron pairs",
+        "D": "donates protons (H⁺)"
+      },
+      "correct_answer": "A",
+      "explanation": "Brønsted-Lowry base is a proton acceptor. The corresponding Brønsted-Lowry acid is a proton donor."
+    },
+    {
+      "id": 40,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "What is the pH of a neutral solution at 25°C?",
+      "options": {
+        "A": "0",
+        "B": "7",
+        "C": "14",
+        "D": "1"
+      },
+      "correct_answer": "B",
+      "explanation": "At 25°C, a neutral solution has [H⁺] = [OH⁻] = 10⁻⁷ mol/L, giving pH = -log(10⁻⁷) = 7."
+    },
+    {
+      "id": 41,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "The reaction between an acid and a base to form salt and water is called:",
+      "options": {
+        "A": "oxidation",
+        "B": "precipitation",
+        "C": "neutralization",
+        "D": "hydrolysis"
+      },
+      "correct_answer": "C",
+      "explanation": "Neutralization: Acid + Base → Salt + Water. For example, HCl + NaOH → NaCl + H₂O."
+    },
+    {
+      "id": 42,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "Which of the following is a strong acid?",
+      "options": {
+        "A": "Hydrochloric acid",
+        "B": "Carbonic acid",
+        "C": "Ethanoic acid",
+        "D": "Nitrous acid"
+      },
+      "correct_answer": "A",
+      "explanation": "HCl is a strong acid that fully dissociates in water. CH₃COOH, H₂CO₃, and HNO₂ are weak acids (partial dissociation)."
+    },
+    {
+      "id": 43,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "What is produced when sodium hydroxide reacts with hydrochloric acid?",
+      "options": {
+        "A": "Sodium hypochlorite and water",
+        "B": "Sodium chloride and water",
+        "C": "Sodium carbonate and water",
+        "D": "Sodium oxide and water"
+      },
+      "correct_answer": "B",
+      "explanation": "NaOH + HCl → NaCl + H₂O. The salt produced is sodium chloride (common salt)."
+    },
+    {
+      "id": 44,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "A solution with pH = 3 is:",
+      "options": {
+        "A": "acidic",
+        "B": "weakly basic",
+        "C": "strongly basic",
+        "D": "neutral"
+      },
+      "correct_answer": "A",
+      "explanation": "pH < 7 is acidic, pH = 7 is neutral, pH > 7 is basic. A pH of 3 is strongly acidic."
+    },
+    {
+      "id": 45,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "Which of the following indicators turns red in acidic solution and blue in basic solution?",
+      "options": {
+        "A": "Phenolphthalein",
+        "B": "Methyl orange",
+        "C": "Bromothymol blue",
+        "D": "Litmus"
+      },
+      "correct_answer": "D",
+      "explanation": "Litmus is red in acidic solution and blue in basic (alkaline) solution. It is a common acid-base indicator."
+    },
+    {
+      "id": 46,
+      "topic": "Oxidation and Reduction",
+      "difficulty": "medium",
+      "question": "Oxidation is defined in terms of electron transfer as:",
+      "options": {
+        "A": "gain of protons",
+        "B": "loss of protons",
+        "C": "gain of electrons",
+        "D": "loss of electrons"
+      },
+      "correct_answer": "D",
+      "explanation": "OIL RIG: Oxidation Is Loss (of electrons), Reduction Is Gain (of electrons)."
+    },
+    {
+      "id": 47,
+      "topic": "Oxidation and Reduction",
+      "difficulty": "medium",
+      "question": "In the reaction: Zn + CuSO₄ → ZnSO₄ + Cu, the zinc is:",
+      "options": {
+        "A": "oxidized",
+        "B": "reduced",
+        "C": "the oxidizing agent",
+        "D": "neither oxidized nor reduced"
+      },
+      "correct_answer": "A",
+      "explanation": "Zinc loses electrons (Zn → Zn²⁺), so it is oxidized. Zinc acts as the reducing agent."
+    },
+    {
+      "id": 48,
+      "topic": "Oxidation and Reduction",
+      "difficulty": "medium",
+      "question": "What is the oxidation number of sulfur in H₂SO₄?",
+      "options": {
+        "A": "+4",
+        "B": "+2",
+        "C": "+6",
+        "D": "-2"
+      },
+      "correct_answer": "C",
+      "explanation": "In H₂SO₄: 2(+1) + S + 4(-2) = 0 → 2 + S - 8 = 0 → S = +6."
+    },
+    {
+      "id": 49,
+      "topic": "Oxidation and Reduction",
+      "difficulty": "medium",
+      "question": "A reducing agent is a substance that:",
+      "options": {
+        "A": "gains electrons and is reduced",
+        "B": "loses electrons and is reduced",
+        "C": "gains electrons and is oxidized",
+        "D": "loses electrons and is oxidized"
+      },
+      "correct_answer": "D",
+      "explanation": "A reducing agent donates electrons to another substance (it is itself oxidized by losing electrons)."
+    },
+    {
+      "id": 50,
+      "topic": "Oxidation and Reduction",
+      "difficulty": "medium",
+      "question": "Which of the following is a common oxidizing agent?",
+      "options": {
+        "A": "Carbon(II) oxide gas",
+        "B": "Hydrogen gas at high temperature",
+        "C": "Carbon in the form of coke",
+        "D": "Potassium tetraoxomanganate(VII)"
+      },
+      "correct_answer": "D",
+      "explanation": "KMnO₄ (potassium permanganate) is a strong oxidizing agent. It readily accepts electrons and oxidizes other substances."
+    },
+    {
+      "id": 51,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "During electrolysis of dilute sulfuric acid, hydrogen gas is produced at the:",
+      "options": {
+        "A": "anode",
+        "B": "electrolyte surface",
+        "C": "both electrodes",
+        "D": "cathode"
+      },
+      "correct_answer": "D",
+      "explanation": "At the cathode (negative electrode), H⁺ ions gain electrons to form H₂ gas: 2H⁺ + 2e⁻ → H₂."
+    },
+    {
+      "id": 52,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "The anode in an electrolytic cell is connected to the:",
+      "options": {
+        "A": "voltmeter",
+        "B": "switch",
+        "C": "negative terminal of the battery",
+        "D": "positive terminal of the battery"
+      },
+      "correct_answer": "D",
+      "explanation": "The anode is the positive electrode and is connected to the positive terminal of the power supply. Oxidation occurs at the anode."
+    },
+    {
+      "id": 53,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "Faraday's first law of electrolysis states that the mass of substance deposited is proportional to:",
+      "options": {
+        "A": "the quantity of electricity passed",
+        "B": "the voltage applied",
+        "C": "the temperature of the electrolyte",
+        "D": "the concentration of the solution"
+      },
+      "correct_answer": "A",
+      "explanation": "Faraday's first law: mass deposited ∝ quantity of electricity (Q = It). More charge = more mass deposited."
+    },
+    {
+      "id": 54,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "During the electrolysis of copper sulfate solution using copper electrodes, the anode:",
+      "options": {
+        "A": "produces oxygen gas",
+        "B": "dissolves",
+        "C": "remains unchanged",
+        "D": "gains mass as copper deposits on it"
+      },
+      "correct_answer": "B",
+      "explanation": "With copper electrodes, the copper anode dissolves (Cu → Cu²⁺ + 2e⁻) while copper deposits on the cathode. This is used in copper purification."
+    },
+    {
+      "id": 55,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "The process of coating a metal object with another metal using electrolysis is called:",
+      "options": {
+        "A": "anodizing",
+        "B": "electroplating",
+        "C": "galvanizing",
+        "D": "smelting"
+      },
+      "correct_answer": "B",
+      "explanation": "Electroplating uses electrolysis to deposit a thin layer of metal (e.g., silver, gold, chromium) onto an object."
+    },
+    {
+      "id": 56,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "In a standard electrochemical cell, the electrode with the more negative standard electrode potential acts as the:",
+      "options": {
+        "A": "cathode",
+        "B": "anode",
+        "C": "reference electrode",
+        "D": "neutral electrode"
+      },
+      "correct_answer": "B",
+      "explanation": "The electrode with more negative potential has a stronger tendency to oxidize (lose electrons) and acts as the anode."
+    },
+    {
+      "id": 57,
+      "topic": "Chemical Equilibrium",
+      "difficulty": "medium",
+      "question": "Le Chatelier's principle states that when a system at equilibrium is disturbed, it will:",
+      "options": {
+        "A": "shift to increase the disturbance",
+        "B": "collapse and not restore equilibrium",
+        "C": "remain unchanged",
+        "D": "shift to reduce the effect of the change"
+      },
+      "correct_answer": "D",
+      "explanation": "Le Chatelier's principle: a system at equilibrium responds to a stress (change in concentration, pressure, or temperature) by shifting to minimize that change."
+    },
+    {
+      "id": 58,
+      "topic": "Chemical Equilibrium",
+      "difficulty": "medium",
+      "question": "For the reaction: N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing pressure will:",
+      "options": {
+        "A": "shift equilibrium to the left",
+        "B": "decrease the amount of ammonia",
+        "C": "have no effect",
+        "D": "shift equilibrium to the right"
+      },
+      "correct_answer": "D",
+      "explanation": "Increasing pressure shifts equilibrium toward the side with fewer moles of gas. Left has 4 moles, right has 2 moles, so equilibrium shifts right (more NH₃)."
+    },
+    {
+      "id": 59,
+      "topic": "Chemical Equilibrium",
+      "difficulty": "medium",
+      "question": "In the Haber process, iron is used as a:",
+      "options": {
+        "A": "product",
+        "B": "reactant",
+        "C": "solvent",
+        "D": "catalyst"
+      },
+      "correct_answer": "D",
+      "explanation": "Iron is the catalyst in the Haber process (N₂ + 3H₂ ⇌ 2NH₃). It speeds up the attainment of equilibrium without being consumed."
+    },
+    {
+      "id": 60,
+      "topic": "Chemical Equilibrium",
+      "difficulty": "medium",
+      "question": "Adding a catalyst to a reversible reaction at equilibrium:",
+      "options": {
+        "A": "increases the yield of products",
+        "B": "does not change the position of equilibrium",
+        "C": "shifts the equilibrium to the left",
+        "D": "shifts the equilibrium to the right"
+      },
+      "correct_answer": "B",
+      "explanation": "A catalyst speeds up both the forward and reverse reactions equally, so equilibrium is reached faster but the equilibrium position (yield) is unchanged."
+    },
+    {
+      "id": 61,
+      "topic": "Chemical Kinetics",
+      "difficulty": "medium",
+      "question": "Which of the following factors does NOT affect the rate of a chemical reaction?",
+      "options": {
+        "A": "Temperature",
+        "B": "Presence of a catalyst",
+        "C": "Concentration of reactants",
+        "D": "Colour of the reactants"
+      },
+      "correct_answer": "D",
+      "explanation": "The colour of reactants does not affect reaction rate. Rate is affected by temperature, concentration, catalyst, surface area, and light (for photochemical reactions)."
+    },
+    {
+      "id": 62,
+      "topic": "Chemical Kinetics",
+      "difficulty": "medium",
+      "question": "A catalyst increases reaction rate by:",
+      "options": {
+        "A": "changing the nature of the reactants",
+        "B": "increasing the temperature",
+        "C": "lowering the activation energy",
+        "D": "increasing the concentration of reactants"
+      },
+      "correct_answer": "C",
+      "explanation": "A catalyst provides an alternative reaction pathway with a lower activation energy, allowing more particles to react."
+    },
+    {
+      "id": 63,
+      "topic": "Chemical Kinetics",
+      "difficulty": "medium",
+      "question": "Increasing the temperature of a reaction increases the reaction rate mainly because:",
+      "options": {
+        "A": "the concentration of the reactants increases",
+        "B": "the number of collisions is greatly reduced",
+        "C": "the activation energy becomes lower",
+        "D": "more particles have enough energy to react"
+      },
+      "correct_answer": "D",
+      "explanation": "Higher temperature gives particles more kinetic energy, so a greater proportion have energy ≥ activation energy, leading to more successful collisions."
+    },
+    {
+      "id": 64,
+      "topic": "Chemical Kinetics",
+      "difficulty": "medium",
+      "question": "The minimum energy required for a chemical reaction to occur is called the:",
+      "options": {
+        "A": "bond energy",
+        "B": "lattice energy",
+        "C": "activation energy",
+        "D": "ionization energy"
+      },
+      "correct_answer": "C",
+      "explanation": "Activation energy is the minimum energy that colliding particles must possess for a reaction to occur."
+    },
+    {
+      "id": 65,
+      "topic": "Chemical Kinetics",
+      "difficulty": "medium",
+      "question": "Which of the following increases the rate of reaction between marble chips and hydrochloric acid?",
+      "options": {
+        "A": "Using larger marble chips",
+        "B": "Using more dilute acid",
+        "C": "Lowering the temperature",
+        "D": "Using powdered marble"
+      },
+      "correct_answer": "D",
+      "explanation": "Powdered marble has a larger surface area than chips, increasing the frequency of collisions and thus the reaction rate."
+    },
+    {
+      "id": 66,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "The general formula for alkanes is:",
+      "options": {
+        "A": "CₙHₙ",
+        "B": "CₙH₂ₙ₊₂",
+        "C": "CₙH₂ₙ₋₂",
+        "D": "CₙH₂ₙ"
+      },
+      "correct_answer": "B",
+      "explanation": "Alkanes (saturated hydrocarbons) have the general formula CₙH₂ₙ₊₂. E.g., methane CH₄ (n=1), ethane C₂H₆ (n=2)."
+    },
+    {
+      "id": 67,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "Which of the following is the correct name for CH₃CH₂CH₂CH₃?",
+      "options": {
+        "A": "Propane",
+        "B": "Butane",
+        "C": "Pentane",
+        "D": "Ethane"
+      },
+      "correct_answer": "B",
+      "explanation": "CH₃CH₂CH₂CH₃ has 4 carbon atoms — this is butane (C₄H₁₀)."
+    },
+    {
+      "id": 68,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "Alkenes differ from alkanes in that alkenes contain:",
+      "options": {
+        "A": "a carbon-carbon double bond",
+        "B": "a carbon-carbon triple bond",
+        "C": "benzene rings",
+        "D": "only single bonds"
+      },
+      "correct_answer": "A",
+      "explanation": "Alkenes contain at least one C=C double bond (unsaturated). The general formula is CₙH₂ₙ."
+    },
+    {
+      "id": 69,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "Ethyne (acetylene) belongs to which homologous series?",
+      "options": {
+        "A": "Alkenes",
+        "B": "Alkanes",
+        "C": "Arenes",
+        "D": "Alkynes"
+      },
+      "correct_answer": "D",
+      "explanation": "Ethyne (C₂H₂) is an alkyne — it contains a C≡C triple bond. Alkynes have the general formula CₙH₂ₙ₋₂."
+    },
+    {
+      "id": 70,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "The type of reaction that alkanes undergo with halogens in the presence of UV light is called:",
+      "options": {
+        "A": "substitution reaction",
+        "B": "elimination reaction",
+        "C": "addition reaction",
+        "D": "polymerization"
+      },
+      "correct_answer": "A",
+      "explanation": "Alkanes undergo free radical substitution with halogens (e.g., CH₄ + Cl₂ → CH₃Cl + HCl) in the presence of UV light."
+    },
+    {
+      "id": 71,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "Alkenes readily undergo addition reactions. Which of the following is an addition product of ethene and bromine?",
+      "options": {
+        "A": "Bromoethane",
+        "B": "Ethanol",
+        "C": "1,2-dibromoethane",
+        "D": "Ethanoic acid"
+      },
+      "correct_answer": "C",
+      "explanation": "CH₂=CH₂ + Br₂ → CH₂BrCH₂Br (1,2-dibromoethane). The bromine adds across the double bond."
+    },
+    {
+      "id": 72,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "The decolorization of bromine water is used as a test for:",
+      "options": {
+        "A": "alkanes",
+        "B": "carboxylic acids",
+        "C": "alcohols",
+        "D": "unsaturation"
+      },
+      "correct_answer": "D",
+      "explanation": "Alkenes decolorize bromine water (orange/yellow → colourless) due to addition across the C=C double bond. Alkanes do not decolorize bromine water at room temperature."
+    },
+    {
+      "id": 73,
+      "topic": "Organic Chemistry - Functional Groups",
+      "difficulty": "medium",
+      "question": "The functional group of alcohols is:",
+      "options": {
+        "A": "-CO-",
+        "B": "-COOH",
+        "C": "-CHO",
+        "D": "-OH"
+      },
+      "correct_answer": "D",
+      "explanation": "Alcohols contain the hydroxyl group (-OH) as the functional group. E.g., ethanol CH₃CH₂OH."
+    },
+    {
+      "id": 74,
+      "topic": "Organic Chemistry - Functional Groups",
+      "difficulty": "medium",
+      "question": "The functional group of carboxylic acids is:",
+      "options": {
+        "A": "-CHO",
+        "B": "-OH",
+        "C": "-COO-",
+        "D": "-COOH"
+      },
+      "correct_answer": "D",
+      "explanation": "Carboxylic acids contain the carboxyl group (-COOH). Ethanoic acid (CH₃COOH) is a common example."
+    },
+    {
+      "id": 75,
+      "topic": "Organic Chemistry - Functional Groups",
+      "difficulty": "medium",
+      "question": "Ethanol reacts with ethanoic acid in the presence of concentrated H₂SO₄ to produce:",
+      "options": {
+        "A": "ethane and water",
+        "B": "ethyl ethanoate and water",
+        "C": "ethanoic acid and water",
+        "D": "diethyl ether"
+      },
+      "correct_answer": "B",
+      "explanation": "Esterification: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Ethyl ethanoate (a sweet-smelling ester) is produced."
+    },
+    {
+      "id": 76,
+      "topic": "Organic Chemistry - Functional Groups",
+      "difficulty": "medium",
+      "question": "The product of the complete combustion of ethanol (C₂H₅OH) is:",
+      "options": {
+        "A": "CO and H₂O",
+        "B": "CO₂ and H₂",
+        "C": "C and H₂O",
+        "D": "CO₂ and H₂O"
+      },
+      "correct_answer": "D",
+      "explanation": "Complete combustion of any organic compound containing only C, H, and O gives CO₂ and H₂O: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O."
+    },
+    {
+      "id": 77,
+      "topic": "Organic Chemistry - Functional Groups",
+      "difficulty": "medium",
+      "question": "Aldehydes contain which functional group?",
+      "options": {
+        "A": "-CO-",
+        "B": "-OH",
+        "C": "-CHO",
+        "D": "-COOH"
+      },
+      "correct_answer": "C",
+      "explanation": "Aldehydes contain the -CHO (formyl) group at the end of a carbon chain. E.g., methanal (HCHO), ethanal (CH₃CHO)."
+    },
+    {
+      "id": 78,
+      "topic": "Organic Chemistry - Functional Groups",
+      "difficulty": "medium",
+      "question": "Fehling's solution is used to distinguish between:",
+      "options": {
+        "A": "saturated and unsaturated fats",
+        "B": "aldehydes and ketones",
+        "C": "alcohols and carboxylic acids",
+        "D": "alkanes and alkenes"
+      },
+      "correct_answer": "B",
+      "explanation": "Fehling's solution is reduced by aldehydes (giving a brick-red precipitate of Cu₂O) but not by ketones."
+    },
+    {
+      "id": 79,
+      "topic": "Organic Chemistry - Polymers",
+      "difficulty": "medium",
+      "question": "The process by which small molecules (monomers) join together to form a large molecule is called:",
+      "options": {
+        "A": "saponification",
+        "B": "polymerization",
+        "C": "hydrolysis",
+        "D": "esterification"
+      },
+      "correct_answer": "B",
+      "explanation": "Polymerization is the process of joining many monomers together to form a polymer. Addition and condensation polymerization are the two main types."
+    },
+    {
+      "id": 80,
+      "topic": "Organic Chemistry - Polymers",
+      "difficulty": "medium",
+      "question": "Polythene (polyethylene) is made from which monomer?",
+      "options": {
+        "A": "Styrene",
+        "B": "Ethene",
+        "C": "Chloroethene",
+        "D": "Propene"
+      },
+      "correct_answer": "B",
+      "explanation": "Polythene is made by addition polymerization of ethene (CH₂=CH₂) monomers: n(CH₂=CH₂) → -(CH₂-CH₂)ₙ-."
+    },
+    {
+      "id": 81,
+      "topic": "Organic Chemistry - Polymers",
+      "difficulty": "medium",
+      "question": "Nylon is an example of which type of polymer?",
+      "options": {
+        "A": "Elastomer",
+        "B": "Addition polymer",
+        "C": "Natural polymer",
+        "D": "Condensation polymer"
+      },
+      "correct_answer": "D",
+      "explanation": "Nylon is a condensation polymer (polyamide) formed from diamines and dicarboxylic acids, with water eliminated during polymerization."
+    },
+    {
+      "id": 82,
+      "topic": "Organic Chemistry - Polymers",
+      "difficulty": "medium",
+      "question": "Proteins are natural polymers made up of which monomers?",
+      "options": {
+        "A": "Nucleotides",
+        "B": "Fatty acids",
+        "C": "Glucose units",
+        "D": "Amino acids"
+      },
+      "correct_answer": "D",
+      "explanation": "Proteins are condensation polymers of amino acids linked by peptide bonds (-CO-NH-)."
+    },
+    {
+      "id": 83,
+      "topic": "Water and Solutions",
+      "difficulty": "medium",
+      "question": "Hard water is water that does not easily lather with soap because it contains dissolved:",
+      "options": {
+        "A": "iron oxide",
+        "B": "sodium chloride",
+        "C": "potassium sulfate",
+        "D": "calcium or magnesium salts"
+      },
+      "correct_answer": "D",
+      "explanation": "Hard water contains Ca²⁺ and Mg²⁺ ions which react with soap to form an insoluble scum instead of lather."
+    },
+    {
+      "id": 84,
+      "topic": "Water and Solutions",
+      "difficulty": "medium",
+      "question": "Temporary hardness of water can be removed by:",
+      "options": {
+        "A": "filtering",
+        "B": "adding sodium chloride",
+        "C": "boiling",
+        "D": "adding more soap"
+      },
+      "correct_answer": "C",
+      "explanation": "Temporary hardness (due to Ca(HCO₃)₂) is removed by boiling: Ca(HCO₃)₂ → CaCO₃↓ + H₂O + CO₂."
+    },
+    {
+      "id": 85,
+      "topic": "Water and Solutions",
+      "difficulty": "medium",
+      "question": "Permanent hardness of water is caused by dissolved:",
+      "options": {
+        "A": "calcium carbonate",
+        "B": "calcium sulfate and magnesium chloride",
+        "C": "calcium hydrogencarbonate",
+        "D": "sodium chloride"
+      },
+      "correct_answer": "B",
+      "explanation": "Permanent hardness is caused by Ca²⁺ and Mg²⁺ from sulfates and chlorides, which cannot be removed by boiling."
+    },
+    {
+      "id": 86,
+      "topic": "Water and Solutions",
+      "difficulty": "medium",
+      "question": "A saturated solution is one that:",
+      "options": {
+        "A": "contains two or more solutes in the same solvent",
+        "B": "is heated until it begins to boil in an open container",
+        "C": "has only a very small amount of solute dissolved in it",
+        "D": "contains as much solute as can dissolve at that temperature"
+      },
+      "correct_answer": "D",
+      "explanation": "A saturated solution contains the maximum amount of solute dissolved at a specific temperature. Adding more solute will cause it to remain undissolved."
+    },
+    {
+      "id": 87,
+      "topic": "Metals and Their Properties",
+      "difficulty": "medium",
+      "question": "The reactivity series of metals ranks metals in order of:",
+      "options": {
+        "A": "their hardness",
+        "B": "ease of losing electrons",
+        "C": "their density",
+        "D": "their melting points"
+      },
+      "correct_answer": "B",
+      "explanation": "The reactivity series ranks metals by their tendency to undergo oxidation (lose electrons) and react with water, acids, and oxygen."
+    },
+    {
+      "id": 88,
+      "topic": "Metals and Their Properties",
+      "difficulty": "medium",
+      "question": "Which of the following metals reacts vigorously with cold water to produce hydrogen gas?",
+      "options": {
+        "A": "Gold",
+        "B": "Iron",
+        "C": "Sodium",
+        "D": "Copper"
+      },
+      "correct_answer": "C",
+      "explanation": "Sodium reacts vigorously with cold water: 2Na + 2H₂O → 2NaOH + H₂↑. It is in the highly reactive group of metals."
+    },
+    {
+      "id": 89,
+      "topic": "Metals and Their Properties",
+      "difficulty": "medium",
+      "question": "Which metal is extracted from bauxite (Al₂O₃) by electrolysis?",
+      "options": {
+        "A": "Aluminium",
+        "B": "Zinc",
+        "C": "Copper",
+        "D": "Iron"
+      },
+      "correct_answer": "A",
+      "explanation": "Aluminium is extracted from bauxite (aluminium oxide) by electrolytic reduction in the Hall-Héroult process."
+    },
+    {
+      "id": 90,
+      "topic": "Metals and Their Properties",
+      "difficulty": "medium",
+      "question": "Iron is extracted from its ore (haematite, Fe₂O₃) in a:",
+      "options": {
+        "A": "open-hearth furnace",
+        "B": "reverberatory furnace",
+        "C": "electrolytic cell",
+        "D": "blast furnace"
+      },
+      "correct_answer": "D",
+      "explanation": "Iron is extracted from its oxide ore (haematite, Fe₂O₃) by reduction with carbon (coke) in a blast furnace."
+    },
+    {
+      "id": 91,
+      "topic": "Metals and Their Properties",
+      "difficulty": "medium",
+      "question": "Galvanizing is the process of coating iron with:",
+      "options": {
+        "A": "zinc",
+        "B": "chromium",
+        "C": "tin",
+        "D": "copper"
+      },
+      "correct_answer": "A",
+      "explanation": "Galvanizing coats iron or steel with zinc to protect it from rusting. Zinc acts as a sacrificial metal."
+    },
+    {
+      "id": 92,
+      "topic": "Metals and Their Properties",
+      "difficulty": "medium",
+      "question": "Rusting of iron requires the presence of:",
+      "options": {
+        "A": "oxygen and water",
+        "B": "water only",
+        "C": "carbon dioxide",
+        "D": "oxygen only"
+      },
+      "correct_answer": "A",
+      "explanation": "Rusting requires both oxygen and water. The product is hydrated iron(III) oxide Fe₂O₃·nH₂O (rust)."
+    },
+    {
+      "id": 93,
+      "topic": "Non-metals",
+      "difficulty": "medium",
+      "question": "Chlorine gas is prepared in the laboratory by the reaction of:",
+      "options": {
+        "A": "sodium hydroxide with dilute hydrochloric acid",
+        "B": "manganese(IV) oxide with concentrated hydrochloric acid",
+        "C": "sodium chloride with cold water in a flask",
+        "D": "zinc with dilute hydrochloric acid at room temperature"
+      },
+      "correct_answer": "B",
+      "explanation": "Cl₂ is prepared in the lab: MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂↑. MnO₂ oxidizes HCl to Cl₂."
+    },
+    {
+      "id": 94,
+      "topic": "Non-metals",
+      "difficulty": "medium",
+      "question": "Sulfur dioxide (SO₂) is produced when:",
+      "options": {
+        "A": "sulfur dissolves in water",
+        "B": "sulfur reacts with acids",
+        "C": "sulfur burns in oxygen",
+        "D": "sulfur reacts with bases"
+      },
+      "correct_answer": "C",
+      "explanation": "S + O₂ → SO₂. Sulfur dioxide is produced when sulfur burns in oxygen or when sulfur-containing fuels are burned."
+    },
+    {
+      "id": 95,
+      "topic": "Non-metals",
+      "difficulty": "medium",
+      "question": "Which of the following is the correct product when nitrogen dioxide dissolves in water?",
+      "options": {
+        "A": "Nitrous acid only",
+        "B": "Ammonia and nitrogen gas",
+        "C": "Nitric acid only",
+        "D": "Nitric acid and nitrous acid"
+      },
+      "correct_answer": "D",
+      "explanation": "2NO₂ + H₂O → HNO₃ + HNO₂. Nitrogen dioxide is a mixed acid anhydride, so it forms both nitric acid and nitrous acid with water."
+    },
+    {
+      "id": 96,
+      "topic": "Non-metals",
+      "difficulty": "medium",
+      "question": "The Haber process is used to manufacture:",
+      "options": {
+        "A": "ammonia",
+        "B": "sulfuric acid",
+        "C": "hydrogen chloride",
+        "D": "nitric acid"
+      },
+      "correct_answer": "A",
+      "explanation": "The Haber process manufactures ammonia: N₂ + 3H₂ ⇌ 2NH₃, using an iron catalyst at ~450°C and 200 atm."
+    },
+    {
+      "id": 97,
+      "topic": "Non-metals",
+      "difficulty": "medium",
+      "question": "The Contact process is used to manufacture:",
+      "options": {
+        "A": "ammonia",
+        "B": "sulfuric acid",
+        "C": "hydrogen",
+        "D": "chlorine"
+      },
+      "correct_answer": "B",
+      "explanation": "The Contact process manufactures sulfuric acid (H₂SO₄). SO₂ is oxidized to SO₃ over a vanadium(V) oxide catalyst."
+    },
+    {
+      "id": 98,
+      "topic": "Non-metals",
+      "difficulty": "medium",
+      "question": "Carbon dioxide turns limewater:",
+      "options": {
+        "A": "milky",
+        "B": "yellow",
+        "C": "blue",
+        "D": "red"
+      },
+      "correct_answer": "A",
+      "explanation": "CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O. The white precipitate of CaCO₃ turns limewater milky. This is the test for CO₂."
+    },
+    {
+      "id": 99,
+      "topic": "Air and Combustion",
+      "difficulty": "medium",
+      "question": "The approximate percentage of nitrogen in dry air is:",
+      "options": {
+        "A": "21%",
+        "B": "1%",
+        "C": "78%",
+        "D": "0.03%"
+      },
+      "correct_answer": "C",
+      "explanation": "Dry air is approximately 78% nitrogen, 21% oxygen, 0.9% argon, and 0.04% CO₂."
+    },
+    {
+      "id": 100,
+      "topic": "Air and Combustion",
+      "difficulty": "medium",
+      "question": "Incomplete combustion of hydrocarbons produces:",
+      "options": {
+        "A": "CO and H₂O",
+        "B": "CO₂ and H₂O only",
+        "C": "N₂ and H₂O",
+        "D": "SO₂ and H₂O"
+      },
+      "correct_answer": "A",
+      "explanation": "Incomplete combustion (insufficient oxygen) produces carbon monoxide (CO) and water instead of CO₂ and water."
+    },
+    {
+      "id": 101,
+      "topic": "Air and Combustion",
+      "difficulty": "medium",
+      "question": "The main cause of acid rain is the emission of:",
+      "options": {
+        "A": "CO and H₂",
+        "B": "SO₂ and NOₓ",
+        "C": "O₃ and N₂",
+        "D": "CO₂ and water vapour"
+      },
+      "correct_answer": "B",
+      "explanation": "Acid rain is caused by SO₂ (from burning fossil fuels) and NOₓ (from car engines) dissolving in rain water to form sulfuric and nitric acids."
+    },
+    {
+      "id": 102,
+      "topic": "Air and Combustion",
+      "difficulty": "medium",
+      "question": "The greenhouse gas most responsible for global warming is:",
+      "options": {
+        "A": "Nitrogen",
+        "B": "Carbon dioxide",
+        "C": "Argon",
+        "D": "Oxygen"
+      },
+      "correct_answer": "B",
+      "explanation": "Carbon dioxide (CO₂) is the primary greenhouse gas contributing to global warming, mainly from burning fossil fuels."
+    },
+    {
+      "id": 103,
+      "topic": "Separation Techniques",
+      "difficulty": "medium",
+      "question": "The technique used to separate a mixture of miscible liquids with different boiling points is:",
+      "options": {
+        "A": "chromatography",
+        "B": "fractional distillation",
+        "C": "crystallization",
+        "D": "filtration"
+      },
+      "correct_answer": "B",
+      "explanation": "Fractional distillation separates miscible liquids (like ethanol and water) that have different but close boiling points."
+    },
+    {
+      "id": 104,
+      "topic": "Separation Techniques",
+      "difficulty": "medium",
+      "question": "Paper chromatography is used to separate:",
+      "options": {
+        "A": "immiscible liquids",
+        "B": "insoluble solids from a liquid",
+        "C": "dissolved coloured substances",
+        "D": "gases from liquids"
+      },
+      "correct_answer": "C",
+      "explanation": "Chromatography separates mixtures based on different rates of movement through a stationary phase. It is commonly used for coloured substances."
+    },
+    {
+      "id": 105,
+      "topic": "Separation Techniques",
+      "difficulty": "medium",
+      "question": "Which technique would you use to obtain salt crystals from a salt solution?",
+      "options": {
+        "A": "Evaporation and crystallization",
+        "B": "Distillation",
+        "C": "Sublimation",
+        "D": "Filtration"
+      },
+      "correct_answer": "A",
+      "explanation": "Salt crystals are obtained from solution by evaporation (to concentrate) and then crystallization (slow cooling to form crystals)."
+    },
+    {
+      "id": 106,
+      "topic": "Separation Techniques",
+      "difficulty": "medium",
+      "question": "The Rf value in paper chromatography is calculated as:",
+      "options": {
+        "A": "distance moved by spot ÷ distance moved by solvent",
+        "B": "area of the spot ÷ total area of the paper",
+        "C": "mass of the spot ÷ total mass of the mixture",
+        "D": "distance moved by solvent ÷ distance moved by spot"
+      },
+      "correct_answer": "A",
+      "explanation": "Rf = distance moved by spot / distance moved by solvent front. It is always less than or equal to 1."
+    },
+    {
+      "id": 107,
+      "topic": "Thermochemistry",
+      "difficulty": "medium",
+      "question": "An exothermic reaction is one that:",
+      "options": {
+        "A": "absorbs heat from the surroundings",
+        "B": "requires an increase in temperature to proceed",
+        "C": "produces no energy change",
+        "D": "releases heat to the surroundings"
+      },
+      "correct_answer": "D",
+      "explanation": "Exothermic reactions release energy (heat) to the surroundings, causing a temperature increase. ΔH is negative."
+    },
+    {
+      "id": 108,
+      "topic": "Thermochemistry",
+      "difficulty": "medium",
+      "question": "The standard enthalpy of combustion of a substance is the heat released when:",
+      "options": {
+        "A": "one gram reacts with excess oxygen",
+        "B": "one mole burns completely in oxygen",
+        "C": "one gram is heated to its boiling point",
+        "D": "one mole dissolves in excess water"
+      },
+      "correct_answer": "B",
+      "explanation": "Standard enthalpy of combustion (ΔH°c) is the enthalpy change when 1 mole of a substance completely combusts at 25°C and 1 atm."
+    },
+    {
+      "id": 109,
+      "topic": "Thermochemistry",
+      "difficulty": "medium",
+      "question": "Hess's Law states that:",
+      "options": {
+        "A": "the enthalpy change depends on the route taken",
+        "B": "heat is released in every chemical reaction",
+        "C": "endothermic reactions can always be reversed",
+        "D": "the enthalpy change does not depend on the route taken"
+      },
+      "correct_answer": "D",
+      "explanation": "Hess's Law: the total enthalpy change for a reaction is independent of the pathway — it depends only on the initial and final states."
+    },
+    {
+      "id": 110,
+      "topic": "Thermochemistry",
+      "difficulty": "medium",
+      "question": "An endothermic reaction has a:",
+      "options": {
+        "A": "positive enthalpy change",
+        "B": "negative enthalpy change (ΔH < 0)",
+        "C": "decreasing enthalpy change with time",
+        "D": "zero enthalpy change"
+      },
+      "correct_answer": "A",
+      "explanation": "Endothermic reactions absorb heat from the surroundings, giving a positive ΔH value (products have more energy than reactants)."
+    },
+    {
+      "id": 111,
+      "topic": "Chemical Reactions - Types",
+      "difficulty": "medium",
+      "question": "A precipitation reaction involves the formation of:",
+      "options": {
+        "A": "a liquid from two gases",
+        "B": "a new acid",
+        "C": "a gas",
+        "D": "an insoluble solid"
+      },
+      "correct_answer": "D",
+      "explanation": "Precipitation forms an insoluble solid (precipitate) when two solutions are mixed. E.g., AgNO₃ + NaCl → AgCl↓ + NaNO₃."
+    },
+    {
+      "id": 112,
+      "topic": "Chemical Reactions - Types",
+      "difficulty": "medium",
+      "question": "Which type of reaction involves the breakdown of a single compound into two or more simpler substances?",
+      "options": {
+        "A": "Decomposition reaction",
+        "B": "Double decomposition",
+        "C": "Displacement reaction",
+        "D": "Synthesis reaction"
+      },
+      "correct_answer": "A",
+      "explanation": "Decomposition: one compound breaks down into simpler substances. E.g., 2H₂O₂ → 2H₂O + O₂↑."
+    },
+    {
+      "id": 113,
+      "topic": "Chemical Reactions - Types",
+      "difficulty": "medium",
+      "question": "In a displacement reaction, a more reactive metal displaces a less reactive metal from its:",
+      "options": {
+        "A": "hydroxide",
+        "B": "oxide",
+        "C": "carbonate",
+        "D": "salt solution"
+      },
+      "correct_answer": "D",
+      "explanation": "A more reactive metal displaces a less reactive metal from its salt solution. E.g., Zn + CuSO₄ → ZnSO₄ + Cu."
+    },
+    {
+      "id": 114,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "The gas that produces a white precipitate with limewater is:",
+      "options": {
+        "A": "Carbon dioxide",
+        "B": "Nitrogen",
+        "C": "Hydrogen",
+        "D": "Oxygen"
+      },
+      "correct_answer": "A",
+      "explanation": "CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O. The milky white precipitate is CaCO₃. This is the standard test for CO₂."
+    },
+    {
+      "id": 115,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "A gas that relights a glowing splint is:",
+      "options": {
+        "A": "Carbon dioxide",
+        "B": "Nitrogen",
+        "C": "Hydrogen",
+        "D": "Oxygen"
+      },
+      "correct_answer": "D",
+      "explanation": "Oxygen supports combustion and will relight a glowing wooden splint. This is the standard lab test for oxygen."
+    },
+    {
+      "id": 116,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "Hydrogen gas burns with a:",
+      "options": {
+        "A": "blue flame that produces a black deposit",
+        "B": "yellow flame producing CO₂",
+        "C": "green flame",
+        "D": "squeaky pop when tested with a lighted splint"
+      },
+      "correct_answer": "D",
+      "explanation": "The test for hydrogen is the squeaky pop — it burns explosively when a lit splint is placed near a test tube of hydrogen."
+    },
+    {
+      "id": 117,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "Silver nitrate solution is used to test for which ion?",
+      "options": {
+        "A": "Chloride",
+        "B": "Carbonate",
+        "C": "Sulphate",
+        "D": "Nitrate"
+      },
+      "correct_answer": "A",
+      "explanation": "AgNO₃ + Cl⁻ → AgCl↓ (white precipitate). Silver nitrate tests for halide ions. Bromide gives cream, iodide gives yellow precipitate."
+    },
+    {
+      "id": 118,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "To test for the presence of sulfate ions (SO₄²⁻) in a solution, you would add:",
+      "options": {
+        "A": "sodium hydroxide solution",
+        "B": "silver nitrate solution",
+        "C": "litmus paper",
+        "D": "acidified barium chloride"
+      },
+      "correct_answer": "D",
+      "explanation": "Ba²⁺ + SO₄²⁻ → BaSO₄↓ (white precipitate insoluble in acid). Acidified BaCl₂ is the test for sulfate ions."
+    },
+    {
+      "id": 119,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "The flame test for sodium produces a:",
+      "options": {
+        "A": "persistent yellow flame",
+        "B": "brick-red flame",
+        "C": "lilac/violet flame",
+        "D": "green flame"
+      },
+      "correct_answer": "A",
+      "explanation": "Sodium produces a persistent/intense yellow (golden yellow) flame. Potassium gives lilac, calcium gives brick-red, copper gives green."
+    },
+    {
+      "id": 120,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "Ammonium ions (NH₄⁺) are detected by:",
+      "options": {
+        "A": "adding barium chloride solution",
+        "B": "adding silver nitrate solution",
+        "C": "adding dilute hydrochloric acid",
+        "D": "warming with sodium hydroxide solution"
+      },
+      "correct_answer": "D",
+      "explanation": "NH₄⁺ + OH⁻ → NH₃ + H₂O (on warming). Ammonia is alkaline and turns moist red litmus blue."
+    },
+    {
+      "id": 121,
+      "topic": "Environmental Chemistry",
+      "difficulty": "medium",
+      "question": "The main cause of the depletion of the ozone layer is:",
+      "options": {
+        "A": "methane",
+        "B": "chlorofluorocarbons",
+        "C": "sulphur dioxide",
+        "D": "carbon dioxide"
+      },
+      "correct_answer": "B",
+      "explanation": "CFCs from aerosols and refrigerants release chlorine radicals in the stratosphere that catalytically destroy ozone molecules."
+    },
+    {
+      "id": 122,
+      "topic": "Environmental Chemistry",
+      "difficulty": "medium",
+      "question": "Water pollution by fertilizers (nitrates and phosphates) causes excessive growth of algae. This phenomenon is called:",
+      "options": {
+        "A": "salinization",
+        "B": "sedimentation",
+        "C": "eutrophication",
+        "D": "acidification"
+      },
+      "correct_answer": "C",
+      "explanation": "Eutrophication occurs when excess nutrients (nitrates, phosphates) cause rapid algal growth, depleting dissolved oxygen and killing aquatic life."
+    },
+    {
+      "id": 123,
+      "topic": "Nuclear Chemistry",
+      "difficulty": "medium",
+      "question": "Carbon-14 dating is based on the radioactive decay of ¹⁴C and is used to estimate the age of:",
+      "options": {
+        "A": "metals",
+        "B": "synthetic materials",
+        "C": "remains of living things",
+        "D": "rocks and minerals"
+      },
+      "correct_answer": "C",
+      "explanation": "Carbon-14 dating measures the ratio of ¹⁴C to ¹²C in organic materials (fossils, wood, charcoal) to estimate age up to ~50,000 years."
+    },
+    {
+      "id": 124,
+      "topic": "Colligative Properties",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT a colligative property?",
+      "options": {
+        "A": "Boiling point elevation",
+        "B": "Freezing point depression",
+        "C": "Colour change of solution",
+        "D": "Osmotic pressure"
+      },
+      "correct_answer": "C",
+      "explanation": "Colligative properties depend only on the number of solute particles, not their nature. Colour is not a colligative property."
+    },
+    {
+      "id": 125,
+      "topic": "Colligative Properties",
+      "difficulty": "medium",
+      "question": "Adding salt to water used to cook food is an example of:",
+      "options": {
+        "A": "elevating the boiling point",
+        "B": "decreasing the boiling point",
+        "C": "decreasing the density",
+        "D": "making water more acidic"
+      },
+      "correct_answer": "A",
+      "explanation": "Dissolving solute in water raises the boiling point (boiling point elevation). Salty water boils above 100°C."
+    },
+    {
+      "id": 126,
+      "topic": "Organic Chemistry - Isomerism",
+      "difficulty": "medium",
+      "question": "Structural isomers are compounds that:",
+      "options": {
+        "A": "are made up of different elements in the same ratio",
+        "B": "have the same molecular formula but different structures",
+        "C": "have different molecular formulae and structures",
+        "D": "have the same structure but different molecular formulae"
+      },
+      "correct_answer": "B",
+      "explanation": "Structural isomers have the same molecular formula but different connectivity of atoms. E.g., butane and methylpropane are both C₄H₁₀."
+    },
+    {
+      "id": 127,
+      "topic": "Organic Chemistry - Isomerism",
+      "difficulty": "medium",
+      "question": "How many structural isomers does butane (C₄H₁₀) have (including itself)?",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "3",
+        "D": "1"
+      },
+      "correct_answer": "B",
+      "explanation": "C₄H₁₀ has 2 structural isomers: n-butane (straight chain) and isobutane/2-methylpropane (branched chain)."
+    },
+    {
+      "id": 128,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "Saponification is the alkaline hydrolysis of:",
+      "options": {
+        "A": "proteins",
+        "B": "fats and oils",
+        "C": "alkenes",
+        "D": "carbohydrates"
+      },
+      "correct_answer": "B",
+      "explanation": "Saponification is the hydrolysis of fats and oils with a strong base (NaOH or KOH) to produce glycerol and soap (fatty acid salts)."
+    },
+    {
+      "id": 129,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "The fermentation of glucose produces ethanol and:",
+      "options": {
+        "A": "water",
+        "B": "oxygen",
+        "C": "hydrogen",
+        "D": "carbon dioxide"
+      },
+      "correct_answer": "D",
+      "explanation": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Fermentation of glucose by yeast (enzymes) produces ethanol and carbon dioxide."
+    },
+    {
+      "id": 130,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "The conversion of ethanol to ethanoic acid is an example of:",
+      "options": {
+        "A": "esterification",
+        "B": "reduction",
+        "C": "fermentation",
+        "D": "oxidation"
+      },
+      "correct_answer": "D",
+      "explanation": "Converting an alcohol to a carboxylic acid (CH₃CH₂OH → CH₃COOH) is an oxidation reaction (addition of oxygen/removal of hydrogen)."
+    },
+    {
+      "id": 131,
+      "topic": "Chemical Equilibrium",
+      "difficulty": "medium",
+      "question": "For the reaction: N₂(g) + 3H₂(g) ⇌ 2NH₃(g); ΔH = -92 kJ/mol. Increasing temperature will:",
+      "options": {
+        "A": "have no effect on the yield",
+        "B": "increase the rate but not affect equilibrium",
+        "C": "decrease the yield of ammonia",
+        "D": "increase the yield of ammonia"
+      },
+      "correct_answer": "C",
+      "explanation": "The forward reaction is exothermic (ΔH < 0). By Le Chatelier's principle, increasing temperature shifts equilibrium to the left (endothermic direction), decreasing NH₃ yield."
+    },
+    {
+      "id": 132,
+      "topic": "Radioactivity",
+      "difficulty": "medium",
+      "question": "A radioactive element X has a half-life of 20 days. Starting with 100 g, how much remains after 60 days?",
+      "options": {
+        "A": "50 g",
+        "B": "25 g",
+        "C": "12.5 g",
+        "D": "6.25 g"
+      },
+      "correct_answer": "C",
+      "explanation": "60 days = 3 half-lives. 100 → 50 → 25 → 12.5 g."
+    },
+    {
+      "id": 133,
+      "topic": "Radioactivity",
+      "difficulty": "medium",
+      "question": "When a radioactive nucleus emits a beta particle, its atomic number:",
+      "options": {
+        "A": "decreases by 1",
+        "B": "remains unchanged",
+        "C": "increases by 1",
+        "D": "decreases by 2"
+      },
+      "correct_answer": "C",
+      "explanation": "Beta emission: a neutron converts to a proton + electron (beta particle). Atomic number increases by 1, mass number unchanged."
+    },
+    {
+      "id": 134,
+      "topic": "Organic Chemistry - Nomenclature",
+      "difficulty": "medium",
+      "question": "What is the IUPAC name of CH₃CH₂OH?",
+      "options": {
+        "A": "Methanol",
+        "B": "Butanol",
+        "C": "Propanol",
+        "D": "Ethanol"
+      },
+      "correct_answer": "D",
+      "explanation": "CH₃CH₂OH has 2 carbon atoms and an -OH group, making it ethanol. 'Eth-' indicates 2 carbons, '-ol' indicates alcohol."
+    },
+    {
+      "id": 135,
+      "topic": "Organic Chemistry - Nomenclature",
+      "difficulty": "medium",
+      "question": "What is the IUPAC name of CH₃COOH?",
+      "options": {
+        "A": "Methanoic acid",
+        "B": "Butanoic acid",
+        "C": "Ethanoic acid",
+        "D": "Propanoic acid"
+      },
+      "correct_answer": "C",
+      "explanation": "CH₃COOH has 2 carbon atoms (including the carboxyl C) and a -COOH group. It is ethanoic acid (common name: acetic acid)."
+    },
+    {
+      "id": 136,
+      "topic": "Organic Chemistry - Nomenclature",
+      "difficulty": "medium",
+      "question": "The IUPAC name for CH₃CH₂CH₂OH is:",
+      "options": {
+        "A": "ethanol",
+        "B": "propan-1-ol",
+        "C": "butanol",
+        "D": "propan-2-ol"
+      },
+      "correct_answer": "B",
+      "explanation": "CH₃CH₂CH₂OH has 3 carbons with -OH on C1. It is propan-1-ol (n-propanol)."
+    },
+    {
+      "id": 137,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "In the electrolysis of brine (concentrated NaCl solution), the product at the cathode is:",
+      "options": {
+        "A": "Sodium metal",
+        "B": "Hydrogen gas",
+        "C": "Chlorine gas",
+        "D": "Oxygen gas"
+      },
+      "correct_answer": "B",
+      "explanation": "At the cathode: 2H₂O + 2e⁻ → H₂ + 2OH⁻. Hydrogen is produced because water is more easily reduced than Na⁺ ions."
+    },
+    {
+      "id": 138,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "In the electrolysis of brine, which product is obtained at the anode?",
+      "options": {
+        "A": "Chlorine",
+        "B": "Sodium",
+        "C": "Oxygen",
+        "D": "Hydrogen"
+      },
+      "correct_answer": "A",
+      "explanation": "At the anode: 2Cl⁻ → Cl₂ + 2e⁻. Chloride ions are preferentially discharged over OH⁻ ions at the anode in concentrated brine."
+    },
+    {
+      "id": 139,
+      "topic": "Periodic Trends",
+      "difficulty": "medium",
+      "question": "Down a group in the periodic table, atomic radius:",
+      "options": {
+        "A": "decreases",
+        "B": "first increases then decreases",
+        "C": "increases",
+        "D": "remains constant"
+      },
+      "correct_answer": "C",
+      "explanation": "Down a group, each element has one more electron shell, so atoms become larger (greater atomic radius)."
+    },
+    {
+      "id": 140,
+      "topic": "Periodic Trends",
+      "difficulty": "medium",
+      "question": "Which group in the periodic table contains elements with the highest electronegativity values?",
+      "options": {
+        "A": "Group I",
+        "B": "Group II",
+        "C": "Group VII",
+        "D": "Group 0"
+      },
+      "correct_answer": "C",
+      "explanation": "The halogens (Group VII) have the highest electronegativities. Fluorine is the most electronegative element of all."
+    },
+    {
+      "id": 141,
+      "topic": "Organic Chemistry - Fats and Oils",
+      "difficulty": "medium",
+      "question": "Vegetable oils are converted to solid fats (margarine) by a process called:",
+      "options": {
+        "A": "saponification",
+        "B": "hydrogenation",
+        "C": "hydrolysis",
+        "D": "oxidation"
+      },
+      "correct_answer": "B",
+      "explanation": "Hydrogenation adds H₂ across C=C double bonds in unsaturated vegetable oils, converting them into solid saturated fats."
+    },
+    {
+      "id": 142,
+      "topic": "Organic Chemistry - Fats and Oils",
+      "difficulty": "medium",
+      "question": "Fats and oils are esters of glycerol and:",
+      "options": {
+        "A": "amino acids",
+        "B": "nucleotides",
+        "C": "long-chain fatty acids",
+        "D": "glucose"
+      },
+      "correct_answer": "C",
+      "explanation": "Fats and oils (triglycerides) are triesters formed from glycerol and three long-chain fatty acids."
+    },
+    {
+      "id": 143,
+      "topic": "Organic Chemistry - Carbohydrates",
+      "difficulty": "medium",
+      "question": "The simplest form of carbohydrates (monosaccharides) includes:",
+      "options": {
+        "A": "glucose",
+        "B": "sucrose",
+        "C": "cellulose",
+        "D": "starch"
+      },
+      "correct_answer": "A",
+      "explanation": "Glucose (C₆H₁₂O₆) is a monosaccharide — the simplest type of carbohydrate. Sucrose is a disaccharide; starch and cellulose are polysaccharides."
+    },
+    {
+      "id": 144,
+      "topic": "Organic Chemistry - Carbohydrates",
+      "difficulty": "medium",
+      "question": "Starch gives a blue-black color with:",
+      "options": {
+        "A": "Fehling's solution",
+        "B": "litmus solution",
+        "C": "Benedict's reagent",
+        "D": "iodine solution"
+      },
+      "correct_answer": "D",
+      "explanation": "Iodine solution gives a blue-black color with starch due to the iodine molecules fitting into the helical starch structure."
+    },
+    {
+      "id": 145,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "Which of the following molecules has a triple bond?",
+      "options": {
+        "A": "CO₂",
+        "B": "Cl₂",
+        "C": "N₂",
+        "D": "H₂O"
+      },
+      "correct_answer": "C",
+      "explanation": "Nitrogen (N₂) contains a triple bond (N≡N) between two nitrogen atoms. It is a very strong bond (945 kJ/mol)."
+    },
+    {
+      "id": 146,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "Van der Waals forces are the weakest type of intermolecular forces and are present in:",
+      "options": {
+        "A": "all molecules",
+        "B": "metals only",
+        "C": "polar molecules only",
+        "D": "ionic compounds only"
+      },
+      "correct_answer": "A",
+      "explanation": "Van der Waals (London dispersion) forces exist between all molecules due to temporary dipoles, even in non-polar molecules like N₂ and I₂."
+    },
+    {
+      "id": 147,
+      "topic": "Solutions",
+      "difficulty": "medium",
+      "question": "The solubility of a gas in a liquid generally:",
+      "options": {
+        "A": "is independent of temperature",
+        "B": "decreases with increasing temperature",
+        "C": "increases with increasing temperature",
+        "D": "increases with decreasing pressure"
+      },
+      "correct_answer": "B",
+      "explanation": "Gas solubility decreases as temperature increases (dissolved gas escapes more easily). Henry's Law relates gas solubility to pressure."
+    },
+    {
+      "id": 148,
+      "topic": "Solutions",
+      "difficulty": "medium",
+      "question": "The solubility of most solid solutes in water:",
+      "options": {
+        "A": "is not affected by temperature",
+        "B": "increases with increasing temperature",
+        "C": "decreases as pressure increases",
+        "D": "decreases with increasing temperature"
+      },
+      "correct_answer": "B",
+      "explanation": "For most solid solutes, solubility increases with temperature because higher temperature provides more energy to break solute-solute bonds."
+    },
+    {
+      "id": 149,
+      "topic": "Metals and Their Properties",
+      "difficulty": "medium",
+      "question": "An alloy is a mixture of:",
+      "options": {
+        "A": "a metal with one or more other elements",
+        "B": "a metal with a dilute acid",
+        "C": "a metal with its own oxide only",
+        "D": "two or more non-metals"
+      },
+      "correct_answer": "A",
+      "explanation": "An alloy is a mixture of a metal with one or more other elements (metals or non-metals). E.g., steel (iron + carbon), brass (copper + zinc)."
+    },
+    {
+      "id": 150,
+      "topic": "Metals and Their Properties",
+      "difficulty": "medium",
+      "question": "Bronze is an alloy of:",
+      "options": {
+        "A": "copper and tin",
+        "B": "iron and carbon",
+        "C": "aluminium and copper",
+        "D": "copper and zinc"
+      },
+      "correct_answer": "A",
+      "explanation": "Bronze is an alloy of copper and tin. Brass is copper and zinc. Steel is iron and carbon."
+    },
+    {
+      "id": 151,
+      "topic": "Chemical Formulae and Equations",
+      "difficulty": "medium",
+      "question": "What is the valency of aluminum (Al) in Al₂O₃?",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "3",
+        "D": "2"
+      },
+      "correct_answer": "C",
+      "explanation": "In Al₂O₃, oxygen has valency 2 and there are 3 oxygen atoms. Total valency of O = 6. With 2 Al atoms, each Al has valency 3."
+    },
+    {
+      "id": 152,
+      "topic": "Chemical Formulae and Equations",
+      "difficulty": "medium",
+      "question": "What is the formula of magnesium sulfate?",
+      "options": {
+        "A": "MgS",
+        "B": "Mg₂SO₄",
+        "C": "MgSO₄",
+        "D": "MgSO₃"
+      },
+      "correct_answer": "C",
+      "explanation": "Magnesium (Mg²⁺) and sulfate (SO₄²⁻) combine: Mg + SO₄ = MgSO₄ (charges balance)."
+    },
+    {
+      "id": 153,
+      "topic": "Chemical Formulae and Equations",
+      "difficulty": "medium",
+      "question": "Balance the equation: Fe + HCl → FeCl₂ + H₂. The balanced equation is:",
+      "options": {
+        "A": "Fe + 2HCl → FeCl + H₂",
+        "B": "Fe + HCl → FeCl₂ + H₂",
+        "C": "2Fe + 2HCl → 2FeCl₂ + H₂",
+        "D": "Fe + 2HCl → FeCl₂ + H₂"
+      },
+      "correct_answer": "D",
+      "explanation": "Fe + 2HCl → FeCl₂ + H₂. We need 2 HCl to provide 2 Cl⁻ ions for FeCl₂ and produce H₂."
+    },
+    {
+      "id": 154,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT a product of the fractional distillation of crude oil?",
+      "options": {
+        "A": "Kerosene (paraffin)",
+        "B": "Petrol (gasoline)",
+        "C": "Diesel",
+        "D": "Alcohol"
+      },
+      "correct_answer": "D",
+      "explanation": "Crude oil fractional distillation gives gasoline, naphtha, kerosene, diesel, fuel oil, and bitumen. Alcohol is not a crude oil fraction."
+    },
+    {
+      "id": 155,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "Cracking in the petroleum industry converts:",
+      "options": {
+        "A": "crude oil into natural gas and water",
+        "B": "large hydrocarbon molecules into smaller ones",
+        "C": "small hydrocarbon molecules into larger ones",
+        "D": "alkenes into alkanes with the same number of carbon atoms"
+      },
+      "correct_answer": "B",
+      "explanation": "Cracking breaks large alkane molecules into smaller alkanes and alkenes (used for petrol and as chemical feedstocks)."
+    },
+    {
+      "id": 156,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "The salt formed when sulfuric acid reacts with sodium hydroxide is:",
+      "options": {
+        "A": "sodium chloride",
+        "B": "sodium hydrogen sulfate only",
+        "C": "sodium sulfate",
+        "D": "sodium sulfite"
+      },
+      "correct_answer": "C",
+      "explanation": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. The salt is sodium sulfate (with excess NaOH)."
+    },
+    {
+      "id": 157,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "An amphoteric substance is one that can act as both:",
+      "options": {
+        "A": "a solid and a liquid",
+        "B": "a conductor and an insulator",
+        "C": "an acid and a base",
+        "D": "an oxidizing agent and a reducing agent"
+      },
+      "correct_answer": "C",
+      "explanation": "An amphoteric substance can react as both an acid and a base. Aluminium oxide (Al₂O₃) and water (H₂O) are examples."
+    },
+    {
+      "id": 158,
+      "topic": "Organic Chemistry - Alcohols",
+      "difficulty": "medium",
+      "question": "Primary, secondary, and tertiary alcohols are distinguished by the number of:",
+      "options": {
+        "A": "carbon atoms in the longest chain of the molecule",
+        "B": "oxygen atoms present in one molecule of the alcohol",
+        "C": "carbon atoms joined to the carbon bearing the -OH group",
+        "D": "hydrogen atoms in one molecule of the alcohol"
+      },
+      "correct_answer": "C",
+      "explanation": "Primary alcohol: -OH carbon attached to 1 other C; Secondary: 2 other C; Tertiary: 3 other C atoms."
+    },
+    {
+      "id": 159,
+      "topic": "Organic Chemistry - Alcohols",
+      "difficulty": "medium",
+      "question": "Dehydration of ethanol (C₂H₅OH) at 180°C with concentrated H₂SO₄ produces:",
+      "options": {
+        "A": "diethyl ether",
+        "B": "ethane",
+        "C": "ethene",
+        "D": "ethanoic acid"
+      },
+      "correct_answer": "C",
+      "explanation": "At 180°C, concentrated H₂SO₄ dehydrates ethanol to give ethene: C₂H₅OH → CH₂=CH₂ + H₂O."
+    },
+    {
+      "id": 160,
+      "topic": "Organic Chemistry - Alcohols",
+      "difficulty": "medium",
+      "question": "Dehydration of ethanol at 140°C with concentrated H₂SO₄ produces:",
+      "options": {
+        "A": "diethyl ether",
+        "B": "ethane",
+        "C": "ethene",
+        "D": "ethanoic acid"
+      },
+      "correct_answer": "A",
+      "explanation": "At 140°C, dehydration of ethanol gives diethyl ether (C₂H₅OC₂H₅): 2C₂H₅OH → C₂H₅OC₂H₅ + H₂O."
+    },
+    {
+      "id": 161,
+      "topic": "Chemical Formulae and Equations",
+      "difficulty": "medium",
+      "question": "How many moles of oxygen are required for the complete combustion of 1 mole of methane (CH₄)?",
+      "options": {
+        "A": "3 mol",
+        "B": "1 mol",
+        "C": "2 mol",
+        "D": "4 mol"
+      },
+      "correct_answer": "C",
+      "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O. The balanced equation shows that 2 moles of O₂ are needed per mole of CH₄."
+    },
+    {
+      "id": 162,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "If 4 g of NaOH (molar mass 40 g/mol) is dissolved in water to make 200 cm³ of solution, what is the molarity?",
+      "options": {
+        "A": "1.0 M",
+        "B": "0.5 M",
+        "C": "0.1 M",
+        "D": "2.0 M"
+      },
+      "correct_answer": "B",
+      "explanation": "Moles of NaOH = 4/40 = 0.1 mol. Volume = 0.2 L. Molarity = 0.1/0.2 = 0.5 mol/L."
+    },
+    {
+      "id": 163,
+      "topic": "Titration",
+      "difficulty": "medium",
+      "question": "In a titration, 25 cm³ of 0.1 M HCl neutralizes 12.5 cm³ of NaOH. What is the concentration of NaOH?",
+      "options": {
+        "A": "0.2 M",
+        "B": "0.4 M",
+        "C": "0.1 M",
+        "D": "0.05 M"
+      },
+      "correct_answer": "A",
+      "explanation": "Moles HCl = 0.025 × 0.1 = 0.0025 mol. Since HCl:NaOH = 1:1, moles NaOH = 0.0025. C(NaOH) = 0.0025/0.0125 = 0.2 M."
+    },
+    {
+      "id": 164,
+      "topic": "Titration",
+      "difficulty": "medium",
+      "question": "The indicator suitable for titrating a strong acid with a weak base is:",
+      "options": {
+        "A": "methyl orange",
+        "B": "universal indicator",
+        "C": "phenolphthalein",
+        "D": "litmus"
+      },
+      "correct_answer": "A",
+      "explanation": "Methyl orange (colour change pH 3.1–4.4) is suitable for strong acid/weak base titrations (acidic end point). Phenolphthalein suits strong base/weak acid."
+    },
+    {
+      "id": 165,
+      "topic": "Titration",
+      "difficulty": "medium",
+      "question": "The indicator suitable for titrating a strong base with a weak acid is:",
+      "options": {
+        "A": "phenolphthalein",
+        "B": "screened methyl orange",
+        "C": "litmus",
+        "D": "methyl orange"
+      },
+      "correct_answer": "A",
+      "explanation": "Phenolphthalein (colour change pH 8.3–10) is suitable for strong base/weak acid titrations because the equivalence point is basic."
+    },
+    {
+      "id": 166,
+      "topic": "Organic Chemistry - Functional Groups",
+      "difficulty": "medium",
+      "question": "Ketones are organic compounds that contain:",
+      "options": {
+        "A": "a carbonyl group at the end of the chain",
+        "B": "a carboxyl group at the end of the chain",
+        "C": "a hydroxyl group on every carbon atom",
+        "D": "a carbonyl group between two carbon atoms"
+      },
+      "correct_answer": "D",
+      "explanation": "Ketones have a carbonyl group (-C=O) within the carbon chain (not at the end). Propanone (CH₃COCH₃) is the simplest ketone."
+    },
+    {
+      "id": 167,
+      "topic": "Organic Chemistry - Functional Groups",
+      "difficulty": "medium",
+      "question": "Tollens' reagent (silver mirror test) is used to distinguish:",
+      "options": {
+        "A": "alkanes from alkenes",
+        "B": "esters from aldehydes",
+        "C": "aldehydes from ketones",
+        "D": "alcohols from acids"
+      },
+      "correct_answer": "C",
+      "explanation": "Aldehydes reduce Tollens' reagent to form a silver mirror. Ketones do not react. This distinguishes aldehydes from ketones."
+    },
+    {
+      "id": 168,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "The reaction of ethanol with sodium produces:",
+      "options": {
+        "A": "sodium hydroxide and ethane",
+        "B": "ethanoic acid and hydrogen",
+        "C": "sodium ethoxide and hydrogen",
+        "D": "sodium ethoxide and oxygen"
+      },
+      "correct_answer": "C",
+      "explanation": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑. Alcohols react with sodium to produce sodium alkoxide and hydrogen gas."
+    },
+    {
+      "id": 169,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "The acid hydrolysis of an ester produces:",
+      "options": {
+        "A": "two carboxylic acids",
+        "B": "an alcohol and a carboxylic acid",
+        "C": "a polymer and water",
+        "D": "two alcohols"
+      },
+      "correct_answer": "B",
+      "explanation": "Ester hydrolysis (with H₂O and acid catalyst): RCOOR' + H₂O ⇌ RCOOH + R'OH — an acid and an alcohol are produced."
+    },
+    {
+      "id": 170,
+      "topic": "Organic Chemistry - Amines",
+      "difficulty": "medium",
+      "question": "Amines are organic derivatives of:",
+      "options": {
+        "A": "ammonia",
+        "B": "methane",
+        "C": "oxygen",
+        "D": "hydrogen"
+      },
+      "correct_answer": "A",
+      "explanation": "Amines are organic compounds derived from ammonia (NH₃) where one or more hydrogen atoms are replaced by hydrocarbon groups."
+    },
+    {
+      "id": 171,
+      "topic": "Laboratory Safety",
+      "difficulty": "medium",
+      "question": "What should you do immediately if acid spills on your skin in the laboratory?",
+      "options": {
+        "A": "Wipe with a dry cloth",
+        "B": "Apply a neutralizing base directly",
+        "C": "Wash with plenty of water",
+        "D": "Apply oil to the affected area"
+      },
+      "correct_answer": "C",
+      "explanation": "The immediate action for acid (or base) on skin is to wash with large amounts of water to dilute and remove the chemical."
+    },
+    {
+      "id": 172,
+      "topic": "Laboratory Safety",
+      "difficulty": "medium",
+      "question": "Which of the following gases is extremely poisonous and odourless?",
+      "options": {
+        "A": "Chlorine",
+        "B": "Carbon monoxide",
+        "C": "Ammonia",
+        "D": "Hydrogen sulfide"
+      },
+      "correct_answer": "B",
+      "explanation": "Carbon monoxide (CO) is extremely toxic and has no colour or smell, making it very dangerous. It binds to haemoglobin stronger than oxygen."
+    },
+    {
+      "id": 173,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "Benzene (C₆H₆) is the simplest member of which series?",
+      "options": {
+        "A": "Alkynes",
+        "B": "Arenes",
+        "C": "Alkanes",
+        "D": "Alkenes"
+      },
+      "correct_answer": "B",
+      "explanation": "Benzene is the parent compound of the arenes (aromatic hydrocarbons), which contain a benzene ring as the core structure."
+    },
+    {
+      "id": 174,
+      "topic": "Organic Chemistry - Hydrocarbons",
+      "difficulty": "medium",
+      "question": "The type of reaction that characterizes aromatic compounds (benzene) is:",
+      "options": {
+        "A": "elimination",
+        "B": "free radical addition",
+        "C": "addition",
+        "D": "electrophilic substitution"
+      },
+      "correct_answer": "D",
+      "explanation": "Benzene undergoes electrophilic substitution rather than addition because it preserves its stable aromatic ring."
+    },
+    {
+      "id": 175,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "The shape of ammonia (NH₃) is:",
+      "options": {
+        "A": "trigonal pyramidal",
+        "B": "tetrahedral",
+        "C": "linear",
+        "D": "trigonal planar"
+      },
+      "correct_answer": "A",
+      "explanation": "NH₃ has 3 bonding pairs and 1 lone pair. The lone pair pushes down the bonding pairs, giving a trigonal pyramidal shape with ~107° bond angles."
+    },
+    {
+      "id": 176,
+      "topic": "Chemical Bonding",
+      "difficulty": "medium",
+      "question": "Carbon dioxide (CO₂) is a linear molecule because:",
+      "options": {
+        "A": "carbon is in Group IV",
+        "B": "it contains single bonds only",
+        "C": "it has no lone pairs on the central carbon atom",
+        "D": "it has two lone pairs"
+      },
+      "correct_answer": "C",
+      "explanation": "CO₂ has two double bonds and no lone pairs on the central C atom. With only bonding pairs (linear arrangement), the bond angle is 180°."
+    },
+    {
+      "id": 177,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "When ethene reacts with steam (H₂O) in the presence of a phosphoric acid catalyst, the product is:",
+      "options": {
+        "A": "diethyl ether",
+        "B": "ethane",
+        "C": "ethanol",
+        "D": "ethanoic acid"
+      },
+      "correct_answer": "C",
+      "explanation": "CH₂=CH₂ + H₂O → CH₃CH₂OH (ethanol). This is the industrial process for making ethanol from ethene and steam."
+    },
+    {
+      "id": 178,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "Addition polymerization differs from condensation polymerization in that addition polymerization:",
+      "options": {
+        "A": "does not produce any byproduct",
+        "B": "only works with amino acids",
+        "C": "produces a small molecule as a byproduct",
+        "D": "requires higher temperatures"
+      },
+      "correct_answer": "A",
+      "explanation": "Addition polymerization has no byproduct — monomers simply add to each other. Condensation polymerization releases small molecules like H₂O."
+    },
+    {
+      "id": 179,
+      "topic": "Atomic Structure",
+      "difficulty": "medium",
+      "question": "The Bohr model of the atom states that electrons:",
+      "options": {
+        "A": "have no definite position",
+        "B": "are embedded in the nucleus",
+        "C": "move in fixed energy levels",
+        "D": "are randomly distributed throughout the atom"
+      },
+      "correct_answer": "C",
+      "explanation": "Bohr's model proposed that electrons orbit the nucleus in fixed energy levels. When electrons jump between levels, they absorb or emit energy."
+    },
+    {
+      "id": 180,
+      "topic": "Thermochemistry",
+      "difficulty": "medium",
+      "question": "Bond breaking in a chemical reaction is:",
+      "options": {
+        "A": "endothermic",
+        "B": "neither endothermic nor exothermic",
+        "C": "only possible in the presence of a catalyst",
+        "D": "exothermic (releases energy)"
+      },
+      "correct_answer": "A",
+      "explanation": "Energy must be absorbed (endothermic) to break chemical bonds. Bond formation releases energy (exothermic)."
+    },
+    {
+      "id": 181,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "The limiting reagent in a chemical reaction is the reactant that:",
+      "options": {
+        "A": "has the highest molar mass",
+        "B": "is used up first",
+        "C": "is present in the greatest amount",
+        "D": "reacts most slowly"
+      },
+      "correct_answer": "B",
+      "explanation": "The limiting reagent is the reactant that is used up first, thereby limiting the maximum amount of product that can be formed."
+    },
+    {
+      "id": 182,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "The element with the electron configuration 2, 8, 2 belongs to which group?",
+      "options": {
+        "A": "Group IV",
+        "B": "Group III",
+        "C": "Group II",
+        "D": "Group I"
+      },
+      "correct_answer": "C",
+      "explanation": "The element has 2 valence electrons, placing it in Group II. With 3 shells (2+8+2=12 electrons), this is magnesium (Mg)."
+    },
+    {
+      "id": 183,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "Across Period 3, the oxides change from basic to acidic. The oxide that is amphoteric is:",
+      "options": {
+        "A": "Al₂O₃",
+        "B": "SiO₂",
+        "C": "MgO",
+        "D": "Na₂O"
+      },
+      "correct_answer": "A",
+      "explanation": "Al₂O₃ (aluminium oxide) is amphoteric — it reacts with both acids and bases. It lies at the boundary between metallic and non-metallic behavior."
+    },
+    {
+      "id": 184,
+      "topic": "Electrochemistry",
+      "difficulty": "medium",
+      "question": "The standard hydrogen electrode (SHE) has a standard electrode potential of:",
+      "options": {
+        "A": "0.00 V",
+        "B": "+0.50 V",
+        "C": "+1.00 V",
+        "D": "-1.00 V"
+      },
+      "correct_answer": "A",
+      "explanation": "The standard hydrogen electrode (SHE) is assigned a potential of exactly 0.00 V and is used as the reference standard for all other electrode potentials."
+    },
+    {
+      "id": 185,
+      "topic": "Chemical Reactions - Types",
+      "difficulty": "medium",
+      "question": "Thermal decomposition of calcium carbonate produces:",
+      "options": {
+        "A": "calcium hydroxide and water",
+        "B": "calcium oxide and carbon dioxide",
+        "C": "calcium carbonate remains unchanged",
+        "D": "calcium and carbon dioxide"
+      },
+      "correct_answer": "B",
+      "explanation": "CaCO₃ → CaO + CO₂ (on strong heating). This is thermal decomposition used in cement and lime production."
+    },
+    {
+      "id": 186,
+      "topic": "Chemical Reactions - Types",
+      "difficulty": "medium",
+      "question": "The reaction of an acid with a carbonate produces salt, water, and:",
+      "options": {
+        "A": "oxygen",
+        "B": "nitrogen",
+        "C": "carbon dioxide",
+        "D": "hydrogen"
+      },
+      "correct_answer": "C",
+      "explanation": "Acid + Carbonate → Salt + Water + CO₂. E.g., 2HCl + CaCO₃ → CaCl₂ + H₂O + CO₂↑."
+    },
+    {
+      "id": 187,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "When sodium hydroxide is added to a solution of Fe³⁺ ions, a ______ precipitate is formed.",
+      "options": {
+        "A": "reddish-brown",
+        "B": "white",
+        "C": "green",
+        "D": "blue"
+      },
+      "correct_answer": "A",
+      "explanation": "Fe³⁺ + 3OH⁻ → Fe(OH)₃↓ (reddish-brown precipitate). Fe²⁺ gives a green precipitate, and Zn²⁺ gives white."
+    },
+    {
+      "id": 188,
+      "topic": "Qualitative Analysis",
+      "difficulty": "medium",
+      "question": "Which of the following is the test for the presence of an aldehyde?",
+      "options": {
+        "A": "It decolourises bromine water in the dark",
+        "B": "It turns blue litmus paper red",
+        "C": "It gives a red precipitate with Fehling's solution",
+        "D": "It forms a sweet-smelling ester with an alcohol"
+      },
+      "correct_answer": "C",
+      "explanation": "Aldehydes are reducing sugars — they reduce Fehling's (or Benedict's) solution from blue to a brick-red precipitate of Cu₂O."
+    },
+    {
+      "id": 189,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "What is the product of the reaction between ethanoic acid and sodium carbonate?",
+      "options": {
+        "A": "Sodium ethanoate, water and hydrogen",
+        "B": "Sodium oxide, water and ethanoic acid",
+        "C": "Sodium hydroxide, ethanol and carbon dioxide",
+        "D": "Sodium ethanoate, water and carbon dioxide"
+      },
+      "correct_answer": "D",
+      "explanation": "2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑. Acid + carbonate → salt + water + CO₂."
+    },
+    {
+      "id": 190,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "The acidic nature of carboxylic acids is due to:",
+      "options": {
+        "A": "the hydrogen atoms in the alkyl group",
+        "B": "loss of a proton from the -COOH group",
+        "C": "the number of carbon atoms in the chain",
+        "D": "the presence of a double bond"
+      },
+      "correct_answer": "B",
+      "explanation": "Carboxylic acids are weak acids because the -OH in -COOH can donate its proton (H⁺) in solution: RCOOH ⇌ RCOO⁻ + H⁺."
+    },
+    {
+      "id": 191,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "The reaction of an alkene with HBr is an example of:",
+      "options": {
+        "A": "elimination",
+        "B": "electrophilic addition",
+        "C": "free radical substitution",
+        "D": "substitution"
+      },
+      "correct_answer": "B",
+      "explanation": "Alkenes undergo electrophilic addition. HBr adds across the double bond: CH₂=CH₂ + HBr → CH₃CH₂Br."
+    },
+    {
+      "id": 192,
+      "topic": "Chemical Equilibrium",
+      "difficulty": "medium",
+      "question": "The equilibrium constant Kc for a reaction increases when:",
+      "options": {
+        "A": "an endothermic reaction is heated",
+        "B": "a catalyst is added",
+        "C": "concentration of reactants is increased",
+        "D": "pressure is increased"
+      },
+      "correct_answer": "A",
+      "explanation": "Kc depends only on temperature. For an endothermic reaction, increasing temperature shifts equilibrium right, increasing Kc."
+    },
+    {
+      "id": 193,
+      "topic": "Nuclear Chemistry",
+      "difficulty": "medium",
+      "question": "Nuclear fusion reactions release more energy than fission because:",
+      "options": {
+        "A": "they take place at much lower temperatures",
+        "B": "they do not need any activation energy",
+        "C": "more mass is changed to energy per nucleon",
+        "D": "they involve atoms that are much heavier"
+      },
+      "correct_answer": "C",
+      "explanation": "In fusion, light nuclei combine to form heavier ones with a large mass defect per nucleon, releasing enormous energy via E=mc²."
+    },
+    {
+      "id": 194,
+      "topic": "Environmental Chemistry",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of a biodegradable polymer?",
+      "options": {
+        "A": "PVC",
+        "B": "Polyethylene",
+        "C": "Nylon",
+        "D": "Starch"
+      },
+      "correct_answer": "D",
+      "explanation": "Starch is a natural, biodegradable polymer that is broken down by microorganisms. Polyethylene, PVC, and nylon are synthetic non-biodegradable polymers."
+    },
+    {
+      "id": 195,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "The reaction of propene (CH₃CH=CH₂) with HBr follows Markovnikov's rule, giving the major product:",
+      "options": {
+        "A": "2-bromopropane",
+        "B": "1,2-dibromopropane",
+        "C": "propane",
+        "D": "1-bromopropane"
+      },
+      "correct_answer": "A",
+      "explanation": "Markovnikov's rule: H adds to the carbon with more H atoms, Br adds to the carbon with fewer H atoms. So 2-bromopropane (CH₃CHBrCH₃) is the major product."
+    },
+    {
+      "id": 196,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "Which reagent is used to distinguish between saturated and unsaturated organic compounds?",
+      "options": {
+        "A": "Potassium nitrate",
+        "B": "Hydrochloric acid",
+        "C": "Bromine water",
+        "D": "Sodium hydroxide"
+      },
+      "correct_answer": "C",
+      "explanation": "Bromine water is decolorized by unsaturated compounds (alkenes, alkynes) due to addition reactions. Saturated compounds do not decolorize bromine water at room temperature."
+    },
+    {
+      "id": 197,
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "question": "What mass of sodium chloride (NaCl) contains 3.01 × 10²³ formula units? (Na=23, Cl=35.5)",
+      "options": {
+        "A": "14.625 g",
+        "B": "29.25 g",
+        "C": "117 g",
+        "D": "58.5 g"
+      },
+      "correct_answer": "B",
+      "explanation": "3.01×10²³ is 0.5 mol (= Nₐ/2). Molar mass of NaCl = 58.5 g/mol. Mass = 0.5 × 58.5 = 29.25 g."
+    },
+    {
+      "id": 198,
+      "topic": "Acids, Bases and Salts",
+      "difficulty": "medium",
+      "question": "A buffer solution resists changes in pH when small amounts of acid or base are added. A typical buffer consists of:",
+      "options": {
+        "A": "water and a neutral salt",
+        "B": "a weak acid and its salt",
+        "C": "two strong acids",
+        "D": "a strong acid and its salt"
+      },
+      "correct_answer": "B",
+      "explanation": "A buffer solution typically contains a weak acid and its conjugate base (salt). E.g., CH₃COOH/CH₃COONa is a common buffer."
+    },
+    {
+      "id": 199,
+      "topic": "Periodic Table",
+      "difficulty": "medium",
+      "question": "The trend in metallic character as you go down Group I (alkali metals) is that metallic character:",
+      "options": {
+        "A": "decreases",
+        "B": "first increases then decreases",
+        "C": "increases",
+        "D": "remains the same"
+      },
+      "correct_answer": "C",
+      "explanation": "Down Group I, atomic radius increases and valence electron is further from nucleus, so it is more easily lost. Metallic character (reactivity) increases."
+    },
+    {
+      "id": 200,
+      "topic": "Organic Chemistry - Reactions",
+      "difficulty": "medium",
+      "question": "The reaction of a carboxylic acid with an alcohol in the presence of a concentrated acid catalyst is called:",
+      "options": {
+        "A": "fermentation",
+        "B": "saponification",
+        "C": "hydrolysis",
+        "D": "esterification"
+      },
+      "correct_answer": "D",
+      "explanation": "Esterification: RCOOH + R'OH ⇌ RCOOR' + H₂O. A carboxylic acid reacts with an alcohol (with H₂SO₄ catalyst) to form an ester and water."
+    }
+  ]
+}
